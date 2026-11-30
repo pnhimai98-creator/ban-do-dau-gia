@@ -21,6 +21,7 @@ h1{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0}
 .stats{display:flex;gap:18px;flex-wrap:wrap}
 .stats div b{display:block;font-size:20px;line-height:1.1}
 .stats div span{font-size:12px;color:var(--mute)}
+.rkwin{margin:-4px 0 6px;font-size:11.5px;color:var(--mute);font-style:italic}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:calc(100vh - 84px);min-height:560px}
 #map{height:100%;z-index:1}
 aside{border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
@@ -331,7 +332,7 @@ const T = {
   srcSheet: "Google Sheets", srcFile: "file data.csv", srcSeed: "dữ liệu mẫu trong trang",
   province: "Tỉnh/thành", landType: "Loại đất", from: "Từ ngày", to: "Đến ngày", all: "Tất cả",
   search: "Tìm xã, khu, địa danh cũ", searchPh: "VD: Đông Anh, Thanh Oai, thôn Văn Quán",
-  stDone: "phiên có kết quả", stWon: "thửa trúng", stMax: "giá trúng cao nhất (tr/m²)", stMed: "trung vị giá mỗi phiên (tr/m²)", stUp: "phiên sắp tới / chờ KQ", stNext: "sắp đấu giá + đấu giá lại", stWait: "chờ kết quả",
+  stDone: "phiên có kết quả", stWon: "thửa trúng", stMax: "giá trúng cao nhất (tr/m²)", stMed: "trung vị giá mỗi phiên (tr/m²)", stUp: "phiên sắp tới / chờ KQ", stNext: "sắp đấu giá + đấu giá lại", stWait: "chờ kết quả", stYear: "12 tháng", recFrom: "gần nhất, từ {d}", recNote: "Chỉ tính các phiên trong 12 tháng gần nhất (từ {d} đến nay).", stYearT: "Các số tổng chỉ tính phiên có ngày đấu giá trong 12 tháng gần nhất, gồm cả phiên sắp tới (vẫn theo bộ lọc đang chọn)",
   newsTitle: "Kết quả mới nhất", newsLine: (d, x, p) => `${d} — ${x}: trúng cao nhất ${p}`, newsLine2: (d, x, n) => `${d} — ${x}: đấu giá thành công${n ? " " + n + " thửa" : ""}, chưa công bố giá trúng`, newsGo: "Xem trên bản đồ", none: "Chưa có",
   empty: "Không có phiên nào khớp bộ lọc.", mapErr: "Không tải được thư viện bản đồ. Kiểm tra kết nối mạng.", mapLabel: "Bản đồ các phiên đấu giá", statusGroup: "Trạng thái",
   topWin: "trúng cao nhất", startP: "khởi điểm", plots: "thửa", unit: "tr/m²", bn: "tỷ", won: "trúng", highest: "cao nhất",
@@ -382,7 +383,7 @@ const T = {
   srcSheet: "Google Sheets", srcFile: "data.csv file", srcSeed: "built-in sample data",
   province: "Province/City", landType: "Land type", from: "From", to: "To", all: "All",
   search: "Search commune, site, former place name", searchPh: "e.g. Đông Anh, Thanh Oai, Văn Quán village",
-  stDone: "auctions with results", stWon: "plots sold", stMax: "highest winning bid ({u})", stMed: "median price per auction ({u})", stUp: "upcoming / awaiting results", stNext: "upcoming + re-auctioned", stWait: "awaiting results",
+  stDone: "auctions with results", stWon: "plots sold", stMax: "highest winning bid ({u})", stMed: "median price per auction ({u})", stUp: "upcoming / awaiting results", stNext: "upcoming + re-auctioned", stWait: "awaiting results", stYear: "12 months", recFrom: "latest, since {d}", recNote: "Only auctions in the last 12 months (since {d}).", stYearT: "Header totals count only auctions dated in the last 12 months, including upcoming ones (filters still apply)",
   newsTitle: "Latest results", newsLine: (d, x, p) => `${d} — ${x}: top bid ${p}`, newsLine2: (d, x, n) => `${d} — ${x}: ${n ? n + " plots " : ""}sold, winning bids not yet published`, newsGo: "Show on map", none: "None yet",
   empty: "No auctions match the filters.", mapErr: "Could not load the map library. Please check your connection.", mapLabel: "Map of land auctions", statusGroup: "Status",
   topWin: "top bid", startP: "starting price", plots: "plots", unit: "M VND/m²", bn: "bn VND", won: "sold", highest: "highest",
@@ -1086,15 +1087,20 @@ function popup(d) {
    ${d.link_sau_dau_gia ? `<p style="margin:2px 0 0;font-size:13px"><a href="${esc(d.link_sau_dau_gia)}" target="_blank" rel="noopener">${t("pAfterSrc")} ↗</a></p>` : ""}</div>`;
 }
 
+/* mốc "12 tháng gần nhất": từ cùng ngày năm trước đến nay (phiên sắp tới vẫn được tính) / rolling 12-month window */
+const REC_FROM = (() => { const d = new Date(); d.setFullYear(d.getFullYear() - 1); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); })();
+const inRecent = d => String(d.ngay || "") >= REC_FROM;
+const recNote = () => t("recNote").replace("{d}", fdate(REC_FROM));
 function render() {
   const list = filtered();
-  const done = list.filter(d => d.trang_thai === "Đã đấu giá");
+  const ylist = list.filter(inRecent); /* số tổng phía trên chỉ tính 12 tháng gần nhất / header stats: last 12 months only */
+  const done = ylist.filter(d => d.trang_thai === "Đã đấu giá");
   const maxs = done.map(d => d.max).filter(v => v != null).sort((a, b) => a - b);
   const med = maxs.length ? (maxs.length % 2 ? maxs[(maxs.length - 1) / 2] : (maxs[maxs.length / 2 - 1] + maxs[maxs.length / 2]) / 2) : null;
-  $("#stats").innerHTML = `<div><b>${done.length}</b><span>${t("stDone")}</span></div>
+  $("#stats").innerHTML = `<div title="${esc(t("stYearT"))}"><b>${t("stYear")}</b><span>${esc(t("recFrom").replace("{d}", fdate(REC_FROM)))}</span></div><div><b>${done.length}</b><span>${t("stDone")}</span></div>
    <div><b>${maxs.length ? P(maxs[maxs.length - 1]) : "—"}</b><span>${U("stMax")}</span></div><div><b>${P(med)}</b><span>${U("stMed")}</span></div>
-   <div><b>${list.filter(d => d.trang_thai === "Sắp đấu giá" || d.trang_thai === "Đấu giá lại").length}</b><span>${t("stNext")}</span></div>
-   <div><b>${list.filter(d => d.trang_thai === "Chờ kết quả").length}</b><span>${t("stWait")}</span></div>`;
+   <div><b>${ylist.filter(d => d.trang_thai === "Sắp đấu giá" || d.trang_thai === "Đấu giá lại").length}</b><span>${t("stNext")}</span></div>
+   <div><b>${ylist.filter(d => d.trang_thai === "Chờ kết quả").length}</b><span>${t("stWait")}</span></div>`;
   if (map) {
     layer.clearLayers(); markers = {};
     const pts = [];
@@ -1179,23 +1185,23 @@ function renderAna() {
     box.innerHTML = svg + "</svg>" + (ana.sel.length ? "" : `<p class="noda">${t("anaSub")}</p>`);
   }
   /* bảng xếp hạng 1: khu vực giá cao nhất */
-  const rk = areas.map(a => { const g = groups[a]; const top = g.reduce((m, d) => d.max > m.max ? d : m, g[0]);
+  const rk = areas.map(a => [a, groups[a].filter(inRecent)]).filter(x => x[1].length).map(([a, g]) => { const top = g.reduce((m, d) => d.max > m.max ? d : m, g[0]);
     return {a, top, n: g.length, last: g.map(d => d.ngay).sort().pop()}; }).sort((p, q) => q.top.max - p.top.max).slice(0, 10);
   const mx = rk.length ? rk[0].top.max : 1;
-  $("#rk1").innerHTML = rk.length ? `<table><tr><th>#</th><th>${t("cArea")}</th><th class="n">${t("cTop")} (${UN()})</th><th class="n">${t("cN")}</th><th class="n">${t("cLast")}</th></tr>
+  $("#rk1").innerHTML = `<p class="rkwin">${esc(recNote())}</p>` + (rk.length ? `<table><tr><th>#</th><th>${t("cArea")}</th><th class="n">${t("cTop")} (${UN()})</th><th class="n">${t("cN")}</th><th class="n">${t("cLast")}</th></tr>
     ${rk.map((r, i) => `<tr data-id="${esc(r.top.id)}"><td>${i + 1}</td><td><b>${esc(r.a)}</b><div class="k">${esc(ana.by === "xa" ? huyenOf(r.top) : r.top.xa)}</div></td>
-    <td class="n"><span class="bar" style="width:${Math.round(r.top.max / mx * 60)}px"></span>${P(r.top.max)}</td><td class="n">${r.n}</td><td class="n">${fdate(r.last)}</td></tr>`).join("")}</table>` : `<p class="noda">${t("noData")}</p>`;
+    <td class="n"><span class="bar" style="width:${Math.round(r.top.max / mx * 60)}px"></span>${P(r.top.max)}</td><td class="n">${r.n}</td><td class="n">${fdate(r.last)}</td></tr>`).join("")}</table>` : `<p class="noda">${t("noData")}</p>`);
   /* bảng xếp hạng 2: gấp bao nhiêu lần giá khởi điểm */
-  const rx = base.filter(d => d.start > 0).map(d => ({d, x: d.max / d.start})).sort((p, q) => q.x - p.x).slice(0, 10);
-  $("#rk2").innerHTML = rx.length ? `<table><tr><th>#</th><th>${t("cSess")}</th><th class="n">${t("cStart")}</th><th class="n">${t("cWin")}</th><th class="n">${t("cX")}</th></tr>
+  const rx = base.filter(d => d.start > 0 && inRecent(d)).map(d => ({d, x: d.max / d.start})).sort((p, q) => q.x - p.x).slice(0, 10);
+  $("#rk2").innerHTML = `<p class="rkwin">${esc(recNote())}</p>` + (rx.length ? `<table><tr><th>#</th><th>${t("cSess")}</th><th class="n">${t("cStart")}</th><th class="n">${t("cWin")}</th><th class="n">${t("cX")}</th></tr>
     ${rx.map((r, i) => `<tr data-id="${esc(r.d.id)}"><td>${i + 1}</td><td><b>${esc(r.d.xa)}</b> <span class="k">${fdate(r.d.ngay)}</span><div class="k">${esc(pick(r.d, "khu") || "")}</div></td>
-    <td class="n">${P(r.d.start)}</td><td class="n">${P(r.d.max)}</td><td class="n"><b>${lang === "en" ? r.x.toFixed(1) + "×" : fmt(+r.x.toFixed(1)) + " " + t("times")}</b></td></tr>`).join("")}</table>` : `<p class="noda">${t("noRatio")}</p>`;
+    <td class="n">${P(r.d.start)}</td><td class="n">${P(r.d.max)}</td><td class="n"><b>${lang === "en" ? r.x.toFixed(1) + "×" : fmt(+r.x.toFixed(1)) + " " + t("times")}</b></td></tr>`).join("")}</table>` : `<p class="noda">${t("noRatio")}</p>`);
   /* bảng xếp hạng 3: gấp bao nhiêu lần giá đất Nhà nước (cột gia_nha_nuoc) */
-  const rs = base.filter(d => d.ratioState != null).sort((p, q) => q.ratioState - p.ratioState).slice(0, 10);
+  const rs = base.filter(d => d.ratioState != null && inRecent(d)).sort((p, q) => q.ratioState - p.ratioState).slice(0, 10);
   $("#rk3box").hidden = !rs.length;   /* chưa có phiên nào nhập giá đất Nhà nước → ẩn hẳn bảng */
-  $("#rk3").innerHTML = rs.length ? `<table><tr><th>#</th><th>${t("cSess")}</th><th class="n">${t("cState")}</th><th class="n">${t("cWin")}</th><th class="n">${t("cX")}</th></tr>
+  $("#rk3").innerHTML = `<p class="rkwin">${esc(recNote())}</p>` + (rs.length ? `<table><tr><th>#</th><th>${t("cSess")}</th><th class="n">${t("cState")}</th><th class="n">${t("cWin")}</th><th class="n">${t("cX")}</th></tr>
     ${rs.map((d, i) => `<tr data-id="${esc(d.id)}"><td>${i + 1}</td><td><b>${esc(d.xa)}</b> <span class="k">${fdate(d.ngay)}</span><div class="k">${esc(pick(d, "khu") || "")}</div></td>
-    <td class="n">${P(d.state)}</td><td class="n">${P(d.max)}</td><td class="n"><b>${lang === "en" ? d.ratioState.toFixed(1) + "×" : fmt(+d.ratioState.toFixed(1)) + " " + t("times")}</b></td></tr>`).join("")}</table>` : `<p class="noda">${t("noState")}</p>`;
+    <td class="n">${P(d.state)}</td><td class="n">${P(d.max)}</td><td class="n"><b>${lang === "en" ? d.ratioState.toFixed(1) + "×" : fmt(+d.ratioState.toFixed(1)) + " " + t("times")}</b></td></tr>`).join("")}</table>` : `<p class="noda">${t("noState")}</p>`);
 }
 /* Tách các chấm trùng chỗ (nhiều phiên cùng tâm xã/thôn): xếp quanh một vòng nhỏ, tính lại khi phóng to/thu nhỏ */
 function spreadMarkers() {
