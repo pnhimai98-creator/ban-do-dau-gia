@@ -141,7 +141,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 
  <section class="card" id="gridCard" hidden>
   <div class="row" style="justify-content:space-between;margin-bottom:10px">
-   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
+   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gNote" title="Đưa ghi chú mọi dòng về khuôn: Tổng diện tích; Tổng giá khởi điểm (đồng); Hạn nộp hồ sơ; Tiền đặt trước; Giờ phiên; Tổng giá khởi điểm (tỷ). Bỏ ghi chú nội bộ của workflow.">🧹 Chuẩn hóa ghi chú</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
    <div class="row"><button class="btn" id="gFull" title="Mở bảng tính toàn màn hình (Esc để thoát)">⛶ Toàn màn hình</button><button class="btn" id="gXlsx" title="Tải các dòng đang hiện (theo bộ lọc / lọc nhanh) ra file Excel">⬇ Tải Excel</button><button class="btn" id="gUndo">Hủy thay đổi</button><button class="btn pri" id="gSave">Lưu tất cả lên GitHub</button></div>
   </div>
   <div class="gwrap"><table class="sheet"><thead id="gh"></thead><tbody id="gb"></tbody></table></div>
@@ -913,7 +913,7 @@ $("#gFillAll").addEventListener("click", async () => {
         Object.entries(ex).forEach(([k, v]) => {
           if (["trang_thai", "ngay", "xa", "tinh"].includes(k)) return;           /* không đổi thông tin nhận dạng phiên */
           if (k === "ghi_chu") { const cur = String(r.ghi_chu || ""), add = v.split("; ").filter(x => !cur.includes(x));
-            if (add.length) { r.ghi_chu = cur ? cur + "; " + add.join("; ") : add.join("; "); mark("ghi_chu"); } return; }
+            if (add.length) { r.ghi_chu = fmtNote(cur ? cur + "; " + add.join("; ") : add.join("; "), r, r.trang_thai === "Sắp đấu giá" ? 1 : 2); mark("ghi_chu"); } return; }
           if (blank(r[k])) { r[k] = v; mark(k); }
         });
       } catch (e) { fail++; }
@@ -1189,6 +1189,15 @@ $("#gDup").addEventListener("click", () => {
   const head = list.slice(0, 8).map((set, n) => { const g = [...set].sort((a, b) => String(a.r.ngay).localeCompare(String(b.r.ngay))); return `⚠${n + 1}: ${g.map(x => x.r.id).join(" ↔ ")} – ${DUPS.get(g[0]).why[0].replace(/^\S+ \(|\)$/g, "")}`; });
   say(`Có ${list.length} nhóm nghi trùng (${DUPS.size}/${total} dòng), bảng đang chỉ hiện các dòng này. ${head.join("; ")}${list.length > 8 ? "; …" : ""}. Rê chuột vào ô ⚠ ở cột # để xem lý do. Dòng trùng thật: bấm ✕ cuối dòng (giữ dòng đủ thông tin hơn) rồi “Lưu tất cả lên GitHub”. Bấm “✕ Thoát soát trùng” để hiện lại toàn bộ.`, "ok");
 });
+$("#gNote").addEventListener("click", () => {
+  let n = 0;
+  GRID.forEach(g => { if (g.del) return; const a = String(g.r.ghi_chu || ""), d = String(g.r.dia_danh_cu || "");
+    const b = fmtNote(a, g.r, g.r.trang_thai === "Sắp đấu giá" ? 1 : 2); if (b !== a) g.r.ghi_chu = b;
+    if (b !== a || String(g.r.dia_danh_cu || "") !== d) n++; });
+  if (GRID.some(g => g.r.dia_danh_cu) && !HEAD.includes("dia_danh_cu")) HEAD.push("dia_danh_cu");
+  renderGrid();
+  say(n ? `Đã chuẩn hóa ghi chú ${n} dòng (dòng màu vàng). Kiểm tra rồi bấm “Lưu tất cả lên GitHub”; “Hủy thay đổi” để bỏ.` : "Ghi chú mọi dòng đã đúng khuôn.", "ok");
+});
 $("#gCls").addEventListener("click", () => {
   const live = GRID.filter(g => !g.del), rows = live.map(g => g.r), before = rows.map(r => JSON.stringify(r));
   const log = classifySessions(rows);
@@ -1264,6 +1273,105 @@ $("#mainTabs").addEventListener("click", e => { const b = e.target.closest("[dat
   if (b.dataset.tab !== "grid" && GRID.some(rowChanged)) say("Bảng tính còn thay đổi chưa lưu — bấm “Lưu tất cả” trước khi rời đi nếu muốn giữ.", "err");
   showTab(b.dataset.tab); });
 
+/* ================= CHUẨN HÓA GHI CHÚ =================
+   Ghi chú theo một khuôn duy nhất, các ý cách nhau "; ", đúng thứ tự (ý nào bài không có thì bỏ qua):
+     Tổng diện tích 4.636,45 m²; Tổng giá khởi điểm 387.312.944.519 đồng; Hạn nộp hồ sơ 17h00 ngày 14/12/2026;
+     Tiền đặt trước 20% giá khởi điểm; Giờ phiên 09h00 ngày 30/12/2026; Tổng giá khởi điểm 387,31 tỷ đồng
+   Sau khuôn chỉ giữ thêm: khoảng giá KĐ nhiều mức, tình hình sau đấu giá (bỏ cọc / nộp đủ tiền / hủy / đấu lại),
+   tài sản thi hành án, đấu giá trực tuyến, giá trị khác nguồn khi các bài ghi lệch nhau ("… khác: …"), và "Nguồn khác: …".
+   Bỏ hẳn ghi chú nội bộ của workflow: "Cần điền xã mới (tên cũ: X)" → tên cũ chuyển sang cột Địa danh cũ;
+   "Phiên được nhắc lại trong bài"; "Bài ghi ngày phiên: …". Tin kết quả / cập nhật (frame 2) bỏ "Phiên lúc …"
+   vì bài kết quả thường ghi giờ KẾT THÚC phiên. Tổng giá KĐ bằng đồng chỉ ghi khi bài có số đồng chính xác (không tự nhân từ tỷ). */
+const vnNum = (x, dec) => { const s = dec == null ? String(+(+x).toFixed(6)) : (Math.round(+x * 10 ** dec + 1e-9) / 10 ** dec).toFixed(dec), [i, f] = s.split("."); const ff = (f || "").replace(/0+$/, ""); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (ff ? "," + ff : ""); };
+function pNum(s, thou) {   /* "4.636,45" "387.312.944.519" "75.900" (thou=true → nghìn) "16.69" "4,5" → số */
+  const x = String(s || "").replace(/\s| /g, "").replace(/[.,]+$/, ""); if (!/^\d[\d.,]*$/.test(x)) return NaN;
+  const seps = x.replace(/\d/g, ""); if (!seps) return +x;
+  if (seps.length > 1) { if (new Set(seps).size === 1) return +x.replace(/[.,]/g, ""); const k = x.search(/[.,]\d*$/); return +(x.slice(0, k).replace(/[.,]/g, "") + "." + x.slice(k + 1)); }
+  const [a, b] = x.split(/[.,]/); return b.length === 3 && thou ? +(a + b) : +(a + "." + b);
+}
+const p2 = n => String(+n).padStart(2, "0");
+const hhmm = (h, m) => p2(h) + "h" + p2(m || 0);
+function fmtNote(text, r, frame) {
+  r = r || {}; const ref = /^\d{4}-\d{2}-\d{2}$/.test(normDate(r.ngay)) ? normDate(r.ngay) : "";
+  const refDmy = ref ? `${ref.slice(8, 10)}/${ref.slice(5, 7)}/${ref.slice(0, 4)}` : "";
+  const items = String(text || "").split(/;\s*/).map(s => s.trim().replace(/[.。]+$/, "")).filter(Boolean);
+  let area = null, kd = null, han = null, coc = null, gio = null; const ext = [], alt = [], src = [], seen = new Set();
+  const push = (arr, s) => { const k = fold0(s); if (!seen.has(k)) { seen.add(k); arr.push(s); } };
+  const dateIn = s => { const m = s.match(/(\d{1,2})\s*[\/.\-]\s*(\d{1,2})(?:\s*[\/.\-]\s*(\d{4}))?(?!\d)/); return m && +m[1] <= 31 && +m[2] <= 12 ? m : null; };
+  const timeIn = s => { const m = s.match(/(?:^|[^\d\/.])(\d{1,2})\s*(?:h|giờ|g|:)\s*(\d{2})?(?![\d\/])/i); return m && +m[1] < 24 ? m : null; };
+  for (const it of items) {
+    const f = fold0(it); let m;
+    if (/^can dien xa moi/.test(f)) {   /* tên xã cũ → cột Địa danh cũ (workflow vẫn đọc được từ cột này) */
+      const o = ((it.match(/tên cũ:\s*([^)]+)/i) || [])[1] || "").trim();
+      if (o && o !== "?" && !fold0(r.dia_danh_cu).includes(fold0(o).replace(/^(xa|phuong|thi tran) /, "")))
+        r.dia_danh_cu = [r.dia_danh_cu, /^(xã|phường|thị trấn)\s/i.test(o) ? o : "xã " + o].filter(Boolean).join(", ");
+      continue;
+    }
+    if (/^phien (duoc )?nhac lai/.test(f) || /^bai ghi ngay phien/.test(f)) continue;
+    if (/^nguon khac\s*:/.test(f)) { push(src, it.replace(/^nguồn khác\s*:\s*/i, "Nguồn khác: ")); continue; }
+    if (/^(tong )?dien tich/.test(f) && (m = it.match(/diện\s*tích[^\d;]{0,30}?(khoảng|gần|hơn|trên|gần\s+như)?\s*(\d[\d.,]*)\s*m\s*(?:2|²)/i))) {
+      const v = pNum(m[2], true), tong = /^tong/.test(f), q = m[1] ? m[1].toLowerCase() + " " : ""; if (isNaN(v)) continue;
+      if (!area || (tong && !area.tong)) area = {v, q, tong};
+      else if (tong && Math.abs(area.v - v) > 0.01) push(alt, `Tổng diện tích khác: ${q}${vnNum(v)} m²`);
+      continue;
+    }
+    if ((m = it.match(/^tổng\s+(?:giá\s+)?(?:trị\s+)?(?:kđ|khởi\s*điểm)[^\d;]{0,20}?(\d[\d.,]*)\s*(đồng|đ\b|tỷ|tỉ|triệu)?/i))) {
+      const u = (m[2] || "").toLowerCase(); let dong = null, ty;
+      if (/tỷ|tỉ/.test(u)) ty = pNum(m[1], false); else if (u === "triệu") ty = pNum(m[1], false) / 1000; else { dong = pNum(m[1], true); ty = dong / 1e9; }
+      if (isNaN(ty)) continue;
+      if (!kd) kd = {dong, ty};
+      else if (Math.abs(kd.ty - ty) < Math.max(0.006, kd.ty * 0.001)) { if (dong != null && kd.dong == null) kd = {dong, ty}; }
+      else push(alt, `Tổng giá khởi điểm khác: ${vnNum(ty, 2)} tỷ đồng`);
+      continue;
+    }
+    if (/^han (cuoi )?(nop|dang ky|ban|phat hanh)/.test(f) && (/ho so/.test(f) || !/tien/.test(f))) {
+      const d = dateIn(it), t = timeIn(it.replace(/\d{1,2}\s*[\/.\-]\s*\d{1,2}(\s*[\/.\-]\s*\d{4})?/g, " "));
+      if (!d) { if (!han) han = {raw: it.replace(/^hạn\s+(cuối\s+)?nộp\s+hồ\s+sơ/i, "Hạn nộp hồ sơ")}; continue; }
+      let y = d[3] ? +d[3] : ref ? +ref.slice(0, 4) : 0; if (!d[3] && ref && `${y}-${p2(d[2])}-${p2(d[1])}` > ref) y--;
+      const dd = `${p2(d[1])}/${p2(d[2])}${y ? "/" + y : ""}`, tt = t ? hhmm(t[1], t[2]) : "";
+      if (!han || han.raw) han = {d: dd, t: tt};
+      else if (han.d === dd && !han.t && tt) han.t = tt;          /* cùng ngày, bài sau có thêm giờ */
+      continue;
+    }
+    if ((m = it.match(/^(?:số\s+)?(?:tiền\s+)?(?:đặt\s+trước|đặt\s+cọc|tiền\s+cọc)\s*(?:là|bằng|:)?\s*(.+)$/i)) && !/bo coc/.test(f)) {
+      if (coc) continue; let v = m[1].trim(); const pc = v.match(/^(\d+(?:[.,]\d+)?)\s*%/);
+      const nm = v.match(/^((?:khoảng|hơn|gần|trên)\s+)?(\d[\d.,]*)\s*(tỷ|tỉ|triệu|đồng|đ)(?![a-zà-ỹ])/i);
+      v = pc ? `${pc[1]}% giá khởi điểm` : nm ? `${nm[1] ? nm[1].toLowerCase() : ""}${vnNum(pNum(nm[2], /^(đồng|đ)$/i.test(nm[3])))} ${/^(tỷ|tỉ)$/i.test(nm[3]) ? "tỷ" : /^triệu$/i.test(nm[3]) ? "triệu" : ""} đồng`.replace(/\s+/g, " ") : v;
+      coc = v; continue;
+    }
+    const gioItem = /^(gio (phien|dau gia|to chuc)|phien luc|thoi gian (to chuc|dau gia|phien|bat dau))/.test(f) || /^\d{1,2}\s*(h|gio)\s*(\d{2})?[^;]*ngay\s*\d{1,2}\/\d{1,2}[^;]*dau gia/.test(f);
+    if (gioItem) {
+      if (/truc tuyen/.test(f)) push(ext, "Đấu giá trực tuyến");
+      if (/^phien luc/.test(f) && frame === 2) continue;   /* tin kết quả: thường là giờ kết thúc */
+      if (gio) continue; const d = dateIn(it), t = timeIn(it.replace(/\d{1,2}\s*[\/.\-]\s*\d{1,2}(\s*[\/.\-]\s*\d{4})?/g, " ")); if (!t) continue;
+      const day = d && d[3] ? `${p2(d[1])}/${p2(d[2])}/${d[3]}` : refDmy;
+      gio = `Giờ phiên ${hhmm(t[1], t[2])}${day ? " ngày " + day : ""}`; continue;
+    }
+    if ((m = it.match(/^(?:kđ|giá\s+khởi\s+điểm)\s*(?:từ)?\s*(\d[\d.,]*)\s*(?:-|–|đến)\s*(\d[\d.,]*)\s*(?:tr|triệu)/i))) {
+      const a = pNum(m[1], false), b = pNum(m[2], false); if (!isNaN(a) && !isNaN(b)) push(ext, `Giá khởi điểm ${vnNum(a)}–${vnNum(b)} tr/m²`); continue;
+    }
+    if (/bo coc|nop du|da nop|nop tien|huy ket qua|da huy|bi huy|khong co nguoi|khong thanh|thua e|lo e|dau gia lai|han nop tien|qua han/.test(f)) {
+      if ((m = f.match(/(\d+)(?:\/(\d+))?\s*(?:lo|thua|o)\b[^;]*bo coc/) || f.match(/bo coc\s*(\d+)(?:\/(\d+))?\s*(?:lo|thua|o)\b/))) push(ext, `Bỏ cọc ${m[1]}${m[2] ? "/" + m[2] : ""} thửa`);
+      else if ((m = f.match(/(\d+)\s*(?:lo|thua|o)\b[^;]*nop du/) || f.match(/nop du[^;\d]*(\d+)\s*(?:lo|thua|o)\b/))) push(ext, `Nộp đủ tiền ${m[1]} thửa`);
+      else push(ext, it.charAt(0).toUpperCase() + it.slice(1));
+      continue;
+    }
+    if (/thi hanh an/.test(f)) { push(ext, "Tài sản thi hành án"); continue; }
+    if (/truc tuyen/.test(f)) { push(ext, "Đấu giá trực tuyến"); continue; }
+    /* các ý khác (mô tả, giá trúng đã có ở cột riêng…) không thuộc khuôn → bỏ */
+  }
+  const out = [];
+  if (area) out.push(`Tổng diện tích ${area.q}${vnNum(area.v)} m²`);
+  if (kd && kd.dong != null) out.push(`Tổng giá khởi điểm ${vnNum(Math.round(kd.dong))} đồng`);
+  if (han) out.push(han.raw || `Hạn nộp hồ sơ ${han.t ? han.t + " " : ""}ngày ${han.d}`);
+  if (coc) out.push(`Tiền đặt trước ${coc}`);
+  if (gio) out.push(gio);
+  if (kd) out.push(`Tổng giá khởi điểm ${vnNum(kd.ty, 2)} tỷ đồng`);
+  return out.concat(ext, alt, src).join("; ");
+}
+/* tin chờ duyệt: chuẩn hóa ngay khi tải về (khung ② bỏ "Phiên lúc…") */
+function normPendNote(p) { const g = fmtNote(p.ghi_chu, p, frameOf(p)); if (g !== String(p.ghi_chu || "")) p.ghi_chu = g; }
+
 /* ================= TIN CHỜ DUYỆT (cho-duyet.csv, do workflow gom tin tạo) ================= */
 const PEND_PATH = "cho-duyet.csv";
 const PCOLS = ["ngay", "trang_thai", "tinh", "xa", "dia_danh_cu", "khu", "loai_dat", "so_thua", "so_thua_trung", "gia_khoi_diem", "gia_trung_min", "gia_trung_max", "tong_tien_ty", "nguoi_tham_gia", "lat", "lng", "nguon", "ghi_chu"];
@@ -1276,7 +1384,7 @@ function pendDup(p) {
   return hit ? hit.id || "?" : "";
 }
 async function loadPending() {
-  try { const j = await gh("GET", null, PEND_PATH); const p = parseCSV(b64dec(j.content)); PHEAD = p.head; PROWS = p.rows; PSHA = j.sha; }
+  try { const j = await gh("GET", null, PEND_PATH); const p = parseCSV(b64dec(j.content)); PHEAD = p.head; PROWS = p.rows; PSHA = j.sha; PROWS.forEach(normPendNote); }
   catch (e) { PHEAD = []; PROWS = []; PSHA = null; if (e.status !== 404) say("Không tải được tin chờ duyệt: " + explain(e), "err"); }
   PSEL = new Set(); autoDone = false; if (ROWS.length) autoLink(); updPendBadge(); if (!$("#pendCard").hidden) { renderPending(); autoFill(); }
 }
@@ -1540,7 +1648,7 @@ async function savePending(message, removed = []) {
     if (e.status === 409 || e.status === 422) {   /* workflow vừa ghi thêm tin vào cho-duyet.csv → gộp tin mới của workflow rồi lưu lại */
       try {
         const f = await gh("GET", null, PEND_PATH), fr = parseCSV(b64dec(f.content)), have = new Set(PROWS.map(pkey)), gone = new Set(removed.map(pkey));
-        const extra = fr.rows.filter(r => !have.has(pkey(r)) && !gone.has(pkey(r)));
+        const extra = fr.rows.filter(r => !have.has(pkey(r)) && !gone.has(pkey(r))); extra.forEach(normPendNote);
         PROWS = PROWS.concat(extra); fr.head.forEach(h => { if (!PHEAD.includes(h)) PHEAD.push(h); }); PROWS.forEach(r => Object.keys(r).forEach(h => { if (!PHEAD.includes(h)) PHEAD.push(h); }));
         const j = await gh("PUT", {message, content: b64enc(toCSVOf(PHEAD, PROWS)), branch: cfg().branch, sha: f.sha}, PEND_PATH); PSHA = j.content.sha;
         if (extra.length) { autoLink(); updPendBadge(); }
@@ -1584,6 +1692,7 @@ $("#pOk").addEventListener("click", async () => {
       } else if (UPD_ST.includes(p.trang_thai) && !tgt.con_hieu_luc) tgt.con_hieu_luc = "Có";
       ["so_thua", "gia_khoi_diem", "khu", "dia_danh_cu", "loai_dat", "lat", "lng", "vi_tri"].forEach(h => { if (v(h) && !String(tgt[h] ?? "").trim()) tgt[h] = v(h); });
       if (v("ghi_chu")) { const add = v("ghi_chu").split(/;\s*/).filter(x => x && !(tgt.ghi_chu || "").includes(x)); if (add.length) tgt.ghi_chu = [tgt.ghi_chu, ...add].filter(Boolean).join("; "); }
+      if (tgt.ghi_chu) { if (!HEAD.includes("dia_danh_cu")) HEAD.push("dia_danh_cu"); tgt.ghi_chu = fmtNote(tgt.ghi_chu, tgt, 1); }
       if (v("sau_dau_gia") || p.trang_thai === "Hủy/bỏ cọc") tgt.sau_dau_gia_ngay = v("sau_dau_gia_ngay") || todayVN();
       /* tin kết quả → link bài thành nguồn chính, link thông báo cũ giữ ở link_thong_bao; tin bỏ cọc/hủy → link_sau_dau_gia */
       const afterNews = p._giu_link === "1" || p.trang_thai === "Hủy/bỏ cọc" || p.trang_thai === "Đấu giá lại" || from === "Đã đấu giá";
@@ -1596,6 +1705,7 @@ $("#pOk").addEventListener("click", async () => {
     const r = Object.fromEntries(HEAD.map(h => [h, String(p[h] ?? "").trim()]));
     NUMS.forEach(k => { if (r[k]) r[k] = normNum(r[k]); });
     if (r.ngay) r.ngay = normDate(r.ngay);
+    r.ghi_chu = fmtNote(r.ghi_chu, r, frameOf(p));
     r.tinh = r.tinh || "Hà Nội"; r.trang_thai = r.trang_thai || "Sắp đấu giá"; r.vi_tri = r.vi_tri || "Gần đúng";
     r.id = nextId(r.tinh, r.ngay || new Date().toISOString().slice(0, 10));
     r._tieu_de = p._tieu_de || "";
@@ -1778,10 +1888,11 @@ async function readArticle(p) {
     const ex = AX.extract(txt, p), filled = PAUTO[key] || (PAUTO[key] = new Set(String(p._tu_dien || "").split(",").filter(Boolean)));
     Object.entries(ex).forEach(([k, v]) => {
       const cur = String(p[k] ?? "").trim();
-      if (k === "ghi_chu" && cur) { const add = v.split("; ").filter(x => !cur.includes(x)); if (add.length) { p[k] = cur + "; " + add.join("; "); filled.add(k); n++; } return; }
+      if (k === "ghi_chu" && cur) { const add = v.split("; ").filter(x => !cur.includes(x)); if (add.length) { p[k] = fmtNote(cur + "; " + add.join("; "), p, frameOf(p)); filled.add(k); n++; } return; }
       if (k === "trang_thai" && cur && cur !== v && ["Sắp đấu giá", "Chờ kết quả"].includes(cur) && v === "Đã đấu giá") { p[k] = v; filled.add(k); n++; return; }
       if (!cur) { p[k] = v; filled.add(k); n++; }
     });
+    if (p.ghi_chu) normPendNote(p);
     if ((!String(p.lat ?? "").trim() || !String(p.lng ?? "").trim()) && p.xa) {
       const g = await AX.geocode(p.xa, p.tinh); if (g) { p.lat = g.lat; p.lng = g.lng; p.vi_tri = p.vi_tri || "gần đúng"; filled.add("lat"); filled.add("lng"); n += 2; }
     }
