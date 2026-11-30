@@ -1,7 +1,67 @@
 {
-"khung_da_quet": [],
-"pham_vi": "v3|2024-01-01|2024-01-31|15",
-"thong_ke": {},
+"khung_da_quet": [
+"2026-05-15",
+"2026-04-30",
+"2026-04-15",
+"2026-03-31",
+"2026-03-16",
+"2026-03-01",
+"2026-02-14",
+"2026-01-30",
+"2026-01-15",
+"2025-12-16",
+"2025-12-01",
+"2025-11-16",
+"2025-11-01",
+"2025-10-17",
+"2025-10-02",
+"2025-09-17",
+"2025-09-02",
+"2025-08-18",
+"2025-07-19",
+"2025-07-04",
+"2025-06-19",
+"2025-06-04",
+"2025-05-20",
+"2025-04-20",
+"2025-04-05",
+"2025-03-21",
+"2025-03-06",
+"2025-02-19",
+"2025-02-04",
+"2025-01-20",
+"2025-01-05",
+"2024-12-21",
+"2024-12-06",
+"2024-11-21",
+"2024-11-06",
+"2024-10-22",
+"2024-10-07",
+"2024-09-22",
+"2024-09-07",
+"2024-08-23",
+"2024-08-08",
+"2024-07-24",
+"2024-07-09",
+"2024-06-24",
+"2024-06-09",
+"2024-05-25",
+"2024-05-10",
+"2024-04-10",
+"2024-03-26",
+"2024-03-11",
+"2024-02-25",
+"2024-02-10",
+"2024-01-26",
+"2024-01-11",
+"2024-01-01"
+],
+"pham_vi": "v3|2024-01-01|2026-05-29|15",
+"thong_ke": {
+"bài không nêu ngày phiên": 3,
+"không có giá trúng cao nhất": 2,
+"phiên hợp lệ": 8
+},
 "ung_vien": {
 "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVd2ZGEwckU5YXJ2aHZLYVNHZ20tLVdqR2Z2clo5cHFHQnM4UlJVX0lwSzBpdmpmLW42UHZXRmlxMHlXT2N4R1d6OF81V3U3U3hJa2NHQ0ZkeFFmRlVaaVJJd0U3Y3JseWhSY1ROWnpaMk9TUlJsS1VJRkFvWW03aWthaUpaU0t3eHVGLWNEMkF3VTFHWFY1bG1MUkQ0WGNCdHlUSGVwejdiT01IR2Rsc1NsaU4ycjNYdVpyZUVCY2dyTGhSeGZfaUJURVpiWGFS?oc=5": {
 "khung": "2024-04-25",
@@ -73,6 +133,13 @@
 "pub": "2024-08-25",
 "src": "CafeF",
 "title": "Cận cảnh 59 lô đất được dự định đấu giá ở ngoại thành Hà Nội, giá khởi điểm chỉ từ hơn 7 triệu đồng"
+},
+"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWtDcVJ6R0oxeUNSN1NZam1vRGFYTHNhSWJCcHBWckh6d2FQX09fZFlEMThYaDdHU0pvMkJ3T2dWZlpKX0dsUE9qNFphaDhIYzhCalpZcHNTeUgtbXR1OTRpUXpOS3duZUpzLTFRWEI0dVBxaTloRHpFc01BMWd5NWlXVFpNV3VYOTVuU0xoVmt2amQ3dUZPaGpNdXI5YW9uZ2o2SjZvWDlIMF9pSjZLV3RRVmo1RDRJS3NmSDNCVWJnNlIzYTNuQTJuYWZwWlVETFZEZ1BsYw?oc=5": {
+"khung": "2026-03-01",
+"loai": "khong",
+"pub": "2026-03-05",
+"src": "Tin tức 24h",
+"title": "Hà Nội: Bất ngờ trước giá đất ở tại phường Hai Bà Trưng, Bạch Mai và Vĩnh Tuy tháng 3/2026"
 },
 "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXcxcjNPREp3eTZRRE4xMGVWVFlpb2RUOTNzX3NWdWIxTi1nSjZlbVZ2alk3OURhYWVEcGtXVUlobGh0aHg2NEZNdmxtcXlwRUZueWhoTVhmb2w2am5rQ0UxaEszemJOeXdReUpWU1MwZDU2OEtZeENISVoxVVJUV0p1XzBHM0ZyNVpDRi1DRkY1VEtCUC1US3hjd2ZUbmpBdFduYTJ0Z09FQ2JRQzFKNHllSk1jcTE4NU1kd19OZXRmajlBMXhBTm13UlI1c0ZKOVdvbnlaWQ?oc=5": {
 "khung": "2025-05-05",
@@ -184,6 +251,13 @@
 "pub": "2025-03-28",
 "src": "CafeF",
 "title": "Đấu giá đất Tiền Hải (Thái Bình): Giá trúng cao nhất gần 153 triệu đồng/m2, ngang ngửa giá đất nhiều quận, huyện Hà Nội"
+},
+"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3llSk1jOFM4U25zemZPbU1SY25XQmlOUGVTZXluUUdkeHRMb1Q3cVl2UGx1ZkJiTUI5OWZjR3pEOVhmMnhuSVFXTEpIMGdIY0pjUUdSRHRuTXctMWtKaXhTeVdYTW15N3Q0TG1xWlg4Qy16bS00T0VJOFFUNEk0aldKTVF2U3N2VEROZFB6YnN4dXlJaE94U28xNlhzLTR4cldta1VSUTI0YVdBR3NEWUI4LUlMQTkwYjZHSGJwOG9OcnFfaUx2b0c5X1RlcXMtck5tdmR1RVhyanJ2VThFSFhxRTNxbWE1dE5N?oc=5": {
+"khung": "2026-05-15",
+"loai": "khong",
+"pub": "2026-05-30",
+"src": "Báo Thanh tra",
+"title": "Thanh tra tỉnh Vĩnh Long chuyển tài liệu vụ đất đai tại xã Trung Thành đến Công an tỉnh"
 },
 "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaWk5ajBCMHFvdExQSTBwS1N5cDZGM3pmbmhVUjFqa2FmVk1jQ1NpS2M5Ny1rb29tMFNtbDVQeXZnSGtsNl9McUtidGY0cnY5NnVpT0FQSXY4c1Njd1M5T2ZvNGFZNjE5RGRabkM0cG1MUXExSjNnaUR2VUJIaVMyX04tVDdvSEZzTVFCWmtOXy1LSkpSRHduUm53VVlQTjFQbnM4bG9ncm5iNzhwMm9CWTZvZEdPQ1d4ZWp4VTBORE8tbWJaeFQ4SVBSSE1BdlRsSVJvdDUwTTdpX29GZTFxS3NUam5pdldQQWZuWA?oc=5": {
 "doc": "xong",
@@ -312,6 +386,13 @@
 "src": "Laodong.vn",
 "title": "Cần tăng chế tài với đấu giá đất rồi bỏ cọc"
 },
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDdFZVowTzNiM3Qya3AxWUVzXzJRbmhzX1p2eDVDNjFRSndpZG9LNV9TdjlOTU1kUVAzTzhqVEJ2dHFycDQ5WElsWmFneDlrdDJhS2QzSEdmTnp3eWRRUVp4cWZqbGplNTVhRk9RdXBhcnRNOFBRYThYM1BJX1NOTWZyX1BGSDJscFE?oc=5": {
+"khung": "2026-05-15",
+"loai": "khong",
+"pub": "2026-09-09",
+"src": "CafeLand",
+"title": "Hà Nội sắp đấu giá khu đất hơn 200 tỷ đồng"
+},
 "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkI0Wm9GVkZtZkdta3Z1RkZVZ2pDLXlUb3doZGN2dXBDLXFjRmZyLWJ5ZUQybnl5Q2x5NWt3UDBvbFpRTGdsOFRZdDRrbEVDcWpvMDNqN0pldGVmblpETDZoYU9nNVk3RE14VTVzZHBqOHdoVi1aSmxHd0x5MDR1a254bXBTZ1FKaV9j?oc=5": {
 "khung": "2025-07-19",
 "loai": "khong",
@@ -400,6 +481,13 @@
 "src": "VnExpress",
 "title": "Đấu giá rồi bỏ cọc có thể bị cấm tham gia đến 5 năm"
 },
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1B0cWFTbHNBY3Jnd3FHWFNXdUM3VEJDU3dQXzdCUHExRndhZ0lJcTJJSWZFRmZUOVdBMldiWlFZTTZ4VjZIUmh6M2U4OE1lajNtSmRDRjc5dURkWDZoQ2RpZ3NQM2ZBQkpQaFVxdmtYaDd2UFJ3NlB6N3hFRlZWYzMzdFM2UkwtcTNkU1BPaFo?oc=5": {
+"khung": "2025-09-17",
+"loai": "khong",
+"pub": "2025-09-21",
+"src": "Báo VietNamNet",
+"title": "Phú Thọ đấu giá 116 lô đất, khởi điểm 3 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXVwVThBOFJ0Qm5BdWJHdEF5Z3pHeTZGMFRUay1tNEN4em1JNU45dFJ3SmZMdDh2S3ZMdWhCdEExZ0tpZk1uQXJfVzNweW9SYTZWeGRqZFZCamJlR0xtVGZZT2JieGRZQTZOQmw2alhPMW81ZmZzRnpsUFFuNjlrdTgxOTZFRGgwRU9ZQm5sSHg?oc=5": {
 "khung": "2024-07-24",
 "loai": "khong",
@@ -471,6 +559,15 @@
 "src": "VnExpress",
 "title": "Đấu giá đất Sóc Sơn trúng cao nhất 120 triệu đồng một m2"
 },
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxNT3B5WVlyN1ViTEZPaGNFTkhIV1ljc2xZTjViWFg1Y3NDbEp1QlFEWmlUNnNIWWdnSFZIaEdUNy1hcmdraUN1LUpwY1J3TFRjVUw1YThWSFlOcERPX3N0c1BaYjVFT1VqYnE1UHd0Nmx6bGVpNGtNUHRxZ0Z1SFBPdERlQklqWHdCWVA4TDNILTZCeDFHcEE?oc=5": {
+"doc": "xong",
+"khung": "2026-04-30",
+"link_goc": "https://vietnammoi.vn/an-thinh-group-trung-khu-do-thi-5000-ty-o-phu-tho-202654115212755.htm",
+"loai": "co",
+"pub": "2026-05-04",
+"src": "Việt Nam Mới",
+"title": "An Thịnh Group trúng khu đô thị 5.000 tỷ ở Phú Thọ"
+},
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTR3RGJXd0x2RkZEWHZmTWFKOE9ZT25VN2FTM05zR1pYZWl1S21QZ2Jlb1R5M1RmZkprb3lqUUlKbnNyNFlPSkNNWHR1SlNqTXdncTZhdF9xZUxrRVVMTkotTHlIdFRLc2ZmT09WWEktbnZNbUZyYnBnaDUxVDJKbURhMGZIUFJma1Ftd0dRQUFPbEJuSlE?oc=5": {
 "doc": "xong",
 "khung": "2024-04-25",
@@ -479,6 +576,13 @@
 "pub": "2024-04-25",
 "src": "Báo Hànộimới",
 "title": "Quốc Oai đấu giá thành công 34 thửa đất, thu gần 153 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVNQWEw3azBiMlRDSmpXT0o1VGI5MlUta1FCaXM2dDRhS3VHMUdZcXp3ZVdYbHFqOHc0eFRZdjdzY3o1T2I2M3JSMGhkdXROYXVSekF4eDlHQ2lkY3lHV3RTVEVHYUFQc2VXLWpXNGIwU0FCaWlZWEVlNlNZN0dDZndKVGo0Z1FMb3pCenFzNmlNRk11WVE?oc=5": {
+"khung": "2024-11-06",
+"loai": "khong",
+"pub": "2024-11-08",
+"src": "VietnamFinance",
+"title": "Kinh Bắc 'trúng' lô đất vàng ở Bắc Sông Cấm - Hải Phòng"
 },
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXVyQUNtQTA5ZU94S1k0cjhfNEVpa2o2ZDJGRlc0ZGU0bGRnUV9oY1pvRDdTcERqNTdjWWdweTZEcXY1Mm5qZ0VXQk9EVWNwb0xLRE9YbWNvUm44M3VtekRKa3B6MUhwUWgxTjhwVUJNa2o5cTh4eVVwX2dxcHVzY3FvbHk2QlJ5a0p0c2p5ZU1NZWlFRVE?oc=5": {
 "khung": "2025-10-02",
@@ -564,6 +668,13 @@
 "src": "Laodong.vn",
 "title": "Đất đấu giá Sóc Sơn bất ngờ vượt 120 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzhhSlZpTFhDZWQ0ZHMxZk03X1ZmWGp6Tkh6OUFmOWtKUWNSUjJqeVc2T0ZSRVpkLS1IY2tlaGV0ZkYwQ0hzbVhzb214Q210T3BkUjV6cTFDLTBpWXBhY2FWOFNUV1pLcWdRdXlRU3k0Xy1xTUlLNlNCdHBPVzlGYk9IMlMxOTBUMXdacXAxbGtuTmJQR010Vw?oc=5": {
+"khung": "2026-03-01",
+"loai": "khong",
+"pub": "2026-03-16",
+"src": "VnExpress",
+"title": "Nghệ An dự kiến xây trung tâm hành chính hơn 4.200 tỷ đồng"
+},
 "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0JGRmpobjJ3VGxkQUJUTC1JSDRPdmVEb0hjS05pTzFWcGI2bXJZZ0tmU1NycDZjMk1XXzd5LUl0cVpudGtMX2hVVng0YU1nRTNfSEFGRmlncGRUdzAxNlQyZmlCRWMyVTJoSFdFbzlMSWszZzB2SzNiSkM1c2pIaDdhU2ZkWFdNOWhJMDdLZG5BUkJ2SDFycQ?oc=5": {
 "khung": "2025-11-16",
 "loai": "khong",
@@ -606,6 +717,13 @@
 "pub": "2026-02-09",
 "src": "Laodong.vn",
 "title": "Giá đất xã Tây Phương đấu giá vượt 164 triệu đồng/m²"
+},
+"https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUJlZU5Yc1FoaklIRXdsLUNhVnR4S3B4VE1fdkxxRDc5WW5Ga3dSc0hHNXdfSFU3N1V2aXM3MGFWYjB3dC04Y3VTU2U2c0FDRUJEVndZbkpiWC0zUjdUUnNsS3VraWRCbnM2emNXVEYwX2YzdGZqUFZMLXY0dENYWE82a0VLaTRiWHRJS2h5VXlwWFI0RmV0OUlR?oc=5": {
+"khung": "2024-09-22",
+"loai": "khong",
+"pub": "2024-10-03",
+"src": "Laodong.vn",
+"title": "Chặn chiêu trò bỏ cọc, thổi giá đất nền qua đấu giá"
 },
 "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXE1YlRxcHNyMHI0d2lQZkJoLXE3bmgtUkM4RzZ6WDJWemd2d3VweG5jVkpDbFJMbmV4ZUlHWkE5U09oLXF0dW0yRmtGRzJuVTdodWw1VGNHa3dBb2xaWC11TnZMQmhMbFdjZi0xU00xZTRVQUZiZ1A1am04dDN2VTJ1ZDJGX0RRTUpIMGFTaHpZQUxhOWhSSDNn?oc=5": {
 "khung": "2024-08-23",
@@ -676,6 +794,13 @@
 "src": "CafeF",
 "title": "Đấu giá đất Sóc Sơn, Hà Nội: Cao nhất gần 50 triệu đồng/m²"
 },
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVRkaEJQOW5rU3l0M05kUUZBZjdsbHlxZDVyQnVBNC1rd0pJLVFTcGptVks0eV9jY28yMGlIV3hIWjVzeUdTdXZ4SjJzTXZHZy1OY3FWQm5xa0xPeEprVU5VbG50NzEtOU1TVDVWLVliUHphMXFsWlM5SEEwSzdlWDQ3ZFQ2ejZPUW1INmEwT0plczA5czBPcWszMA?oc=5": {
+"khung": "2025-11-16",
+"loai": "khong",
+"pub": "2025-11-18",
+"src": "VnExpress",
+"title": "Giá căn hộ trung tâm TP HCM tăng gấp 3 lần trong một thập kỷ"
+},
 "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTk0dkhCRE1QV01pZExLai0wMkdNVUVQRHdOVHBmRGtyQWstVnJQcHJYMEFZQUJSNWV2b0pwWnNmVEFpNnl5QVdENExvWDMzQnBHQ09ESGFiRlZNVWpXdVJJN3owclUwZTV3QkhYeXRSd3oxQl9XMzRKejgwS05hdEJiYVNZZkV4d3JFMFdCQnZEazl5ejBoRnlXUQ?oc=5": {
 "doc": "xong",
 "khung": "2026-05-15",
@@ -684,6 +809,13 @@
 "pub": "2026-07-12",
 "src": "VnExpress",
 "title": "Đất đấu giá xã ven Hà Nội trúng bình quân 3,5 tỷ đồng mỗi lô"
+},
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUk2cVFMbjlYb2Y2QnYwU1RrZ1F2akZTR1VwOTdqc0U0WnQwTnR4WVFzOGVpdkZyMkVoelRrNWJnd2ptYUlxZldPd0ZXU3R4Y1Z6VUtxWnk1ZEpzT291NUdHUkp2VW81NXlkazNpMTZYaFJ4UlNoTzBnTk5tcVpHV2YxbW53OGFEVmpYcExuR3BqR3ZvcDZ0bXVmOA?oc=5": {
+"khung": "2025-06-04",
+"loai": "khong",
+"pub": "2025-06-09",
+"src": "Báo Nhân Dân điện tử",
+"title": "Khởi công dự án Trung tâm thương mại dịch vụ tỉnh Tiền Giang"
 },
 "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYzZBTFdMYjJaVW5FS19BNlRjejRtdC1CeVJmRjc0MGNHakhxckFSeklITFY5VVdoMGhwc1FIS1JWWmJvY3BPQXh3NmF3c0R1T0dFbXJrLVk5M2I1ZlJBOS12R1JMRkF4M3I5dkU5UmVIM0FDU2V2QmZYY09qWjFzbTYwTXM5WHoyRGVGX3ZWVU5QQk4wV3h1N29qYnhBZml3YVR0WjBBOEZmSkJYLW10MkloUmR5aTljVVlrMzRxRWxHMVF6S0l3ZThkcTR3RVVjanE1eTZZWTRJVUNyRkpuRlQ3aGpKRHNXWldQMGY4WGVyQWhCSWtrSHR5c1ZUQWlZN0ZsaHEwTW5WaDdQS0l3UktnTzlycGVaU1VB?oc=5": {
 "khung": "2024-06-09",
@@ -742,6 +874,13 @@
 "src": "Nhadautu.vn",
 "title": "Hà Nội: Đấu giá đất Hoài Đức trúng cao nhất hơn 100 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFlkLTU4cHNvSWMxMnJtdUFqY2w4SjVRTjVPb2FLRGhoMzdPNU5uYVlCdDdkNDFELW9tRV9LaGFxSldOZl9EYjhnUWhPSlpVRlNYSmhhLVdITzhqeVRFT0daV0hHSmZkaVNSc1RfSENDQ2JPYmNMMGxEaml3azIxOE0tcVlGTmp1bXdsbFNhcVhQeWk2RnJNRjh3RE8?oc=5": {
+"khung": "2025-12-16",
+"loai": "khong",
+"pub": "2025-12-17",
+"src": "Laodong.vn",
+"title": "Chậm khai thác mỏ trúng đấu giá, Hà Tĩnh thiếu đất san lấp"
+},
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFRselp0UFpsSWgtXzlzRC1HUWxNeGtmdG01c0tXUE5OYXpQYnNnWjk4OEV2QXNyVWMwSlhHVnUyMXJlU1pGZVlsRkFSekRnbnlrQmNEX1N6a2FCS2tGV0pBN2h5ZWZhREVRUnhVZWluY2xTYXZ5aU9QbG5mbjJaZnZud09SellpX2xCdjA4ZVBuLVVGYTFneHhkTWw?oc=5": {
 "khung": "2024-09-07",
 "loai": "khong",
@@ -794,6 +933,13 @@
 "src": "Laodong.vn",
 "title": "Mỹ Đức sắp đấu giá 72 thửa đất, giá từ 4,9 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMingFBVV95cUxPak5HeS1LeVVNV3B2dmtyV3ZZYjgwQzRLWTd0RVBtbTQ0ak1SbzcycEozdzZRMzBsM0tZeHdpVXl6WHhxdnJWdHRHdXlPLVA1VHVDQ1BOYVR4QTlPRkNHWUJ6OG55TFVEdTJMUWktTV8wckQwcFZuRHoxLUllOUctOWJXMHJXVDJOSndneFU4QlVaTi1lRnFWekhyTDhaUQ?oc=5": {
+"khung": "2025-11-01",
+"loai": "khong",
+"pub": "2025-11-15",
+"src": "Báo VietNamNet",
+"title": "Sự thật phía sau những căn nhà 1 tỷ đồng ngay trung tâm Hà Nội"
+},
 "https://news.google.com/rss/articles/CBMingJBVV95cUxQTnIyajdqQ3Y3UEhpTGNsWnY3UE9xM084MFhpcUxHUXFRbGZ5VUI0UUxjUXRjb1RsUDFCcnpKTVhaajdvLUtoS1JiYnRFeHNDT3EzWXB6N2toQ0dlY0J0WDFsVXNWTFh5d3ZzR0xMZ3B6eThCYnlWS2Zfb1FhRDZmOEgzc2JtVGJGNFFJTmEtbEpDcm5OYkhzRGVIQlpqYURJalduN0RNWFhaa0ktZzJNTUN5UGt6MW43ekVqWXhwZGFoZ3pXUFBVcHdOd0ZzMktqNFFGRExzQmFnZzRLaXZwMUVSaDhsc2pIemxfenluY0hTSHZJWnVNSTZUNTMxa0gxS0FMcXhfSFdiT0xqQTZhSnZnYmFOSjlwY0kyaXZn?oc=5": {
 "khung": "2026-03-31",
 "loai": "khong",
@@ -814,6 +960,13 @@
 "pub": "2025-10-02",
 "src": "Laodong.vn",
 "title": "Chênh lệch giá bất thường trên thị trường cát miền Trung"
+},
+"https://news.google.com/rss/articles/CBMinwFBVV95cUxQSU00WnV4Skp1VDB6RmcyS1p0WG5RdU1sNGI1Tm5FN1Jxa0owWTItc2haeE9QWS00eUE0a0xOWjc3Tlh4Z1J3Zk03SnI0ZnNqRW5QRXJrSUdsenladlBfTWhiTzdIQ1dVazhEcTcxanhzSDdDVzNKZmJvQkNnMUFPU3h5SDJIWnBCTG5Zb3pMdGNqdGRzVjExVVE5YkJqZFk?oc=5": {
+"khung": "2025-12-31",
+"loai": "khong",
+"pub": "2025-12-31",
+"src": "Laodong.vn",
+"title": "Sau phiên đấu giá đất, rao bán chênh cả trăm triệu đồng"
 },
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTC1xNFZLMVQ5akZ1LTBsT0k3TnlCZldRV0hEakY5ak1CN1pMc1ItWk1oQ0gtUDQ4UDE5SGMzODNKMjZsSEU4UWxSV3phUkh2emxHYnJlV0pPY00tU3dvRjFDcDFlbWxPMUlIWWpZZGRRRFh0QXBqU0FMZ3QydUJfQlNSWTFxZm1oRWpEb1hPbm45MFIzOHd1OUFzUm1qQl9V?oc=5": {
 "khung": "2024-09-22",
@@ -837,6 +990,13 @@
 "pub": "2024-08-20",
 "src": "Laodong.vn",
 "title": "Hà Nội đấu giá đất xuyên đêm, giá trúng 133 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXU2c0lLMnE2Q1NueTVnMnI3aU9nWXB0Y29RaXM3Zl9nN2R0Sl8yYi1FYnJYZ1AyMG90aGNURTlJcXAwZWNHWGpvM05nUUZoNHBhdUttR2FoM2NiNkdlWFFBS08wVW02Z0FMbkhWVDZzTFBKMld5ZExyODZtYmJGajBLX3pPcXJiWlBCTE5vc2o1aGdWX3ZkcGZlTzRkaTBY?oc=5": {
+"khung": "2026-04-30",
+"loai": "khong",
+"pub": "2026-05-13",
+"src": "VnExpress",
+"title": "Gia Lai đề xuất xây trung tâm đấu giá cá ngừ đầu tiên Đông Nam Á"
 },
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWNoN2dFWnVfaWl2S2hxVmxncURwRVhaRWRaNzFRNWJwYm15cnI0TEVuX1Y5bkcwWHBGdWZBOXZjaDlhN3dURGdfSExFQjFkYUYyT0IwcUpfVkJaNGRORG5Dekh1UU9hQUVpcTZCa0ZUaFVUX1N1RlFCaWc4MkZFd0V4STlzdFVHQUVoZHQzX2c1V1o0aUVCdEhBdnhsUWZo?oc=5": {
 "doc": "xong",
@@ -878,6 +1038,15 @@
 "pub": "2025-03-11",
 "src": "Laodong.vn",
 "title": "Hưng Yên sắp đấu giá 459 thửa đất, giá từ 7 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU5SVGRuUzR3ZGkwV2p5aXg3bDBDUjk3YXEzcWd3OVkxWHY1U1Y2dnRuZFhkVEpLdk5nZ3FpNzFwdXlER05UM3FLMzJGTmtNdVg3WldSMnhIajRYV1NFdDBlblB4TVRuV3ZwaDIxYUZnZ0d5UjB0ejZuZUNzRHB1SXVWQkh5TU5IWmoxbjhCWURJMWI3OFd3YVdjcDFwRzVx?oc=5": {
+"doc": "xong",
+"khung": "2025-03-21",
+"link_goc": "https://vnexpress.net/dat-dau-gia-huyen-ven-ha-noi-lai-trung-hon-100-trieu-dong-mot-m2-4867745.html",
+"loai": "co",
+"pub": "2025-03-30",
+"src": "VnExpress",
+"title": "Đất đấu giá huyện ven Hà Nội lại trúng hơn 100 triệu đồng một m2"
 },
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFlYTGlvbllia2laTlB1QkJTX3YtRklwRTA4RWt1Smoxdmg4M2IxQ0htWWJIa2dCZjlTQ1J4OUhxRHlCVXN3b1FKOHE2YVZmd0w1YWdDNXA3dUFEZ3E5Ry1EVVkzZHA2S2E4dkwzTDBkdmpSa2t3SmNvMlAtaGtrcE5oTUFMeGxVSTYzNXNFNU4ydnAwSEJrcHNaZTFhZC1G?oc=5": {
 "khung": "2025-03-06",
@@ -969,6 +1138,13 @@
 "src": "Laodong.vn",
 "title": "Rầm rộ bán chênh 1 tỉ đồng/lô đất đấu giá huyện Thanh Oai"
 },
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxOalA3TC1RZTQ3TlpFOVZxUUQyU0dnaUIwdjR4YVpyVE4tZ2lCRkNhRXc4d2hPQWdjQU9iLWRoTHpnbkJfbFVEXzNJZkNWSlZzQVo5M1RFQ0x3SVFYYXdOZERkMWJkY1hVQkJDYWlPSWlZOC1jQW9fdjM1VjFMSXhnc1E5VUR3VXZIUDZ0VWgwZmZ1azVjM1FFaXQtM042bmhkaUE?oc=5": {
+"khung": "2025-08-18",
+"loai": "khong",
+"pub": "2025-08-19",
+"src": "Báo VietNamNet",
+"title": "Ninh Bình sẽ đấu giá 165 lô đất, khởi điểm cao nhất 2,5 tỷ đồng/lô"
+},
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkJPTnE1ZGxHS05nOGpCNFZEblRhQmU1dXhGUnAwNG5YdUR5R1lxYlFwTkE2aUQ2NF83RDNRQWVySmVFMjlhWFVqcG40LXBLWXBIM0FBUFZha2U3TGxRLUhNRmNHS0YzUU1vb0k5SXdRUERldW1lWUtzTUNxZDkwZm5XeWJFdHNZUGVCeFVHOHB4aVJfZ0kzQW1TWkRtek5wekE?oc=5": {
 "khung": "2025-12-31",
 "loai": "khong",
@@ -1007,6 +1183,15 @@
 "pub": "2025-04-08",
 "src": "Laodong.vn",
 "title": "Đấu giá đất huyện Quốc Oai bất ngờ vượt 119 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmlVNUM3VXFjbWk2TlFsR3ViNXl4YzVnajYybE9ock93OXBqTklhZkxjWlZGbW9pZGxPU1ZlMU9RTVpMOFV5QUQ3S2xhOTlIb2lKVm9RcE5DdHEzX3RMb004bjF6RHdGRmREMDNCdjBsd1VyZHlpbzE3cHFIVjllenZwRHVMTXFnbnl0emxXcUN5cUpCcEVmelptSWZJVFdzRFE?oc=5": {
+"doc": "xong",
+"khung": "2025-03-06",
+"link_goc": "https://laodong.vn/bat-dong-san/dau-gia-36-thua-dat-soc-son-cao-nhat-gan-49-trieu-dongm2-1474117.ldo",
+"loai": "co",
+"pub": "2025-03-08",
+"src": "Laodong.vn",
+"title": "Đấu giá 36 thửa đất Sóc Sơn cao nhất gần 49 triệu đồng/m2"
 },
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVp6M1Q0R2VfSGRjUlpDSmxKdWszMThWbklkLXRMYzljZm1ST3MyN3J6NlFHdW5pSExXSWRMUmJRa1ZTdURxU3F2Nm00R01BY3BXa3pCclRsZFFINDFmOS1WLVVCT1FlRlVJQ2lFU0FxR2NqMXU2bm51S1Y3M2FaZnhyb2lvYjRkRGxqV2RVRng2bExDM3JUN0VVbEdpMGQ2d3c?oc=5": {
 "khung": "2025-12-16",
@@ -1095,6 +1280,13 @@
 "src": "Người Đô Thị",
 "title": "Gần 80 lô đất ở Hà Nội sắp đấu giá, khởi điểm hơn 5 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXI1SDUyUHVKU2hGVlZna3RaRFZiZ1o4REM2aUNaT0ZmMEI1NDFYMTBnRFB4OWNhQTcyclhIMHEyWklEYlFVN05fV1ZibENTQTFRQXNVZ19pSk1YSUVzNEZNVndJajJhOXBmRFhvZlRudzFWYkNMc1lTb1lLeVVldGtHZktSLWtqZzRSVWttdi1NVTc4WXk5MmN6WjFZd2hVQnVv?oc=5": {
+"khung": "2024-03-11",
+"loai": "khong",
+"pub": "2024-03-17",
+"src": "Báo VietNamNet",
+"title": "Trung Quốc: Chi 17 tỷ mua căn hộ chung cư, quảng cáo thăng hoa nhận nhà vỡ mộng"
+},
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2ZaekJ2Ymk5MXZzUTlFOEprUGVlME1oLVFFTHdSRXFLYmRLWTZiLWpKb2kxb25QYjQybFpHRi0yaXJiVTdUY2p6WGplak9pbXZXVTBkd3YyVTN6dWZPZGF2NUh4VlAxcmVzZTdIWExKbVE5ZnR2MW10R1NucWtLTUo3UTRGTFJPUkdsTWk1eG9tdjEzRDRfZU9QWGRQRHpBVVR3?oc=5": {
 "khung": "2024-10-22",
 "loai": "khong",
@@ -1122,6 +1314,15 @@
 "pub": "2025-11-01",
 "src": "Báo VietNamNet",
 "title": "Hưng Yên đấu giá 114 lô đất, khởi điểm thấp nhất hơn 770 triệu đồng"
+},
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUp5RHZzSVd5Mnhfb0FuMTFBV3pWenp1OEszeG5YcHZRQ2lxX3ZMd1dJS2lHQzlQb19vZmJEWHZLNEZaSm1WaGFmZFZfYkVhVEdHREtUT3N1RXRPQ0FPM2NaWTJXZ1k3OEdVVjgwQWF6YWlScjkyRVlqSlQ3Y1lzekV3bk92VUJKMm9QQ3czUDZ6NEJETEhPaVNCUEhJUUhEVGpZ?oc=5": {
+"doc": "xong",
+"khung": "2025-03-06",
+"link_goc": "https://dantri.com.vn/bat-dong-san/dau-gia-dat-quan-ha-dong-22-lo-dat-bi-bo-coc-20250312150543060.htm",
+"loai": "co",
+"pub": "2025-03-12",
+"src": "Báo Dân trí",
+"title": "Đấu giá đất quận Hà Đông: 22 lô đất bị bỏ cọc"
 },
 "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcThOMUFaazRsZUNhaG5sdENkR1U2M0VSbnZfTWtCWWZRWkxobkowMnNLUTBZanpRTG95SXFLYWtqRGh2VjdDMGVPR256WW51RlBUenNsWm1QNkpuYUlJLVo0VnNDRWgtMVJVUnJaRnhNdmtUZUtqOXczcDVDSWFBdGt2X0RULWExMlU1SFFNWU5lMk5pWmk0Nm5sQ2tWTUtkd0lZ?oc=5": {
 "khung": "2025-10-02",
@@ -1239,6 +1440,15 @@
 "pub": "2025-05-16",
 "src": "VnExpress",
 "title": "Đất đấu giá ở Bảo Lộc, Lâm Đồng trúng cao nhất 179 triệu đồng một m2"
+},
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxQei1XQzFtaXlHYmhXaDZoOVA4QkFpTGNIOUFTek9TWHg5T1FVMU4wVHRyMnJNUUlNY3RNYVRLbFh4ZXdyQ0xaWmtWMXBPSjVXUEpMa0I0OUxTclV4TmUyY2habzJNU0pCXzJJeV9od2xTYWoxVHlqNWREVVpMalF4YnByT2lKZFZWdUM0MDV4ZXhkTktsWXJRSHFSdTlKUHdscVdoNw?oc=5": {
+"doc": "xong",
+"khung": "2025-04-05",
+"link_goc": "https://laodong.vn/bat-dong-san/co-the-huy-ket-qua-dau-gia-vu-492-ti-dongm2-dat-o-hung-yen-1489110.ldo",
+"loai": "co",
+"pub": "2025-04-09",
+"src": "Laodong.vn",
+"title": "Có thể hủy kết quả đấu giá vụ 4,92 tỉ đồng/m2 đất ở Hưng Yên"
 },
 "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMkJOVndNbDJ1eXRsbG83QjRBXzRWa3JBeHJCUkNSWi1BMW9hSzhNVnViNG1TdW0xWVFJbXpGUENtbU1aMWVNNzJnYkRpaVY4Z0Q4SVJkanA5NVo4LW1kT08tQ2ZKdXp4Y3dHZEhMWG5XVVBHLVRUNnMwWGktVVpNZHhyNng1WlBSNENTTkhranpnbDdPMzZHRkg4S3dyVGZoLUxhMVJ3?oc=5": {
 "doc": "xong",
@@ -1363,6 +1573,13 @@
 "pub": "2025-03-16",
 "src": "Laodong.vn",
 "title": "Bán chênh đến 500 triệu đồng đất đấu giá Thanh Oai trên mạng"
+},
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmowaEd4QXREbGxzYkxPdmc2bjNDdm93MmtIZGVGZU5zelJDS2dYejRtdWJuQXEzTjdrTWFJMnRMdTY4VEl3cHhjVmI2RnlnSVo4SU9ibC1DYlZNdzd0eHRqUEFzNDJ6UmxrSVMzRWhlOUM3UC1vcXFFNm1DWmhyTDZWRFBzdTVCNW5GQ3hjMy1rU0dLMEFmR0NuOFlKYU9fZ2VQZ1J3WQ?oc=5": {
+"khung": "2025-10-02",
+"loai": "khong",
+"pub": "2025-10-04",
+"src": "VnExpress",
+"title": "AEON xây trung tâm thương mại đầu tiên ở vùng Đồng bằng sông Cửu Long"
 },
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2lvTS15UjFlcENDQkFlQzZ6WTFLc0cyWldSRzZSWUppT3RfTTJicnBENmxNRWJkWmF1Uk1HVUptdHlaR3d4TlQyU3p3TE1fTkxNNUhFeDdqZ0JLT0UzZWswTjF1NTgtTWZrMGQ0cUI0N001RVpqeUxMOVE0YnhmdTFORE10QnFKQjhadFBCX1d5SGhobWRibVMyTENBb2Y2V2FieFAybw?oc=5": {
 "doc": "xong",
@@ -1553,6 +1770,15 @@
 "src": "Laodong.vn",
 "title": "Đấu giá đất Hà Đông lên 262 triệu đồng/m2, gấp 2 lần thị trường"
 },
+"https://news.google.com/rss/articles/CBMiqAJBVV95cUxNdFB2YVZwanFNcmdmNEgteTlxUW53MjhMM0wtOEhOMDNud2xhU09aRVI2czBWV3g2bk1PMUNma043bFN4dXRSdWd2TmxDZHNsdkpNTEZaMjJtSVJVOVp5eDlLbEtxRTgwbllKLXNnRWcwTDh0Q2VtOGZkNUV4YlFIcXRfV1h2RkhNMEVERjRnRURoQ0ZGUGF4M1loMF8xT0hSVGpYX2p6VnVyaUZpMlNhTFo1R292UWxmWkJESWtDSk93UkU1dWJ4RE5GRFlROTNqT0RjZGZLdzk1Mk16OTZXcFdTQmJhYlFPNFRQZFJseC01TGJYWi1nZFU0WWZaakd6MmFMVkpLRC1TS2d4VGhzQ09nbXlsdm1jTFlaMHRBNUhnNlN4MDJxMQ?oc=5": {
+"doc": "xong",
+"khung": "2025-05-20",
+"link_goc": "https://cafef.vn/lo-dat-vang-tri-gia-900-ty-nam-giua-loat-du-an-cua-vinhomes-hoang-huy-agape-holding-chinh-thuc-duoc-ban-giao-sau-gan-nua-nam-trung-thau-de-xay-khu-can-ho-2900-ty-188250521144839575.chn",
+"loai": "co",
+"pub": "2025-05-21",
+"src": "CafeF",
+"title": "Lô đất vàng trị giá 900 tỷ nằm giữa loạt dự án của Vinhomes, Hoàng Huy, Agape Holding chính thức được bàn giao sau gần nửa năm trúng thầu để xây khu căn hộ 2.900 tỷ"
+},
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMERHSW5PQjVBc0kzWDhZcWVCRGx1SEF3MGV2WGtlb0NlSm5VT2dCVzNYY1FCMjcwc283eWlCazhTN0ExbGJlOEFka1VpVmdTV0NJQ2tOdms3SjMyd1pad1VvR0xDYnZyRkR0VUswR1hQajlpMHdEaWF0TWZwMDRZNWVCRFcwbDlyOGV6UjNiZGcwczU3RGp1c2paNDlwMUhlWVB2V2prb0ItQQ?oc=5": {
 "khung": "2025-06-04",
 "loai": "khong",
@@ -1577,6 +1803,13 @@
 "src": "CafeF",
 "title": "Công ty con của Văn Phú trúng đấu giá lô \"đất vàng\" ở Huế giá 538 tỷ"
 },
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjZXRjIyVkZveWs5LS1qNS1UdW1tMGlFb2x0eGI4Y3hxVmV4VmI1TnczMzFJQkttY2ZUTzFZZ05TQ01qcTlZU1l2MllkanFfVDNhcnU3QVloaDBmSzlZNTYzc05mckJHX1FIUjh2b2tEdEh6cW11WE5uV3g3eVJUOXd6clVMMjZ1N3M5VlJIOHBpWVh0U2lyLVQ1ZVhzM2tSSG5TZVhvc01nQQ?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-09-08",
+"src": "Việt Nam Mới",
+"title": "Hà Nội đấu giá 33 thửa đất tại xã Mỹ Đức, khởi điểm 4,8 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlFmckdmT2xBRDY0Y2h0R1dWYUFJMExPekk3dmt5R3BMdTU0RWgzMXRmSUF4UXo5c3c0bEdhNVVCSTQ0d1g1Vi1uSm40cFJJNThZcW9qVk4zX3BGOE9iLThrMlRWOHhOdzBWeTl1QVVDVEhhbk5aQzFrTDRhWUdvR2VfZkpyeFFheEd0R3ZYR3BuQklTampHdDh2ZnZxaFFES2psT3VrcXZxQQ?oc=5": {
 "doc": "xong",
 "khung": "2025-05-05",
@@ -1585,6 +1818,13 @@
 "pub": "2025-05-12",
 "src": "Laodong.vn",
 "title": "Đấu giá 34 thửa đất ở Thạch Thất, cao nhất hơn 56,5 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1dXd19BMkJZZ25oS3RndXg2dGVSRjV3NGl6ZjMzV1VqQ2JzaVZrUE1EaVkxbDdmbVEwdWlJU0xrY01WM0NMRHh6ZDltLUdhRGlrZWc3UVRGV2wxVlBZWVBXUnZ4T2J0RGhHc2RPSzRlOWJBRWpRTV80djZLUllCSkRVS215MVpqMkNic0xpcHVyb0lJbFZkTEdhMGlwcldaSmliSDMzM0taQQ?oc=5": {
+"khung": "2025-06-19",
+"loai": "khong",
+"pub": "2025-06-26",
+"src": "CafeF",
+"title": "Giá đất Đồng Hới tăng gấp 4 lần sau đấu giá, có hiện tượng \"gom hàng\""
 },
 "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWQ1eUZHZVowVGFYLVkzMHBwNnpaVjlUVERkUWhmY0wxOTJvcF93NG5EQUp2MnNTUXJvdU5GSGs1dmF0N0RkdmxhWGVVS3QtQWZCU0V5R09YMDFJMzNnVVl4SUxsUUNENEs3Z0QxWTVLOWd5N2tWU1VsQUthV3FjRmxfY05iWjdxRHVlLVFQdXBzY3lGVXVOR2VLZ3JNSUU3OHNBQ2Ixb3BGdw?oc=5": {
 "doc": "xong",
@@ -1682,6 +1922,13 @@
 "src": "Laodong.vn",
 "title": "Một huyện ở Hà Nội đấu giá đất thắng lớn, thu về gần 380 tỉ đồng"
 },
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzRyTlNIUThCN2lXVlB2RUljclU3ZDNNWEF6dzhQRHlkZlJnZXowRU9QcDBxOHJDOGJnMGtUWXRQWmEtenZpZklqU0EzSUNDWDVVVV9LZEFXSVZJRlZVOFF2T016ZHdzR2dxck9PdFlncFFzdGI4bW84NTI3Sml3RlRteUNoQ1g2UTVEVVNoaE8yalJlY3RKUDAtaERrM25ydXlDckRjV1haMEE?oc=5": {
+"khung": "2024-02-25",
+"loai": "khong",
+"pub": "2024-03-04",
+"src": "Báo VietNamNet",
+"title": "Phú Yên sắp đấu giá 266 lô ‘đất vàng’ gần sân bay, khởi điểm từ 2,4 tỷ đồng"
+},
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUFYcHJHYTh0d2IzQlplN1JwWUNxamFZQTFlazVYR3h3dmNLdDkxWUFsWkNpdUdpVXZLM21Wc3JBYjkyN2xpS2ZvTDFJSWdCR2dDQzdJVDRQY2ttc3VBZERjUmRySXFLT1EwM2dnRzd2emd1d1Nka2FDYnRLZDZEZXZKZWRTb0tWNUczWnZNbmE3OGZ4UGZyTkxRQWx0a05yOXBMZVlvOW53azdU?oc=5": {
 "khung": "2025-05-05",
 "loai": "khong",
@@ -1751,6 +1998,20 @@
 "src": "CafeF",
 "title": "Nhiều lô đất tại ven Hà Nội được trúng đấu giá hơn 100 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHdnLUtMTWM3NWpXMlpabHp5VV9KcGRmTnFWdDlMS29oQ3k0WTBfOXNkb1pQY1doNmluRXgtM0ZveUl5NDRTenN3V2tLVi1ZbzVmeUFvcTlPU2hSZzFWSjI2Q1ZNM3NpazNKZ05WUm82OTJ6VmZlbTJEZVZpQkFzdVpRV29Ca1NOWU9lWFVDSS12enJOejhtRGRhc1Rac2lqMG93SGpiUlMxR1dC?oc=5": {
+"khung": "2026-03-01",
+"loai": "khong",
+"pub": "2026-03-12",
+"src": "Báo VietNamNet",
+"title": "Trúng đấu giá đất, trả đủ tiền nhưng chưa được cấp sổ đỏ vì lỗi của chủ cũ"
+},
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2stZXdDc1U1Z0ppdzVtRUVBbmxrT0NBSkhFak1aMndpMlNsYlVhSHZHTDkzY1BFQUJNRDhMM3ZkSTdVUjJmUDZhM0xzcjBzLVcyMTE4eUp3NG54cWxWZ0ZBT3FiZFhGS0ppeW1qcEF0S28yX0F0Vk5IQUlPS2VCTDRpZ0hrTmpnLXdQX0VKR2I3b0NLVEtZN0hsRGYybXJnaFF3VlRxeTVZZjFX?oc=5": {
+"khung": "2026-05-15",
+"loai": "khong",
+"pub": "2026-08-29",
+"src": "Việt Nam Mới",
+"title": "Xã Gia Lâm, Hà Nội, đấu giá 13 thửa đất ở, khởi điểm 44 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0FRdTdySTFJeTVkSlZNT2x4NnVHd184ZlVoRzV1ZmN2aTFYTU1XX3BjVW55Zk1JaHVaOTUyODU5R3BUd1p6aUhOQjdkSnBNRTJBR05tb3RQV196YXA5eHFWbEkxdm1BMUdFQ2lRYjVEQUYxQnJrT1dielk0Y2pYYkF1NEpBd2gwR2dUZ29oLVpKZ0VVdEZDazNqZy1EaDVHTVRMV1NpaGxSWHAt?oc=5": {
 "khung": "2024-03-11",
 "loai": "khong",
@@ -1771,6 +2032,13 @@
 "pub": "2025-01-14",
 "src": "Báo Đại Đoàn Kết",
 "title": "Trụ sở cũ Bệnh viện đa khoa tỉnh Đắk Lắk được bán đấu giá hơn 568 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkl1dXBwVW92a3NrUU5KTHJfRjJ6ZnFSWEc2S2FsTkVQRzNBWWh3VnF2RlQtQ05sLWl1ZWxuVjRWdERVazNoQVFIT1gtaUh4Z25DOVNaWjBiUHMyM3E3czlqWnI3UzFMZWtNLWxBQmFNSHJBeHFwVEdNZGdyaDEyT29mR1dfcXJ6eFduZFluVFIwdkJwRjF6N2RMaHhRNWUyUXNxa19PWG5PbWlSU0E?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-03-21",
+"src": "baochinhphu.vn",
+"title": "Đấu giá tên miền “.vn” lần đầu: Giá trúng cao nhất đạt 1,584 tỷ đồng"
 },
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEpQX1dwRUxpN19GbGIyUjBLRm5WMVpscG5zVXI2dTdSTk5lSVMyZENKVTluZUhUZFN5NTk2Q2FLVWh5NE9xM0thX0ZuOE5MNEg5XzI4b2twcERsc1hER0pKSjdLRzVMQTZ0RFNpdHdqbjZiSGJlVXROQi1SaTktbVlGdU5OVXlUeXRKZUN2T0lpTk5zUTdrTGVXYnpwaVpsUW5adF91V2UtSVh5b0E?oc=5": {
 "khung": "2024-07-09",
@@ -1799,6 +2067,13 @@
 "pub": "2024-12-03",
 "src": "VnExpress",
 "title": "Hiện trạng khu đất đấu giá huyện ven Hà Nội được trả cao nhất 30 tỷ một m2"
+},
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxObUVRTms2bUVGTFJVeGdGaFJtUjk1eS16VnVndmxaVEMwMVQyV1h5LW1yS3czQXd3SGI2MGlESUc2aWpvcEc4blhodlc4WlpQWEJ5Wk9CaUM3LVFrM01xck0wRE1kcnBBUnRqNHVZOEQtbzQ4NEV5TWVvUDJBa1lldjk1bTRWb2E2OHZfTWxmQzlwb1draVdZUnppT2FDSWR4R1JlMXc5aWNQWFU1ekE?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-08-09",
+"src": "Việt Nam Mới",
+"title": "Hoàng Mai, Hà Nội đấu giá 13 thửa đất ở, khởi điểm từ 43 triệu đồng/m2"
 },
 "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1R6UURxbnd3VlV6YnJjeVVmVjcyZVZQZ1U5V1BGLXNkMnJka0FlTnUtTEk2b2k2TVp4eThKRUZLcXNZb0dxTUpMYXdJdWwtYTd2UXk0MzVNMW9jQWNtcDZrT3ZmVXJ1RXZBT2lZeEpVZjF6Y2s5aU9xelZVZ2JXMzA5VDFfQjl3MnhERGxqWHRmSWR5ZG5ydGhGVW5fTVE3ckVTS2Z6Qk9qeWNPV0E?oc=5": {
 "doc": "xong",
@@ -1859,6 +2134,15 @@
 "pub": "2024-06-11",
 "src": "Laodong.vn",
 "title": "2 huyện ở Hà Nội bất ngờ thu 61 tỉ đồng tiền chênh từ đấu giá đất"
+},
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWZVcjdoTzhMalI5WV94ZnZBQ2ZEc2ptNnBYUGdpSDRrdnhfWm1KVXRfc3R6dEVFT3lZUFA2cXdaNGVwV29ybW5rS3dKc2NqWWhLNUZUemF5c01Db1dPaXRnNTI5Z1duSjk3NlRpMXpEaU9pbVdqRVlXOGs0Z01zSkJqSkhFNTk4a3JMeUYtWHdDT3pVYmd1ZEw3eXUwc3lYVVRlRVRJdXJRanNWeWc?oc=5": {
+"doc": "xong",
+"khung": "2025-11-16",
+"link_goc": "https://baodauthau.vn/win-home-dong-van-trung-dau-gia-khu-nha-o-do-thi-tai-dong-van-ninh-binh-post189701.html",
+"loai": "co",
+"pub": "2025-11-28",
+"src": "Báo Đấu thầu",
+"title": "Win Home Đồng Văn trúng đấu giá khu nhà ở đô thị tại Đồng Văn (Ninh Bình)"
 },
 "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNERpcExraXNvQWZlZG1NbURnQTNfMFpHMFRsUVF1SkVJTjFka0hkM1ZsSTQ1WWxIZE0yaHFXZTdUTkVtWVNWYkNtQXo3OXI4Z1ZoN1lJM3g0bUNWX2FpQzNOaXFfalprR2xYV1ZfOW5UREJLZ3ZPb2IxNjQwYlpCT3EwVzU0SVcxakUtVGZRQWlYX0loVWxxSE45ZE1VSkg1UF85TXgyMTVmMjhHeFhN?oc=5": {
 "doc": "xong",
@@ -2053,6 +2337,13 @@
 "src": "VnExpress",
 "title": "ACV đề xuất xây trung tâm logistics, khu phi thuế quan tại sân bay Long Thành"
 },
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUt3bFprSGpQUWE1M0tyZUFoN1AzdWtUM3gtLVIzT2ZJdXQ3RGFoWHJXSWlyT2hFUE9BVTk4aTUzMlZyc2l1YTBZQ3owVzc5ZFRHREkxVWN3UGZzLXZiXzhCVmt6Z1huZTM2SGMxNFlfNHFYQk5KX2xnbG12eHdzQnZkNEVKMHotMElTY2s4OUduZmQ3RTBFa1pPUnVsY2dRQ2VhZzZNT1RWSlh3M0pITQ?oc=5": {
+"khung": "2024-04-10",
+"loai": "khong",
+"pub": "2024-04-18",
+"src": "Việt Nam Mới",
+"title": "Bản đồ quy hoạch sử dụng đất phường Trương Định, Hai Bà Trưng, Hà Nội đến năm 2030, tầm nhìn đến năm 2050"
+},
 "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdyem9kR2FvcktxejA2TVpwemVxdHhxbUlMeEFXWUREQ0xkaWZXOGttRk5WSXBhUWR4X3JxMk9HTzJrZHNrUnZpZkUzREN2X2hDWXJzX2VkODRlSmlGX1U2WUluLXpUblBPTmlKVEczeTYxVFV0QkUzZUNacEFJZjNscWZWMVM0dWRHRDk4MUtwbEoxbkczTERRYzAwUGxPaDF1X213eXNvNWRMYmYtMQ?oc=5": {
 "doc": "xong",
 "khung": "2026-05-15",
@@ -2075,6 +2366,13 @@
 "pub": "2026-01-17",
 "src": "VOV.VN",
 "title": "Gia Lai đấu giá Dự án Khu đô thị CK54 với giá khởi điểm hơn 2.200 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmMtZF93b0JicUhRQ1ctZHhBSWlBU2V2SGY1Z2lYcTJuVGk1UHFrVHhHdTF6TVllSzNQNDg1Y2NodEpBMzU0Nm1lWXo0VjJBZWtvT0xBUENoMTJGTFNQeEplV3FKMGVhVzR6NXlzclBLdnV6LTZRQmVxcjk2SHNvT1NJYjF0Z3AxdFdBSE5KTUt4Q0E0TzNycDJ4c1VBZkxRRzR5alg3Wk16ZkpGRGh6SQ?oc=5": {
+"khung": "2024-08-08",
+"loai": "khong",
+"pub": "2024-08-20",
+"src": "Báo VietNamNet",
+"title": "Kỳ lạ công ty trúng thầu nghìn tỷ lại 'chây ì' tiền phạt 170 triệu ở Vĩnh Phúc"
 },
 "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb0RLQVVPczZjMUdoTVJhdi1jQVhJaHBhb2todHU5OHo5T2hlZGxIYTNTV1dlWlFNWTFzNWJJZG80TGhQMzUxbDJyY2FlVUZ1bVAtek1mNUFLM1d0WFdQYXNDQ1pZX1FPWWZ2QThEWWE2eEtrWnN2RW4tRkhxeXpGLWNrcUdfd01QZHc0UEVNQlcwTWp1enpweGZHR1hJcnhrRXNpUkdtb1JkOVg0UG1zUw?oc=5": {
 "doc": "xong",
@@ -2258,6 +2556,14 @@
 "src": "Báo Dân trí",
 "title": "Đấu giá khu du lịch ở đảo Cát Bà có giá từ 3.000 tỷ đồng"
 },
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQy00ZVR5Ry1yTG9pQW1uQS1mVHVwbnloYlktcXVVSUtWTC1YdUZ1bnVSN3ppMWM4d2FpVkZvMDJnRU5RaC1uQkZPT2ZxQ3J0NkxSYlhxaXZpcy1YcWFEMldJM2gybjZyQU04VWpybU43d1pBNU9MRHV1aWNCWnFGNTVBLVRGRXl4SFpTNWJFYlNvbWJWZlBianNocGlsalo4c0tiMlN4eWtNaTdIMG9DRjBR?oc=5": {
+"khung": "2024-12-06",
+"lan": 1,
+"loai": "co",
+"pub": "2024-12-13",
+"src": "Báo VietNamNet",
+"title": "Người trúng đấu giá lô đất 262 triệu/m2 sát nghĩa trang ở Hà Đông đã nộp tiền"
+},
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHJQY0l3bjN6RTg2QldjRmVkSS1HR3RaQVVNV1FmVmprQ1ZTdnVBb1F4UVlqUU1aREtwWk5ZajZfWnQ5N0oxNHpGOEJRZVVtNkdCb3A5RDJDU24ybWNxdDZVV0pUS2EtR19CalRuU1Nkb1pVQV9nbEZzN3R5R2NtMHZvd3dMMUlkWUFPUlZQTjNuQmpiVkl2bUgwNVJJb0lkNUQ4S1B4QmppUWFoM2N2NTZR?oc=5": {
 "khung": "2026-05-15",
 "loai": "khong",
@@ -2321,6 +2627,13 @@
 "src": "Báo VietNamNet",
 "title": "Bình Định: công bố DN trúng thầu dự án thuộc Khu du lịch biển Nhơn Lý - Cát Tiến"
 },
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUhYT21XM2NTM0tzZlFCMHpaUDlmcmdZcExiV1owQ1FPVWM4a01KTUV1anBrVTlCUjlITUpPNzFaNlh0M2dCUUhJeVE0eWFiSkYzQzZxM0ZNbTdoSTJPYWlJaTNVMU16UGxyZFNnUU5yaW9iZUt4M0pPRlQ0dFc1alVsT1FiN2lfamZvX293clRFQ19wUDNiMG9iUDBROHBFY3FGZDFJYnlZeXphU3k2R3J3?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-08-24",
+"src": "Việt Nam Mới",
+"title": "Hà Nội đấu giá 48 thửa đất tại xã Ô Diên, khởi điểm từ 24 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0RXV1pPX2FnRFFaTXhNd2kzem9iaHdjNklvLTAyQnh2bDdlWm1rbHhlZ3FPekFTcE9Pb2FSOElLcHpMeWRqYm93ODJOazhJNWE5a1Q3SUJSRFhDTVVRUERtaTJHbmUtQ2VocmtMZGZRNkNKel94N3RENWFtckpEWDVROHJKUENJSTRVb254QU9oVTdBbmVwWVpVbFNyaHRKalhyTmp4bXBMZVFldmFxeDhR?oc=5": {
 "khung": "2025-10-17",
 "loai": "khong",
@@ -2373,6 +2686,13 @@
 "pub": "2024-12-06",
 "src": "Báo VietNamNet",
 "title": "Bà Rịa - Vũng Tàu đấu giá 2 khu đất xây bệnh viện, giá khởi điểm hơn 500 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZU1YcldpaTZuREc3TmpXWlEwY3ZWc0dfTEZva2E3RjYtT2YxZTBOQ01aTzFsR19VaHEyd2JYb3prNGZiZlRBNHM0eURVcUZiYUJVWWMxTXRPbExrbEJfcGFLQlZBYVBranBfSUNncDB6ZUV1YlMzVXdBamk3TjQ0VV84dDRxcktpcENjMjlVblBUc29mSE9aRDJPWER6WWhObzlsU1NCUm8xQ29fOGJOVldn?oc=5": {
+"khung": "2026-05-15",
+"loai": "khong",
+"pub": "2026-05-18",
+"src": "Báo Đấu thầu",
+"title": "Transerco trúng 3 gói thầu 387 tỷ đồng cung cấp dịch vụ xe buýt tại Hà Nội"
 },
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjRUbnA3U2xjMnRoRXdRZUlUNUo4bTB5RHhZWXhSMGFYcy1ialhEdlQ4TVpCaF8wUWZRRnE0QWRIWUN6VkprbXZoOENWRVcyTkE4LUhxNXlHRnpBTjNiV044UTl1a1FPU3pZWVM1eFNyYm5CNkhydUVWQ0lCQzZaUVlEYjNuY1lCdjFYc29PVFJUTy1BMGV4a0U4dW9waUV0Y01MWUhjU29ERER6aDNRdGFR?oc=5": {
 "khung": "2026-03-01",
@@ -2488,12 +2808,26 @@
 "src": "Việt Nam Mới",
 "title": "Huyện Quỳnh Phụ, Thái Bình đấu giá 7 lô đất, khởi điểm từ 6,7 triệu đồng/m2."
 },
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzVJbEtKZUhwUWViUmppaTk3MFFmNGNsWU92THI4THlvaVYxZ2twLXlaeXNoSnJGSU95MngtNF9iMDRVYWJNU0tTbExXd1l0MmFBQzdxOUpubjFDU0FDa3lMX2NiRlNFTUtWOTc2MHo0TFlzS2FjaDhLQjNrcjZpUS1QTFdrSWo3c05BTEtjVUY4VTRPWnI5VFJEMWpjRzVuZkZOZUJjV0NBZFdVYzB0Y1FtN2I?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-08-24",
+"src": "Việt Nam Mới",
+"title": "Hà Nội đấu giá 31 thửa đất ở tại xã Đại Thanh, khởi điểm 48 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa19nSDlWZGVxa1JLdEdld0VKVks2V3lfSmREcWF3SHREdFVmVGd1aFRsNHY2d0Q2N0FxcFBia1Y3b19meTBqb0lvc1lIRjJjMGZwN1h5M3hnSGxfZFFTUk9BN3g2U0NHVDJXMlBLX04wUzRmNEZCd01OMklLeExvc3U3M1N0SFdiVjlfSW4tajdjakpQeVJHNVJNTlpwSDUzcW53Z0NOZ01UWDlQZEp1NFJpRVA?oc=5": {
 "khung": "2025-12-31",
 "loai": "khong",
 "pub": "2026-01-09",
 "src": "Laodong.vn",
 "title": "Sắp đấu giá 29 thửa đất tại xã Thanh Oai, giá khởi điểm 14 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXhlZDlicXp5WHRia0V3U192XzRPaU9qVU5hazkzZi1YYkQ4eHNYWUNGVHhUN1BpT1ZvVzRZcFV2YnVVcTVKV2xHYVFYcElNbVdEWUY1WFZrRlYyenJxNnpJNUFZbjFFUXJ2VlVIbWZqeGY4ZXFNMUtlRGVxdWJLSFZISjU1a0tUUTFHXzNZQVpaZjBjd0dxZUlhZm5PSm5EanpROFdrUllJRjFDQ0ZSa2FDVVc?oc=5": {
+"khung": "2026-04-30",
+"loai": "khong",
+"pub": "2026-05-01",
+"src": "Báo VietNamNet",
+"title": "Thay đổi quan trọng cần biết để mua căn hộ 70m2 giá 1,7 tỷ sát trung tâm Hà Nội"
 },
 "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEt4QnJYOEdDbkMzb2dSc1JBUG1tLUhWWTNZWU9HTnhQYmZBd2t2M1V5UGM5N2IyOXdLMlZENnZfemhjRElmR3BZWUQ5Y0hlQzNNYUtzUEh4enVhMUVUV0ZpUDItZjd4RjJCM05SclFGWEpzYXpNaUFfTDZhaVVnQUhpRFZsQ2o4OUppWXFUM2pqLVVVWDNWYk9LWGZodHdnd05mRzRxaXFweWlYNnFXaVV5Ri0?oc=5": {
 "doc": "xong",
@@ -2571,6 +2905,13 @@
 "src": "Laodong.vn",
 "title": "96 lô đất tại Ninh Bình được đưa ra đấu giá, khởi điểm từ 7 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMitgFBVV95cUxNanMtektZbGRiSGVDVVllNFNYWlA0cHowbHpNN2NaYlgtUHJwZVp6MTBZd0g0WGtYT1plcEtSVjl6VGNsR2xSVml4bDJQU1Q1aDZrM2VIMms5OGdVenZteFdlQ1BPbk4xVElnS1djVm5CcVlwZzA5Q1V0bVJPeEkzbGlpTENPdTlneFl3anFLQTRRR2VZcVpkNmlTb1lqRUJ3NzVlb3YyY1hIaHF3Y3E2NkNCMGlYQQ?oc=5": {
+"khung": "2025-11-16",
+"loai": "khong",
+"pub": "2025-11-16",
+"src": "Việt Nam Mới",
+"title": "Ninh Bình đấu giá 292 lô đất ở tại xã Định Hoá, khởi điểm 4 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNVp4YjA5UlJuVnUtZ0V1Y3VxTC1QR2hwQnFLYmpBNnBDTm5BekQ0NlFmQTN4WTFqd0VPeGlYWUVESXo1cmlfRnpWRmZYc1lJcUNhMXpjVXFVOFZRNEh1cEUzU196TjRFcGhjU3FxTlNhbE1lVG40dHpwdm56VkpuR0plOHJhWDlvSW9YR0pvRW9idXM5b1pvMU84TW5rb2EyWWVIN2lTRTFRQms3Tm83RXA3Rmw4dw?oc=5": {
 "khung": "2025-11-01",
 "loai": "khong",
@@ -2613,6 +2954,13 @@
 "src": "Báo Thanh tra",
 "title": "Quảng Ngãi: Hủy kết quả đấu giá 7 mỏ đất san lấp"
 },
+"https://news.google.com/rss/articles/CBMitgFBVV95cUxQYllDbUlwMFNhUVctVWRINFZmNkR0ankybnFNaExjNjhLVkhOSlpRRnhmVlY4RzNLWWN5clY5bldGVnljdlVYWVJpam1NVGJ5T1Z5U1NyajRLeU9CWjBSempjR2VEVDVPVEEzMWZiM0d6OXYxYkFia3F2RksxWERMWUxjMmdmajZpa2I0c0ZRSmxaYVcyQmlIdWZRY1BYWnNGdnNlSVVPRjRZb0JDSHJoTjctYVo2Zw?oc=5": {
+"khung": "2024-09-07",
+"loai": "khong",
+"pub": "2024-09-06",
+"src": "Việt Nam Mới",
+"title": "[Photostory] Tiến độ Khu du lịch sinh thái Nam Ô của Trung Thuỷ tại Đà Nẵng"
+},
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXFFU2o2OWlaMmV4NTB0ejdINWgyVm9ucURmcHVPdS03YjBMNmhvNWZCb3gxY0QyZk5TdU9UdnIyY3FUajZ2dzNTYkFORHRkbHllSlNWVlFWMDFfNXVlYmQ1MmloT3Q3alpqVFExQU1DSEZHNXNzYm5SVUJQcFVVcHJhbDZ5QkxwbmNpMVpOWTh2Y3g5a3E4V0xOYnpUZmF6TDd4UmJBVE9LNDhSYW5fYldIV0t4SjQ?oc=5": {
 "khung": "2026-05-15",
 "loai": "khong",
@@ -2626,6 +2974,22 @@
 "pub": "2025-10-02",
 "src": "Tạp chí Kinh tế - Tài chính Online",
 "title": "Lộ diện hai nhà đầu tư trúng đấu giá đất \"vàng\" cửa ngõ sân bay Long Thành"
+},
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlNTS04yMWllWXJacVFuY2p5dEc0X0lYVzlrZDhPcmI1U3k5c0RZNGpHSXl4V0xSTVVhaUhfN0JWVWEzT2xvWkEzMmZQdFJBVFprQzQ5RGRVeU9ocGpHLVQ0bUNjS28wS215Wnh6dFdqMWdUVEs3VmZMbmlQcjZaaVpfRk43eGxuclpqaW1PM3FsUWphcDJoeU51OTJOZmExb2dhMkhJR05QRDduSXEzR0prMGFma2M?oc=5": {
+"khung": "2024-11-06",
+"lan": 1,
+"loai": "co",
+"pub": "2024-11-05",
+"src": "VOV.VN",
+"title": "Kết thúc đấu giá đất Hoài Đức: 2 lô đắt nhất 15 tỷ đồng/lô, gấp 14 lần khởi điểm"
+},
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1l2SEpkMXVZZ0RYZmo0OHBwNWMwRFJGa0lSZkN6S3dpYjdGS19JZTJlNkxJSUpjS3JHVU1rSW9hZ3ppWlgwMFZVSkdpN2J2b0ZmUGlNYXFQbmFld0VNWVFTQk91SVk1bFh4RkZ2LXY2UWg4b2tTYnZaX2V2cTJpMkhHWncyUkNUcm84dlVaSDRkc0RIR01lVGh1c2QxbjdxYnJHVlI3N3dLQm1kTVFNeldWVTBUZzQ?oc=5": {
+"khung": "2024-07-24",
+"lan": 1,
+"loai": "co",
+"pub": "2024-07-28",
+"src": "Báo Dân Việt",
+"title": "Đấu giá đất Đan Phượng: Tỷ lệ 1 chọi 15, có lô chạm ngưỡng 100tr/m2"
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTRORFIwWWxLRTY3R21YU0NqLUJCeHN5WW50UFd3ZV9vWFl3dXJqS2hnT3lnTHM3bEpxZEw5YTJmeHNYY3V3LUtkemxmdTQ3cGtsc2RyZlRsVFg5YjZmYzdCNHB2Y013eXVkTm0tdUZ2eVU5STlJUVRUWFE2U0dpOHNpdFA3elQxQTJRUHhZRmNaRTVybHhGdXdKRFoxLWlWQ2pNcWltbFI1SXpfRW9iOUVpMUgtZVE?oc=5": {
 "khung": "2025-04-20",
@@ -2649,6 +3013,13 @@
 "pub": "2025-10-24",
 "src": "Laodong.vn",
 "title": "27 lô đất tại Ninh Bình được đưa ra đấu giá, khởi điểm từ 6,5 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWJDUXgxcWtYQ2x5bUNhZlFYMEFzUEw4R1ZZVlRSYU55M3lfTm1ETzlQdy1BSkVFTjJyY1JMOEJvS3VkTUZmN1U5d2txX1pQM1ZPaklkVU95ajNmVXlMX2lSZEZSQ2FnQUwzUEtHN1ByTnlOZXJhNGtZX2twdHNyNkZNRmtKRHU4ZllISUZlYVVIaF9ZS3ZnU0duekxWRklfNzhJNkxkWlo1UDQ2amFQdXBkMEphaW8?oc=5": {
+"khung": "2025-03-21",
+"loai": "khong",
+"pub": "2025-03-21",
+"src": "Thuonghieucongluan.com.vn",
+"title": "Hải Dương đấu giá lựa chọn nhà đầu tư dự án nhà ở trung tâm thành phố"
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtfRWFEb3JZeUxGODd5czFXMTZNX3hvU2FNUFVTWlJkQUE1UHpNeHdvd1ItNHp5dEp5RWthaEp2Zm11MXZBY25IWUtfQVFJWVkySVpSUjZSNTJTU1RMaHNfQXVhaDQ4NVgzTE14WllYYUJuWU1xZ1NyNlFsSUhzSmp3V2ZiMHJWdktvRVhSU0J4U290cXlDLWlxRl9vVV84eTY5a3VuZVZzRXg0MjU5T09hRXVWanM?oc=5": {
 "khung": "2026-03-16",
@@ -2694,6 +3065,13 @@
 "src": "nguoiquansat.vn",
 "title": "Trung tâm thương mại Aeon Mall Hạ Long quy mô 5.140 tỷ, cần khoảng 2.500 lao động"
 },
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWFsQ3pVMDI1dlhHNlN1RHN5QzBzSEZ6Vi14MjBoajY1SVphandJVWFFRjJ4OXpnZ2d6NWs4VFpCVTV4enpCTGpfbWotXzhRTzl5Mjh5SlpDeTdMeGx5VlcyclNaazFiRS1xOFppdUpGemJQRkY5Tmk1OE8tY2kxZUM4TUZGVFItT0JiaFlrREpPTUdObW50R3hNQkNVQ29VdVJELW9jMGlOTzVtbnA4dEE2a0g2SHBJ?oc=5": {
+"khung": "2025-09-17",
+"loai": "khong",
+"pub": "2025-09-22",
+"src": "Báo Tuyên Quang",
+"title": "VNPT trúng đấu giá khối băng tần B1-B1’ dành cho 4G, 5G"
+},
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVB5R3lWcURvMnFzdm5pZmYyajYtTzNoVmdUTXdFN05qSHJZVFo2TmZYMWsteVNKOFFfM29Xd0djUFE4Z1FuUXRXdms0dDg3YWFqUUhsZTJUejc0UEViTDhwRTE0RUtMOTNQWHA4REtYYlJqV3NIcEVWaWI1R2dKd29LQTUyLUxsR0pNaHVvVXdkb2hYWG0xaWdvSFRNMzZKZ1E1SHNxT240cm5jTktJNlBfZVFDM3ZN?oc=5": {
 "khung": "2025-06-04",
 "loai": "khong",
@@ -2717,6 +3095,13 @@
 "src": "Báo Dân Việt",
 "title": "Khu đất đấu giá từng gây chấn động với mức giá cao gấp 18 lần khởi điểm ở ngoại thành Hà Nội hiện nay thế nào?"
 },
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFFSOF84SHpCdzJmQWZhekk2bG9Gc0FjZDZjMFJwcFgxZWxJeFFyaFI3NmZ1NWZzS3N5M1FETE1maFpKeE1EUFI1UEh5ZnZmc1pqRS1yZ3VfNDlPOFNOOXpzTmhXdE5zTi1hMERuR3NtT0V6WlduMm4wZkFkSjBSUlZ6ZVdMWVZwcGh1bFF5cmRMUmdNZ2ROLTJCOWJiZjlhSnVQX0IxMXI3VEVQcDlRVENkSl83MkxJ?oc=5": {
+"khung": "2025-12-31",
+"loai": "khong",
+"pub": "2026-01-07",
+"src": "Laodong.vn",
+"title": "Trúng đấu giá đất ở nhưng không nộp tiền có thể bị cấm tham gia tới 5 năm"
+},
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHVSNGR1a19Ha0ltM2RINTJkWlplZnpPcTkwUlFZUlduNEVnOUMtTHFhUloyWFp2a0NqcGlxY2J2ZXliUU52OWFPeFdlUldWZVhUeG9TVHpOMm5CbjlQWXIzN2VFZmxQNkxnYjRKbUJCWF9hRC1jMkU2QXk1RGx0NmdNNk9MMGtlVXA5azFXa2FSOFU1OUQzXzg0Wi1fYTkwdjEyOGFyMjhDclZBZHR2c1FsYUtqeE9O?oc=5": {
 "khung": "2025-10-17",
 "loai": "khong",
@@ -2730,6 +3115,13 @@
 "pub": "2024-09-03",
 "src": "Vietnam.vn",
 "title": "Công ty Hoàng Sơn trúng thầu hàng nghìn tỷ với tỷ lệ tiết kiệm ‘siêu thấp’, nhưng lãi 'mỏng như tờ'"
+},
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1JFUGFkUFhXNERPcTZrZ0R5eVotdnFXYmNUempic05NRmFzZjhuMUtpdm5HTFgxQWtWTlczTkRMTkEyYk1WYS1tcUpFRnA3a1RVdk42eWx0dnR0cmlsSFVmYUp4ajhsdEVCMDJpRDVSd0dTMXk2U2NId1FSQ3p0SGRXakR4LU16VnJqSEJlLUNlZW1vSm0teU14bXVmTDBEaEI2Ty1OS0d3aExiaFBjVVVySGVGd1Bu?oc=5": {
+"khung": "2025-11-01",
+"loai": "khong",
+"pub": "2025-11-07",
+"src": "Việt Nam Mới",
+"title": "Hưng Yên đấu giá 24 suất đất ở tại xã Đại Đồng, khởi điểm từ 8 triệu đồng/m2"
 },
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ25GREFyX3YtdU9rV3NOQW0yQ2d0Q2tUYjFic0d2cDZEaXJ2VFVXUmNZMWVTR29SZ1VFNHNfNmUyb1FhRmQ1bXJmS05VYTUwMFV2MGUydFpmV2ZWX19RN2g5VHNJU0Q4dks0SGpnaXpPdjBIczZMWXBRT2lvWkZfbldxTVE3blFsenFQbmkyUUtCSlBkSEVFb3k5bFhWTThIVVJXeW5qQWZDUVU0eFZxQkFkQ2tIclc4?oc=5": {
 "khung": "2025-11-01",
@@ -2752,12 +3144,34 @@
 "src": "Laodong.vn",
 "title": "62 thửa đất tại Hà Nội sắp được đưa ra đấu giá, khởi điểm 9,28 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnlRSDVvX0liZWpqZnZyX3hXcG9kU2NDTEppWC1iNWdtMkwxM3VmdlUwVDlGX2V6LUZVUWZGVGx6Z1BDRjFHVmdCNFM3ZHZNRXUxTVpINWVDeFBUWTVlcTRUTVc3cWhiRlUzdENyVEV0OFlmWm4xd2VQbUlKcGtaN1Jybm5KTV8xaXBWeVZwRTc2N1BDNzBSRHdxaXF0TjNWQ3hCUUhZYkdPSUlhNWk2OHJwb3F4eUFW?oc=5": {
+"khung": "2024-11-21",
+"lan": 1,
+"loai": "co",
+"pub": "2024-11-29",
+"src": "kinhtemoitruong.vn",
+"title": "Hưng Yên lập kỷ lục đấu giá đất từ dưới 6 triệu đồng/m2 lên hơn 110 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQazBkRGVZT0JOekROa3UxV3AtWHd5eGdjUmRZQkNaX09MUERhUzFHUTcyU0FDVmpuQmVha3lMSVNxbjVtOWdLeUlOQnd4c2FLMC15bGstNmJoeVdOVF85UVdMeEloZ3B5MjN0ZHZsazh0OXNFMTlldEpHZXE3dkRhQVdnZGlja21WZFptRHBWMUg0RS1VYVQyQjJkdXJ0cUZ3Z05BRzhCdF85Z2JwVnl1V0h2c19QUjNO?oc=5": {
+"khung": "2025-08-18",
+"loai": "khong",
+"pub": "2025-08-28",
+"src": "Báo Công Lý",
+"title": "Bắt tạm giam Kế toán trưởng Công ty trúng đấu giá khai thác rừng gần 4 tỷ bán lại 26 tỷ"
+},
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcU5uek9BU0pIMEtGeUpzWERZcWtDME4xMGhZT0xpbC1nb2VCazVIV2NuZlZBd0ZHYVozaXZvSUc3OEFFX1JDanhZc1d3Y001ampIU2loWUxPUlZaeWtlVG1mX2VacmFGbTUwMFNESjB3V3B3cHlEMWQwTDNiUGZfekNELW9xRTBBLWFibzZnUk1Wa082ODMwamRWdHl0NnkzZ1JhRkZ4Y3pNRExiejFHeU8xMnp6UVdE?oc=5": {
 "khung": "2026-03-31",
 "loai": "khong",
 "pub": "2026-04-02",
 "src": "Báo Tuổi Trẻ",
 "title": "Khánh Hòa vừa công nhận kết quả trúng đấu giá quyền sử dụng hơn 1,83 triệu m²"
+},
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVlRNk5ONXJ1Y2V2REVtMFVtTjVhemZkbDdSTnVWbkxNV3FHRmVjUktmc3EzOTNHaTZCRFQ5LXQ2V0hfaFczTk85UkxTa2w0M3hrdUtWV0hsYnJXdjBwbWlhLTliczF4dWFfUHZLV3ZrRWhWczhKb1NyMmx5X29VR01MVng4TjVoNlcxVG54UWFQXzZlUDNJVW8xMjlseF9oTkZJS1FPNmJsZExNT21zcWtWdWRrZlo2X3c?oc=5": {
+"khung": "2025-10-02",
+"loai": "khong",
+"pub": "2025-10-08",
+"src": "Báo Dân trí",
+"title": "Một liên danh bị hủy kết quả trúng đấu giá 7 mỏ đất gần 85 tỷ đồng"
 },
 "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFBiYXZkUVN3WGJaTzUzdzQtVW50aEpmbUhaZEd2WkNhNWVmbWprdDlhX2xlYnVtVncwcnFJaFg1NUs5c3JhTjM1b084OC13T2UzeWJ3bjJCYVh5U19UYmdjSTlULTN4WjRLUjBvRjFfcFFRZ0lKbFcxWFBNck1OaUYzTzFpc0pWTjNfa3d6WFNSTzFXWnpwcktvNVdQWVdXWWp6Vm1hR2Nmb0kyaVQ2T3VXazV4d0IyWVE?oc=5": {
 "doc": "xong",
@@ -2768,6 +3182,20 @@
 "src": "CafeF",
 "title": "Đất đấu giá Chương Mỹ cao nhất 115 triệu/m², môi giới bán chênh 50 triệu đồng/lô"
 },
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxOOTU2SEZKUmltR1JsMTNJSG5peUpOWTNPR01Ub19obktZdHVVQjVUUEpyb2lmbzN3SmtBeWpmVTJYRnBTOWRoWXB4R2wtbGNXUjdrd1Rpa3B1NTgyajRFY0hJa3VFdTFfbVNHbGZrZVZHSV9HQUdEY3RxcnN3SGJqTGZsdTV6MjZwQkxka01LaEEzeE1TQ2JjLURKckJYYlpsNXp3el96cGNVWDY5TjhmVF9qZDVPZEhJaFE?oc=5": {
+"khung": "2025-10-02",
+"loai": "khong",
+"pub": "2025-10-08",
+"src": "Việt Nam Mới",
+"title": "Ninh Bình đấu giá 116 lô đất ở tại xã Liên Minh, khởi điểm từ 7,2 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG10cTFPeThxYkNtWjhZSXdCc2Zvd3hFRmRzSWc3Mkw1dWEwbFlDUTFIRU05TTRzMFlUN0pUOXZOQ2ZMSGFWbm1MeWxhVXFPQW5ybmR1N29xU2pSVTN4a01GMXpuaEdxVjR4MmxTak5iakk3bExLQjdLb0doWmxJSEVPRkZJbXlFSHBqbTZZMVU2OEZ0QnV1emxTRVRNSUJnWms2cnc2eU5hbkU1SmNDMEdLNDQ0eFMtX0E?oc=5": {
+"khung": "2025-12-01",
+"loai": "khong",
+"pub": "2025-12-07",
+"src": "Việt Nam Mới",
+"title": "Hưng Yên đấu giá 27 suất đất tại xã Hồng Quang, khởi điểm từ 17 triệu đồng/m2"
+},
 "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDRjX1lSRmx6SlB5emNNbFFfbzJldllianNyUGdhM3BMVTJ1WWh5eFV3TUUwNHZHMDY1TW5ka3lrT0RnazVYU2IzLWR0dlQ0UU5hb3JOcm15UGhTUGFxMGljNFZIeGtGck83NTVCU05YUkRjc1ZDT0JmdzFuNUFMTEQyalVZZHppWXVQclY3UGN2bHZNS2xfdHNhNnp5Ni1IWHlFQ0M4MGg1Ty1kUmpPU3lxSmRDX2wzYUE?oc=5": {
 "doc": "xong",
 "khung": "2024-08-08",
@@ -2776,6 +3204,13 @@
 "pub": "2024-08-20",
 "src": "Báo Tuổi Trẻ",
 "title": "Xuyên đêm đấu giá đất ngoại thành, giá cao ngất ngưởng 133,3 triệu đồng/m2"
+},
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEtiUDFMdWdDVFhRdkRjcUFpbTNmOTlOWFRwbFpuekUtWHFRWFg0bGFySWJoOEtKRU1JRDBnZlVtMHhySmlyRzlPTlpHWGpZYTlKTzI4QmtNZUxqTHo3OU04MEh2QUxhektUejl5OWRaeTRWZFhEXzh5OGtWeDliQjV5TGJRM21wRkZvM3VaVnBoM0g5MVhYR19QRFlkOEJkdzY1RzhzLVNybjE1QW1rQWxxZkdzQ0RNcnc?oc=5": {
+"khung": "2025-09-17",
+"loai": "khong",
+"pub": "2025-09-23",
+"src": "Laodong.vn",
+"title": "Hoãn phiên đấu giá 14 lô đất tại xã Quốc Oai, khởi điểm từ 14,6 triệu đồng/m2"
 },
 "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXlpX3B6MXREc1hJYklmWmJVSFNrYnAwNFpTSTQwM0szdThuQmYwYXU2UFNqVXdETzJXZThBYUs3QlhWNm9xZzhNZ3lGWUlzTHJ3c0ZjSDRSR3hrSVlXN1psRHk5MVFDQnRCUTdEa0ZMOWdsMzBFYzA5eXpxbXdFcDNFUTFDWkxGVFRfOTFxWGNid1d4ei01a2RrM0pWc2ZFUUZBMUJSdHhNMU5YUjMyQ19uUWtJbkFfR1J3?oc=5": {
 "khung": "2025-08-03",
@@ -2978,6 +3413,13 @@
 "src": "Laodong.vn",
 "title": "Ninh Bình đấu giá 55 lô đất ở xã Xuân Trường, giá khởi điểm từ 363 triệu đồng/lô"
 },
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTVpNS3ljN0x3MFg3WnJPMlZtWkl1Z3Z2dkFha1JLNC1BMGNtN0MyVGxQQm5PMTFhQkZmMWttckE4ZnZ6VjA0eTk1cDdpSERSc0RQZUNkd0JVaG5qUkJQdk9EZnZwblZiY3F0TFVWa3RHTEduNEtfZDZockdSSVNSZlFPWWhDNS1NYkYtc2p6V1RtQVplVFowVVhvaWN4OG1MNFozeGJIeFlFMHRFMVpvaUoxc2s4dXJQVVRKekxJWQ?oc=5": {
+"khung": "2026-04-15",
+"loai": "khong",
+"pub": "2026-04-28",
+"src": "Báo Tuổi Trẻ",
+"title": "Trúng đấu giá, có sổ đỏ nhưng… 'lô đất ảo': Công an vào cuộc xác minh, lộ nhiều bất cập"
+},
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalllaV9NdkRZZThNcUZmb3BsRHMyU1M2MkxjeENwWDk3T1RxSFJJcXpzdDhLVnNlVEJ1Zmg0S1dOUWpqdkpLSEF5emx6am14cE44Q25uM3dZbzdWc1NuR1hjY0E2dktGdDBXX0x2cVlreTBLeENqR2xOYXRlbU1ETWJDVER4YzZ0Vm9QTGpiNHdpNEQ4dUNpMjBGOUhuQmFFUjIzaTRWamZnMWlpX202RTJrTzNfZ3RaakJyOWd3WQ?oc=5": {
 "khung": "2025-04-20",
 "loai": "khong",
@@ -3014,6 +3456,15 @@
 "pub": "2026-02-01",
 "src": "Báo Đấu thầu",
 "title": "Đồng Tháp: Đấu giá đất xây siêu thị tại trung tâm Cai Lậy, giá khởi điểm hơn 37 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDFLSnJ3ZmtvckpTbEt3OExBSTlTTlY2ZV9WaHpsVGFWeFR1X3Q5RlIwdUtoZ3pJNWE4N2F2WUtfLXFwRnNZUTQyd2R3SjFYbjlHNHRPemUtbU1ySk5QczRkc0hTRFdSYVkwYVZLZHNnN1JjanU1Z2pVOW5zdERoWjFTNU4yd2hIMnhkcVNaZjdFdkFtRlN2M0RMSEJTV0FfS2lwdXM0eEhFNHRVOHhHQ1MxUWp4QnB4NHhpeHZsQlc?oc=5": {
+"doc": "xong",
+"khung": "2025-09-02",
+"link_goc": "https://baodauthau.vn/trang-duc-trung-dau-gia-quyen-su-dung-35354-m2-dat-thuc-hien-du-an-khu-dan-cu-hoi-phu-post184862.html",
+"loai": "co",
+"pub": "2025-09-10",
+"src": "Báo Đấu thầu",
+"title": "Trang Đức trúng đấu giá quyền sử dụng 35.354 m2 đất thực hiện Dự án khu dân cư Hội Phú"
 },
 "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaS1FeUc4aUFzOUFQVnM2WW8tUjZ4dkktT1lISnFCMWhLcUdyV2xsdUk2VG1EcDdzWF80V3NJeEMxOXRBdTdrc3o1MU1GN1ozSjg1UUUyYmZRXzdiZW5NNGtnbC1SS1pKVUFNNUtIUEhwdTFVOUk0cERrOEQya1BDM3dVMm5Qb190TmpSbjZwcWdDdnpkM19mR0xoMHBLQkUyQzFieHZ2SXIySU4yZFJ2elNGVzhDS1RHN2VNMzlkRF8?oc=5": {
 "khung": "2024-07-24",
@@ -3111,6 +3562,13 @@
 "src": "Báo Dân trí",
 "title": "Lộ diện doanh nghiệp trúng đấu giá lô \"đất vàng\" gần 2.300m2 ở Đà Nẵng"
 },
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcktseVk2WjdTUUtFYXU3T183dWJBZ2xXbFBqX2FodlJhSmRjSUw4VHJnWFpaX3lEZmxpQndZVE4ycG40VHV5ZXV1dGJFNkpOdnRCTE94Q2JUd3N0QXpmaWpTRlROUnc5S0JoRk4ydjRGSlZJd1NfRHdyVVNTVEIyeFQ3ekdMS0NuOFh6VHU5OWkyS3lvVk9LUVlqWktheVhDMGRVZHBhbDAzSWswNWZZR2cwZjc0dkZhVTFYc1F0TEVmUQ?oc=5": {
+"khung": "2025-05-20",
+"loai": "khong",
+"pub": "2025-05-21",
+"src": "VietnamBiz",
+"title": "[Photostory] Khu đất của Biti's sẽ xây trung tâm thương mại gần metro Cát Linh - Hà Đông"
+},
 "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR05NSW9VWl9OQXpzZU9rcnc4QklwbFZDaW5ZeWxOUTlBalZGMmVfcUZKZHpXb2VwWEFBbldydnE3R3VVN2VsOS04RHFXbXFpVWJQRFpBVE9mUl9sUHFWWnRtSk9hQVRhSzRUbGpqMm9HUVJpbzlpZDVMQlBzOVR0VFVYaHBocWU2MTAySGp4c0xBMTVpdnZWakJINllhS1VBcV8waDZXU216UU14a1JXOThXR0dNTXhYbnJOZzNaZFczelk?oc=5": {
 "doc": "xong",
 "khung": "2024-07-24",
@@ -3174,6 +3632,13 @@
 "src": "Laodong.vn",
 "title": "Đề xuất cấm tham gia đấu giá đất đến 10 năm với hành vi thao túng, bỏ cọc, thổi giá"
 },
+"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2RHbi1meGdhVFEtVktHWHFzVkpuMFZKQWd2RVZfVlR6LW52ZTIwaFRCVGZFc1BFSENENXpiOEl6eExfRksyMENNODFZZ2hFWk9WTDVCNVV6Z0RpT2FOclVwRHpLbHRiMENTTkh4c0hYWUtkN3ExajdGTXBSZEJud0ZVTDJ3eVBoN21fbUlac2NFVzFCQU81THlmblFwVm10eC0xZG5YOGtPWTI1ZGxCY1RCV1hsc200c2ItTFFJbTdwREk?oc=5": {
+"khung": "2025-04-05",
+"loai": "khong",
+"pub": "2025-04-20",
+"src": "Việt Nam Mới",
+"title": "Toàn cảnh đất vàng 5 ha giữa trung tâm Đà Lạt đang xây tổ hợp resort, khách sạn Haus"
+},
 "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmFmdlBLMVo0bl9oWmNuVXByRzhBTnhqdk1LNndNQzRGdE14ckU3ZlM0UzFmMEZ3dC1XZmQzN2RSM0lIcUJpekFlNHdIUGNkeW1uODZJT0dmNTdJT2p5UWMyaThsWjRhUnhYc0hoUjJaczlEZVRXS3dheUtIQ21TaFZyQnNUMGNGT3Q4clY5WWRlbG9HeU94STBSeXBXay1OckdTekRhbTVxY25qa2FfREpSVThFbWllbEsyNnV5Umc2YmM?oc=5": {
 "khung": "2025-09-02",
 "loai": "khong",
@@ -3187,6 +3652,13 @@
 "pub": "2025-05-11",
 "src": "CafeF",
 "title": "Aeon Mall tiết lộ quy mô khổng lồ của trung tâm thương mại 3.900 tỷ đồng tại Bắc Giang"
+},
+"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0F6Z0t0LUFtMDJtUFAybW92dVI2eHA1MklENVBtemhJdUVOX2ZyQklrODdfeTlwNlhlMTg4QllIdmFvUGpzbi01c29NYWhFNmVVb0FCREszT0doUkdFa3ZYdVl6NHd3SV8wOXJVU3A5ODFSWHkwZGU3NEw4YWRHU0gyOVJjVnFRYVdQMkZ1dV83SHpsaVJwS01KWWt2SXBiS2dnZ2dtWmlGWWwtdlh2TV9JenNrM1VQMlF0alNvZHJBOVU?oc=5": {
+"khung": "2024-08-08",
+"loai": "khong",
+"pub": "2024-08-15",
+"src": "Báo Dân trí",
+"title": "Lexus GX460 bị tịch thu ở Hưng Yên được đấu giá thành công gần 2,5 tỷ đồng"
 },
 "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlQweWZobDZ6SXNXa01HckZBVVVmekJJVmF2TWstR0diM3U1VldYa292RDF1QTdIZ25pRUswbFJCVGoyX3U5RHFDYVFydzduZENzdlBNalJ1WEliUUJnX1I3SXNoRWRPeDI0bUIwdDd2YVpIRXlXQXhfVm5IRDVacEZZbmRlenB4ZURJcWJTYklWbHZQYmhjaWFsT2NoS0oxbmFZY0JTVDZwV0tacTJMTVYyWEkzQzRKaGVRTFBUbWYxXzg?oc=5": {
 "doc": "xong",
@@ -3252,6 +3724,15 @@
 "src": "Báo Dân trí",
 "title": "Đấu giá đất huyện Thanh Oai: Cao nhất gần 80 triệu/m2, rao bán chênh 1 tỷ"
 },
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxNcVlVX3UxdDZnV1B0WjlCdV9yTTBzcFVRTmFReExGOXlQVzB5SHRnTUhuTi1BdTNvVzhFNDFBMnVoV3I1UlNzY1BvRjRrcHNSVkUwbEIwaUh4WWVhdWQ5eUJSNUhxUnlPWG1UWG1zalREOFNGZVA5TENjNGpQTUtNLXBxRzhiYmdnc1FpVmkzVEtlMW4teVFpU1N3VGNxVVdFNGNBbzBCQkhIaUNEampoVlozN3FQZlNVSjJDeUp5UThaSHVHWVE?oc=5": {
+"doc": "xong",
+"khung": "2025-02-04",
+"link_goc": "https://cafebiz.vn/hang-nghin-m2-dat-thung-lung-hoa-ho-tay-duoc-dau-gia-cho-thue-tren-700-trieu-dong-nam-176250210194607131.chn",
+"loai": "co",
+"pub": "2025-02-10",
+"src": "CafeBiz",
+"title": "Hàng nghìn m2 đất Thung lũng hoa Hồ Tây được đấu giá cho thuê trên 700 triệu đồng/năm"
+},
 "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcnVsV0dLXzRRaHZJX3U2UTM5WjNGYlo4UHl0YjIxaHhOdElLelZvWDJhdjVRal9majNrY2hlYU11SDBrSHQwaEhlTENJTDJINEpEdzNzUXMtZC1DdXFVeEpkY0ZnMGlpTU0wR0hwVmRENXZ4UURkU2hEVG05STJ2UmVETXJDaTdlck8xOTJuRWJBUTJsY3pDUFVESGoyckZHN2xsV1hCNVNnNHBwVjVycW1GazdxbEluNWM4Vnd0M2NLZXoySnc?oc=5": {
 "doc": "xong",
 "khung": "2025-02-04",
@@ -3260,6 +3741,13 @@
 "pub": "2025-02-07",
 "src": "Báo Dân Việt",
 "title": "Chân dung BĐS Song Lộc vừa trúng đấu giá lô đất 1.800 tỷ đồng xây nhà ở thấp tầng Linh Đàm"
+},
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxOQTc4cnlTVm93WDNiN3o2VWRwOGRsREFING5uTHZELTc1dml5S2VZYnhkTEc4eVFhMWNmdmNiNW9PZThHRDR6eHZQNWRqOU9yY203Z0dmTExKSEFzMHdqckZJU3JQZUd5TEcyelVpX0IzRUYtb0Q1aENtN2oxaUZzWjRZaHpxOENPblU4MWwtQ1VkV3JuNkRHX1VveS1LYVpUWG5Id1VGdm0tZHdOX1Q5bnpraWxscHhoUGhnOWw0N1pkYVNSU0E?oc=5": {
+"khung": "2024-05-25",
+"loai": "khong",
+"pub": "2024-06-05",
+"src": "LUẬT SƯ FDVN - ĐÀ NẴNG",
+"title": "[NGHIÊN CỨU LUẬT MỖI NGÀY] – Hủy kết quả đấu giá tài sản do quá trình xử lý nợ xấu của Ngân hàng có nhiều sai phạm"
 },
 "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDFkV1M0WTI4LTdOQjRqNklLVmxHQzl6MUxjSFZ2VDR6Q29xbk44Y1IyUmlhR2JOWlpib0pNczdWNk9nMEhPVjNEM0JHN0ZKODV6U1FDcEZUenJwSEdHbHVReUhnVHQ1VmRpM2NmMmpIRWNZV3NJdkRiWkVjbUVnYlkxLXBCU2xLRlpwTG1EMTVsczU3SnJidzhhX2hreVgzWkZvYkdMbC1wRmJmNl9UTFZLNUFoR0MtUHBCY0Jia19PY1FCZlE?oc=5": {
 "doc": "xong",
@@ -3341,6 +3829,13 @@
 "src": "Tin tức 24h",
 "title": "Đất đấu giá Thanh Oai: 55/68 lô bỏ cọc, gồm cả lô giá cao nhất hơn 100 triệu/m2"
 },
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlJIbFM1SmVhWXJ6cGJ3R3BJQ3I3VlhEUG1HVlFBenNVNGhYY0VlSVRNVE1CQ3cyTnNjZ0lHWDNONVVRSVpwU3F3a0tmY1llNXlyeEk4eGlxUVg3M0JQUzVzY3pqdDBHcmVmalNRQWlqb0xwbm9PSW10VV9qTWowN1ZFTy0xLW9nbkNYcjNVMVE3TjF1U0s0ZFZjaFg3XzZReGVjRllPQ1cwZnlodXdQOEpaYldfNDR3YnEzSjhyWTc2YjAxSzJFag?oc=5": {
+"khung": "2024-08-23",
+"loai": "khong",
+"pub": "2024-08-23",
+"src": "Việt Nam Mới",
+"title": "Bản đồ quy hoạch giao thông xã Mai Trung, huyện Hiệp Hòa, Bắc Giang giai đoạn 2021 - 2030"
+},
 "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUw5OC1aenBROExsTnBtMExsVlRDVk1zZ0RXaFVJNFNqNDdjaC1nOWJST0I0R2RzVC1mcjlyQ3phLTA2LUNiTnBlQS1KX2VscHFDMEZ2WWp3YUk1bXQ3SURKTS1JUGJjSHlrMzR2clo4NkhEdnEzUTY2Ylh5RFNodUNwdTVZaGdFTVhjZ3FjQ0xFNXZJTFpmUlM1WnNLYlo4dXBCUjlMMGJzaGhzdDlXOE5vemxrWFg5MXo0N3pKaDNDaktEZll0bQ?oc=5": {
 "khung": "2025-10-02",
 "loai": "khong",
@@ -3414,6 +3909,13 @@
 "pub": "2026-01-16",
 "src": "CafeLand",
 "title": "Thông tin chi tiết 3 khu đất vàng Đồng Nai đấu giá trước Tết, giá khởi điểm hơn 14.000 tỷ đồng"
+},
+"https://news.google.com/rss/articles/CBMizAFBVV95cUxOaF9Fck9DekE2ZnhoalJqN3A3T3d5YXJIZWxUdWdsZFhkbFo1bUtkR0JlN0xKdHRYSTl6c3FhelgxU3d6QU1zUlFzc1VBZXo3cHNiSkJVTGlVWmIybFJaQWhRRy1Cdml4RG9jTmo3NXktN204UWVpOTlYaV9KYkJnS3padmMtUmJ3XzlMc2N0bUlRSE5LNUhmZFhsbExMMHk1TXdqNmJnSUdBeWpGVW1iaDdoQTVPLTVWX1BtMmo4NWM0dzc5WVpJaTlfWDc?oc=5": {
+"khung": "2026-03-16",
+"loai": "khong",
+"pub": "2026-03-21",
+"src": "Báo Xây dựng",
+"title": "Vụ trưởng Khoa học, công nghệ, môi trường và Vật liệu xây dựng trúng cử đại biểu Quốc hội"
 },
 "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdTJ0dmtrem1YbGVOWUtwem9zdUZ6Y2I4eHV0R3dwUWVTVFNaXzJTRVBoci1PTzNQNlFzVWRZODZpNmVodnNPLXlMc0UzRXEybkRmT2ktMWY0N0VmdV9OWkdfa0FIS1hBXzEtSVJTR1E3LTVLYnZiOG5HQi1uUDFGOFUzMXVIaUtUc3ZNOWRvSkNfd2txZTJ5Nmhra29uVkJuSnRaM3ltc1ZWRXhwa0NodHl1eEx6OGg4Uk5ISXFla3k2ckVlLVpQclpmRXY?oc=5": {
 "doc": "xong",
