@@ -6,13 +6,17 @@ Chạy trong workflow "Tìm kết quả, bỏ cọc…" (.github/workflows/tim-k
     python scripts/tim_ket_qua.py
 
 0. CHUẨN HÓA TRẠNG THÁI (ghi thẳng data.csv, không cần duyệt) – quy ước:
-   - "Đã đấu giá"  = có GIÁ TRÚNG CAO NHẤT, hoặc đã có tin sau phiên (Bỏ cọc / Đã hủy kết quả / Đã nộp đủ tiền)
+   - "Đã đấu giá"  = có GIÁ TRÚNG CAO NHẤT (bán được một phần vẫn là Đã đấu giá; bỏ cọc một phần / nộp đủ tiền
+                     ghi ở cột Sau đấu giá). Đã có tin sau phiên nhưng thiếu giá trúng → giữ nguyên, không tự đổi.
    - "Chờ kết quả" = đã qua ngày đấu giá nhưng CHƯA có giá trúng cao nhất
    - "Sắp đấu giá" = ngày đấu giá chưa tới (hôm nay hoặc sau)
-   ("Đấu giá lại", "Hủy/bỏ cọc" giữ nguyên.)
-   Phiên "Chờ kết quả" quá 90 ngày kể từ ngày đấu giá → XÓA khỏi data.csv, chuyển sang data/phien-da-xoa.csv
-   (lưu trữ, khôi phục được bằng cách chép dòng về data.csv).
-1. TÌM KẾT QUẢ – phiên "Chờ kết quả" (≤ 90 ngày, phiên lâu chưa tìm nhất làm trước):
+   - "Đấu giá lại" (phiên CŨ ế toàn bộ, đã/được đem đấu lại) nhưng lại có giá trúng → chuyển "Đã đấu giá".
+   ("Hủy/bỏ cọc" giữ nguyên. Không còn trạng thái "Đã nộp tiền" – dòng cũ chuyển "Đã đấu giá" + Sau đấu giá "Đã nộp đủ tiền".)
+   Phiên "Chờ kết quả" quá 60 ngày kể từ ngày đấu giá → XÓA khỏi data.csv, chuyển sang data/phien-da-xoa.csv.
+   Phiên "Đấu giá lại" quá 60 ngày mà vẫn TRỐNG cột Phiên sau → cũng chuyển sang data/phien-da-xoa.csv.
+   (lưu trữ, khôi phục được bằng cách chép dòng về data.csv; nút "🔁 Tự phân loại phiên" trong admin tự đưa phiên cũ
+   trở lại khi có phiên đấu lại khớp.)
+1. TÌM KẾT QUẢ – phiên "Chờ kết quả" (≤ 60 ngày, phiên lâu chưa tìm nhất làm trước):
    a. Google News theo tên xã mới/cũ (+ tên khu), chỉ nhận bài ĐĂNG từ ngày phiên đến 120 ngày sau.
    b. Gemini xem các tiêu đề cùng thông tin phiên → chọn tối đa 3 bài có khả năng nêu kết quả CHÍNH phiên này.
    c. Gemini đọc toàn văn từng bài, được cho biết NGÀY ĐĂNG BÀI và thông tin phiên (xã, khu, ngày, số thửa,
@@ -40,7 +44,8 @@ DATA = os.path.join(ROOT, "data.csv")
 PEND = os.path.join(ROOT, "cho-duyet.csv")
 SEEN = os.path.join(ROOT, "data", "ket-qua-da-xem.json")
 ARCHIVE = os.path.join(ROOT, "data", "phien-da-xoa.csv")
-CHO_KQ_MAX_DAYS = int(os.environ.get("CHO_KQ_MAX_DAYS", "90"))     # "Chờ kết quả" quá số ngày này → xóa khỏi data.csv
+CHO_KQ_MAX_DAYS = int(os.environ.get("CHO_KQ_MAX_DAYS", "60"))     # "Chờ kết quả" quá số ngày này → xóa khỏi data.csv
+DAU_LAI_MAX_DAYS = int(os.environ.get("DAU_LAI_MAX_DAYS", "60"))   # "Đấu giá lại" chưa có Phiên sau quá số ngày này → xóa
 TODAY = datetime.now(timezone(timedelta(hours=7))).date()
 MAX_SESSIONS = int(os.environ.get("MAX_SESSIONS", "25"))
 MAX_AFTER = int(os.environ.get("MAX_AFTER", "20"))
@@ -158,7 +163,7 @@ Trả về DUY NHẤT JSON với các khóa (không biết thì ""):
   KHÔNG dùng ngày đăng bài hay ngày phê duyệt kết quả.
 - so_thua_trung, nguoi_tham_gia: số nguyên.  gia_trung_min, gia_trung_max: TRIỆU đồng/m² (VD 125.2; "1,5 tỷ đồng/m²" → 1500).
 - tong_tien_ty: tổng tiền trúng, tỷ đồng.
-- dau_gia_lai: "co" nếu phiên không thành / còn thửa ế phải đấu lại, không thì "".
+- dau_gia_lai: "co" nếu phiên ế TOÀN BỘ / không thành (không thửa nào có giá trúng) phải đấu lại, không thì "". Bán được một phần thì để "".
 - bo_coc: "co" nếu bài nói có người trúng phiên này bỏ cọc / không nộp tiền.
 - ghi_chu: tối đa 3 ý rất ngắn, cách nhau "; " (VD số thửa ế, chênh bao nhiêu lần giá khởi điểm). Tự viết lại, không chép.
 Chỉ ghi số liệu của CHÍNH phiên này, không lấy số liệu phiên khác hay năm trước để so sánh. Không suy đoán.
@@ -214,10 +219,15 @@ AUTO_ST = ("Sắp đấu giá", "Chờ kết quả", "Đã đấu giá")
 
 
 def trang_thai_dung(r):
-    """Trạng thái đúng theo quy ước; None = không tự đổi (Đấu giá lại, Hủy/bỏ cọc, chưa có ngày…)."""
+    """Trạng thái đúng theo quy ước; None = không tự đổi (Hủy/bỏ cọc, chưa có ngày, có tin sau phiên nhưng thiếu giá…)."""
     st = r.get("trang_thai", "")
+    if st == "Đã nộp tiền":                                   # trạng thái cũ đã bỏ → Đã đấu giá + Sau đấu giá
+        if not r.get("sau_dau_gia"): r["sau_dau_gia"] = "Đã nộp đủ tiền"
+        return "Đã đấu giá"
+    if st == "Đấu giá lại": return "Đã đấu giá" if Q.num(r.get("gia_trung_max")) else None   # bán được một phần → Đã đấu giá
     if st not in AUTO_ST: return None
-    if Q.num(r.get("gia_trung_max")) or r.get("sau_dau_gia") in FINAL_AFTER: return "Đã đấu giá"
+    if Q.num(r.get("gia_trung_max")): return "Đã đấu giá"
+    if r.get("sau_dau_gia") in FINAL_AFTER: return None        # có tin sau phiên nhưng chưa có giá trúng → để nguyên, cần bổ sung giá
     d = Q.iso(r.get("ngay"))
     if not d: return None
     return "Sắp đấu giá" if d >= TODAY else "Chờ kết quả"
@@ -230,8 +240,11 @@ def chuan_hoa(drows):
         st = trang_thai_dung(r)
         if st and st != r.get("trang_thai"):
             doi.append(f"{r.get('id')}: {r.get('trang_thai')} → {st}"); r["trang_thai"] = st
-        d = Q.iso(r.get("ngay"))
-        if r.get("trang_thai") == "Chờ kết quả" and d and (TODAY - d).days > CHO_KQ_MAX_DAYS: xoa.append(r)
+        d = Q.iso(r.get("ngay")); st = r.get("trang_thai")
+        if st == "Chờ kết quả" and d and (TODAY - d).days > CHO_KQ_MAX_DAYS:
+            r["_ly_do_xoa"] = f"Chờ kết quả quá {CHO_KQ_MAX_DAYS} ngày"; xoa.append(r)
+        elif st == "Đấu giá lại" and not (r.get("phien_sau") or "").strip() and d and (TODAY - d).days > DAU_LAI_MAX_DAYS:
+            r["_ly_do_xoa"] = f"Đấu giá lại quá {DAU_LAI_MAX_DAYS} ngày chưa có Phiên sau"; xoa.append(r)
         else: giu.append(r)
     return doi, giu, xoa
 
@@ -243,7 +256,7 @@ def luu_tru(head, rows):
     for x in head + ["_ngay_xoa", "_ly_do_xoa"]:
         if x not in h: h.append(x)
     for r in rows:
-        arows.append({**r, "_ngay_xoa": TODAY.isoformat(), "_ly_do_xoa": f"Chờ kết quả quá {CHO_KQ_MAX_DAYS} ngày"})
+        arows.append({**r, "_ngay_xoa": TODAY.isoformat(), "_ly_do_xoa": r.get("_ly_do_xoa") or f"Chờ kết quả quá {CHO_KQ_MAX_DAYS} ngày"})
     os.makedirs(os.path.dirname(ARCHIVE), exist_ok=True)
     write_csv(ARCHIVE, h, arows)
 
@@ -305,7 +318,8 @@ def find_results(drows, dhead, prows, seen, waiting):
         for k in ("so_thua_trung", "nguoi_tham_gia"):
             v = Q.num(j.get(k)); p[k] = str(int(v)) if v and v > 0 else p.get(k, "")
         lai = str(j.get("dau_gia_lai", "")).lower() in ("co", "có")
-        p["trang_thai"] = "Đã đấu giá" if (p.get("gia_trung_max") or p.get("so_thua_trung")) else ("Đấu giá lại" if lai else "Đã đấu giá")
+        if not p.get("gia_trung_max") and not lai: continue      # quy ước: "Đã đấu giá" phải có giá trúng cao nhất
+        p["trang_thai"] = "Đã đấu giá" if p.get("gia_trung_max") else "Đấu giá lại"
         if str(j.get("bo_coc", "")).lower() in ("co", "có"): p["sau_dau_gia"] = "Bỏ cọc"
         add = [x.strip() for x in str(j.get("ghi_chu", "")).split(";") if x.strip() and x.strip() not in (p.get("ghi_chu") or "")]
         if add: p["ghi_chu"] = "; ".join(filter(None, [p.get("ghi_chu"), *add]))
@@ -386,7 +400,7 @@ def main():
     if xoa:
         luu_tru(dhead, xoa)
         ids = {r.get("id") for r in xoa}
-        log(f"Xóa {len(xoa)} phiên 'Chờ kết quả' quá {CHO_KQ_MAX_DAYS} ngày (đã lưu ở data/phien-da-xoa.csv): " + ", ".join(sorted(ids)))
+        log(f"Xóa {len(xoa)} phiên quá hạn (đã lưu ở data/phien-da-xoa.csv): " + "; ".join(f"{r.get('id')} – {r.get('_ly_do_xoa')}" for r in sorted(xoa, key=lambda x: x.get("id") or "")))
         n0 = len(prows); prows = [p for p in prows if p.get("_cap_nhat_id") not in ids]     # dòng cập nhật cho phiên đã xóa → bỏ
         if n0 - len(prows): log(f"  bỏ {n0 - len(prows)} dòng chờ duyệt đang ghép vào các phiên đã xóa")
     if doi or xoa: write_csv(DATA, dhead, drows)
