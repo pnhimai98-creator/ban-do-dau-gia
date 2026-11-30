@@ -54,13 +54,17 @@
 "2024-02-10",
 "2024-01-26",
 "2024-01-11",
-"2024-01-01"
+"2024-01-01",
+"2025-12-31",
+"2025-08-03",
+"2025-05-05",
+"2024-04-25"
 ],
 "pham_vi": "v3|2024-01-01|2026-05-29|15",
 "thong_ke": {
-"bài không nêu ngày phiên": 3,
+"bài không nêu ngày phiên": 4,
 "không có giá trúng cao nhất": 2,
-"phiên hợp lệ": 8
+"phiên hợp lệ": 11
 },
 "ung_vien": {
 "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVd2ZGEwckU5YXJ2aHZLYVNHZ20tLVdqR2Z2clo5cHFHQnM4UlJVX0lwSzBpdmpmLW42UHZXRmlxMHlXT2N4R1d6OF81V3U3U3hJa2NHQ0ZkeFFmRlVaaVJJd0U3Y3JseWhSY1ROWnpaMk9TUlJsS1VJRkFvWW03aWthaUpaU0t3eHVGLWNEMkF3VTFHWFY1bG1MUkQ0WGNCdHlUSGVwejdiT01IR2Rsc1NsaU4ycjNYdVpyZUVCY2dyTGhSeGZfaUJURVpiWGFS?oc=5": {
@@ -242,6 +246,13 @@
 "pub": "2025-07-06",
 "src": "Báo Thanh tra",
 "title": "Trung tâm Quỹ nhà và đất Bạc Liêu (cũ): Đất chưa giải phóng mặt bằng vẫn mang ra đấu giá"
+},
+"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb0llOTFLOWZFMzdkMUxoZGxyRFJNS3JqS2xyTk5HNDdHWkRIVVEzSmlOcFlJZTZsSVM2VE5iMFdSRzl0SW16SXhrcXpqbTlNWHd0YUNORlN0YkZmVmQ4QzJ3WnNyTUtXcGxSdU4ydzZtcU9DMG1OS0pzZERlLWI4NWFxWF9XN3RvN0hYMXVGTjktRFdkVjBzWmphXzFtVVFpOElaMEVfRXJicDhySk9aRzN6VndBeHhESVlRTVR1Q1hGTXhaVlcwTF9uZ1NzZmszNkNGWnRIWlZfOUM3WGxXUlQtUEktekZx?oc=5": {
+"khung": "2025-12-31",
+"loai": "khong",
+"pub": "2026-01-06",
+"src": "Báo Thanh tra",
+"title": "Người trúng đấu giá không nộp tiền trúng đấu giá sẽ bị cấm tham gia đấu giá tới 5 năm"
 },
 "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDJ2OXRLLWFka1VCaHljZ3hYUFlYVXgtUEMwYkNBT2ZyMFZuTFNXcHhCcHFyMk5uZ1lvbTJEYzNyUHo3X0puMXpGMzdpajRFRkdqZDFMQXlQNlJYNjJOUXo1WGVRamx4QmxkRFA2MGJfVjRlZTFkaExsSE5rclFfS1M4Q1VJdUtSSGNNZVlZQkE2Nkk2YUZrUTkwQUdhRGNFeUtEMjFlbVdWUFNWanVic0h2Tno3NGNNWklUeWJkc240S2RDT3FnV21RRGk2SzFGZkt3b0ZSZE95VW5Nc2dhNWlmMjhqTDdQZnc?oc=5": {
 "doc": "xong",
@@ -2466,6 +2477,13 @@
 "src": "Báo VietNamNet",
 "title": "Hưng Yên đấu giá 141 suất đất vào ngày cuối năm, khởi điểm từ 9 triệu đồng/m2"
 },
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVh3RTlXTjNIb1c5Tl9zN19pSEE3OTdiemdTR1R0amNrTE1oaGEtOVNpdXYwVTZkQTJKTXFYZmpNNkFZVS1QQlhrNUxhcGVvMEZZRUJaVnFpVUFRTHRpYi1hWVl2a3pqVkNZU1lBMHJpREZRVVh0QWpSWU9iNlN2OHh5dXZwY0dRZDc1Zk9ZZGoyNHhhYmdLYTZlQ1JoTWpXb0d0cnBOT3A1aXIwUXExVw?oc=5": {
+"khung": "2025-05-05",
+"loai": "khong",
+"pub": "2025-05-06",
+"src": "CafeLand",
+"title": "Thanh Hóa sắp đấu giá khu đất phía Đông trung tâm hành chính TP. Sầm Sơn"
+},
 "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFJ5eFpWZHZHdnJZWlMtMUpwZFZYQ2RLN1hMUF9mSllFRlFJWFFjM0J4bzdQc19jQzE1ODBzbXBaRklaWW5oSDlLZXBTUWd3U05hMlJBdlI0azlHY0hGTmtkMzlqSTgzbnNfdEZUc2JCX3dqRFFBOWk0cWZoZEE0Mkw0QVg1ejQ0MUxIZk9MZGNYTGhhQ2pfNWdZT2Z3UUF0VE5LbkluUVh1aUtQY2F4UQ?oc=5": {
 "khung": "2026-03-31",
 "loai": "khong",
@@ -2557,8 +2575,10 @@
 "title": "Đấu giá khu du lịch ở đảo Cát Bà có giá từ 3.000 tỷ đồng"
 },
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQy00ZVR5Ry1yTG9pQW1uQS1mVHVwbnloYlktcXVVSUtWTC1YdUZ1bnVSN3ppMWM4d2FpVkZvMDJnRU5RaC1uQkZPT2ZxQ3J0NkxSYlhxaXZpcy1YcWFEMldJM2gybjZyQU04VWpybU43d1pBNU9MRHV1aWNCWnFGNTVBLVRGRXl4SFpTNWJFYlNvbWJWZlBianNocGlsalo4c0tiMlN4eWtNaTdIMG9DRjBR?oc=5": {
+"doc": "xong",
 "khung": "2024-12-06",
 "lan": 1,
+"link_goc": "https://vietnamnet.vn/nguoi-trung-dau-gia-lo-dat-262-trieu-m2-sat-nghia-trang-o-ha-dong-da-nop-tien-2352095.html",
 "loai": "co",
 "pub": "2024-12-13",
 "src": "Báo VietNamNet",
@@ -2976,16 +2996,20 @@
 "title": "Lộ diện hai nhà đầu tư trúng đấu giá đất \"vàng\" cửa ngõ sân bay Long Thành"
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlNTS04yMWllWXJacVFuY2p5dEc0X0lYVzlrZDhPcmI1U3k5c0RZNGpHSXl4V0xSTVVhaUhfN0JWVWEzT2xvWkEzMmZQdFJBVFprQzQ5RGRVeU9ocGpHLVQ0bUNjS28wS215Wnh6dFdqMWdUVEs3VmZMbmlQcjZaaVpfRk43eGxuclpqaW1PM3FsUWphcDJoeU51OTJOZmExb2dhMkhJR05QRDduSXEzR0prMGFma2M?oc=5": {
+"doc": "xong",
 "khung": "2024-11-06",
 "lan": 1,
+"link_goc": "https://vov.vn/kinh-te/ket-thuc-dau-gia-dat-hoai-duc-2-lo-dat-nhat-15-ty-donglo-gap-14-lan-khoi-diem-post1133199.vov",
 "loai": "co",
 "pub": "2024-11-05",
 "src": "VOV.VN",
 "title": "Kết thúc đấu giá đất Hoài Đức: 2 lô đắt nhất 15 tỷ đồng/lô, gấp 14 lần khởi điểm"
 },
 "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1l2SEpkMXVZZ0RYZmo0OHBwNWMwRFJGa0lSZkN6S3dpYjdGS19JZTJlNkxJSUpjS3JHVU1rSW9hZ3ppWlgwMFZVSkdpN2J2b0ZmUGlNYXFQbmFld0VNWVFTQk91SVk1bFh4RkZ2LXY2UWg4b2tTYnZaX2V2cTJpMkhHWncyUkNUcm84dlVaSDRkc0RIR01lVGh1c2QxbjdxYnJHVlI3N3dLQm1kTVFNeldWVTBUZzQ?oc=5": {
+"doc": "xong",
 "khung": "2024-07-24",
 "lan": 1,
+"link_goc": "https://danviet.vn/dau-gia-dat-dan-phuong-ty-le-1-choi-15-co-lo-cham-nguong-100tr-m2-20240728195436915-d1175489.html",
 "loai": "co",
 "pub": "2024-07-28",
 "src": "Báo Dân Việt",
@@ -3145,8 +3169,10 @@
 "title": "62 thửa đất tại Hà Nội sắp được đưa ra đấu giá, khởi điểm 9,28 triệu đồng/m2"
 },
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnlRSDVvX0liZWpqZnZyX3hXcG9kU2NDTEppWC1iNWdtMkwxM3VmdlUwVDlGX2V6LUZVUWZGVGx6Z1BDRjFHVmdCNFM3ZHZNRXUxTVpINWVDeFBUWTVlcTRUTVc3cWhiRlUzdENyVEV0OFlmWm4xd2VQbUlKcGtaN1Jybm5KTV8xaXBWeVZwRTc2N1BDNzBSRHdxaXF0TjNWQ3hCUUhZYkdPSUlhNWk2OHJwb3F4eUFW?oc=5": {
+"doc": "xong",
 "khung": "2024-11-21",
 "lan": 1,
+"link_goc": "https://kinhtemoitruong.vn/hung-yen-lap-ky-luc-dau-gia-dat-tu-duoi-6-trieu-dongm2-len-hon-110-trieu-dongm2-95177.html",
 "loai": "co",
 "pub": "2024-11-29",
 "src": "kinhtemoitruong.vn",
