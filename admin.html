@@ -141,7 +141,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 
  <section class="card" id="gridCard" hidden>
   <div class="row" style="justify-content:space-between;margin-bottom:10px">
-   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gNote" title="Đưa ghi chú mọi dòng về khuôn: Tổng diện tích; Tổng giá khởi điểm (đồng); Hạn nộp hồ sơ; Tiền đặt trước; Giờ phiên; Tổng giá khởi điểm (tỷ). Bỏ ghi chú nội bộ của workflow.">🧹 Chuẩn hóa ghi chú</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
+   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gNote" title="Đưa ghi chú mọi dòng về khuôn: Tổng diện tích; Tổng giá khởi điểm (đồng); Hạn nộp hồ sơ; Tiền đặt trước; Giờ phiên; Tổng giá khởi điểm (tỷ). Bỏ ghi chú nội bộ của workflow.">🧹 Chuẩn hóa ghi chú</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gOrph" hidden title="Phiên “Đấu giá lại” chưa có Phiên sau – nối tay (gõ mã phiên đấu lại vào cột Phiên sau). Quá 60 ngày chưa nối, workflow sẽ chuyển sang data/phien-da-xoa.csv">⚠ Đấu lại thiếu Phiên sau</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
    <div class="row"><button class="btn" id="gFull" title="Mở bảng tính toàn màn hình (Esc để thoát)">⛶ Toàn màn hình</button><button class="btn" id="gXlsx" title="Tải các dòng đang hiện (theo bộ lọc / lọc nhanh) ra file Excel">⬇ Tải Excel</button><button class="btn" id="gUndo">Hủy thay đổi</button><button class="btn pri" id="gSave">Lưu tất cả lên GitHub</button></div>
   </div>
   <div class="gwrap"><table class="sheet"><thead id="gh"></thead><tbody id="gb"></tbody></table></div>
@@ -188,7 +188,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
      <label>Mã (tự sinh)<input name="id" readonly></label>
      <label>Ngày đấu giá<input name="ngay" type="date"></label>
      <label>Trạng thái<select name="trang_thai">
-      <option>Sắp đấu giá</option><option>Chờ kết quả</option><option>Đã đấu giá</option><option>Đấu giá lại</option><option>Đã nộp tiền</option><option>Hủy/bỏ cọc</option></select></label>
+      <option>Sắp đấu giá</option><option>Chờ kết quả</option><option>Đã đấu giá</option><option>Đấu giá lại</option><option>Hủy/bỏ cọc</option></select></label>
      <label>Tỉnh/thành<input name="tinh" list="dlTinh" value="Hà Nội"></label>
      <label>Xã/phường (tên mới)<input name="xa" placeholder="VD: Thiên Lộc"></label>
      <label class="wide">Địa danh cũ<input name="dia_danh_cu" placeholder="VD: xã Kim Nỗ, huyện Đông Anh"></label>
@@ -276,7 +276,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 
  <section class="card" id="listCard" hidden>
   <div class="row" style="justify-content:space-between;margin-bottom:10px"><h2 style="margin:0">Danh sách phiên (<span id="cnt">0</span>)</h2>
-   <div class="row"><select id="lf"><option value="">Tất cả trạng thái</option><option>Sắp đấu giá</option><option>Chờ kết quả</option><option>Đã đấu giá</option><option>Đấu giá lại</option><option>Đã nộp tiền</option><option>Hủy/bỏ cọc</option></select>
+   <div class="row"><select id="lf"><option value="">Tất cả trạng thái</option><option>Sắp đấu giá</option><option>Chờ kết quả</option><option>Đã đấu giá</option><option>Đấu giá lại</option><option>Hủy/bỏ cọc</option></select>
    <input id="lq" type="search" placeholder="Tìm xã, khu…" style="width:200px"><button class="btn" id="btnCsv">Sao lưu CSV</button></div></div>
   <div class="scroll"><table><thead><tr><th>Ngày</th><th>Xã/phường</th><th>Tỉnh</th><th>Trạng thái</th><th>Thửa</th><th>Giá trúng (tr/m²)</th><th>Nguồn</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
  </section>
@@ -659,7 +659,7 @@ const COL = {id: ["Mã", 120], ngay: ["Ngày", 140], trang_thai: ["Trạng thái
   sau_dau_gia: ["Sau đấu giá", 160], sau_dau_gia_ngay: ["Cập nhật sau ĐG", 130], gia_nha_nuoc: ["Giá nhà nước (tr/m²)", 130],
   link_thong_bao: ["Link thông báo", 260], link_sau_dau_gia: ["Link tin sau đấu giá", 260], lien_quan: ["Phiên liên quan (mã)", 160], loai_phien: ["Loại phiên", 110], con_hieu_luc: ["Còn hiệu lực", 100], phien_truoc: ["Phiên trước", 120], phien_sau: ["Phiên sau", 120],
   nguon_thong_bao: ["Nguồn thông báo", 140], nguon_ket_qua: ["Nguồn kết quả", 140], link_ket_qua: ["Link kết quả", 260], _cap_nhat_id: ["Cập nhật phiên (mã)", 300]};
-const SELECTS = {trang_thai: ["Sắp đấu giá", "Chờ kết quả", "Đã đấu giá", "Đấu giá lại", "Đã nộp tiền", "Hủy/bỏ cọc"], vi_tri: ["Gần đúng", "Ước lượng xã", "Theo thôn", "Chính xác", "Cần bổ sung"], loai_phien: ["Lần đầu", "Đấu lại"], con_hieu_luc: ["Có", "Không"],
+const SELECTS = {trang_thai: ["Sắp đấu giá", "Chờ kết quả", "Đã đấu giá", "Đấu giá lại", "Hủy/bỏ cọc"], vi_tri: ["Gần đúng", "Ước lượng xã", "Theo thôn", "Chính xác", "Cần bổ sung"], loai_phien: ["Lần đầu", "Đấu lại"], con_hieu_luc: ["Có", "Không"],
   sau_dau_gia: ["Đang trong hạn nộp", "Đã nộp đủ tiền", "Đã nộp một phần", "Quá hạn chưa nộp", "Bỏ cọc", "Đã hủy kết quả", "Chưa rõ"]};
 const DATALISTS = {tinh: "dlTinh", loai_dat: "dlLoai", nguon: "dlNguon"};
 let FILT = {};   // bộ lọc theo cột: {cột: Set các giá trị được hiện}
@@ -689,7 +689,16 @@ document.addEventListener("click", e => {
   p.addEventListener("change", e2 => { const x = e2.target; if (x.value) hideCol(k, x.value, !x.checked); });
   p.addEventListener("click", e2 => { const x = e2.target.closest("[data-sh]"); if (!x) return; e2.stopPropagation(); const s = hid(k); s.clear(); if (x.dataset.sh === "none") colsOf(k).forEach(h => s.add(h)); saveHide(k); rerender(k); draw(); });
 });
-function gridFromRows() { DUPS.clear(); DUPONLY = false; dupBtn(); Object.keys(AUTOG).forEach(k => delete AUTOG[k]); GRID = ROWS.map((r, i) => ({r: {...r}, orig: i, del: false})).sort((a, b) => (b.r.ngay || "").localeCompare(a.r.ngay || "")); }
+/* quy ước trạng thái (claude/trang-thai-dau-gia.md): bỏ "Đã nộp tiền" → "Đã đấu giá" + Sau đấu giá "Đã nộp đủ tiền";
+   "Đấu giá lại" mà có giá trúng cao nhất (bán được một phần) → "Đã đấu giá" */
+function migrateStatus(r) {
+  if (r.trang_thai === "Đã nộp tiền") { r.trang_thai = "Đã đấu giá"; if (!String(r.sau_dau_gia || "").trim()) { if (!HEAD.includes("sau_dau_gia")) HEAD.push("sau_dau_gia"); r.sau_dau_gia = "Đã nộp đủ tiền"; } return true; }
+  if (r.trang_thai === "Đấu giá lại" && +normNum(r.gia_trung_max) > 0) { r.trang_thai = "Đã đấu giá"; return true; }
+  return false;
+}
+/* phiên "Đấu giá lại" chưa nối được với phiên đấu lại */
+const orphanRe = r => r.trang_thai === "Đấu giá lại" && !String(r.phien_sau || "").trim();
+function gridFromRows() { DUPS.clear(); DUPONLY = false; dupBtn(); Object.keys(AUTOG).forEach(k => delete AUTOG[k]); GRID = ROWS.map((r, i) => ({r: {...r}, orig: i, del: false})).sort((a, b) => (b.r.ngay || "").localeCompare(a.r.ngay || "")); GRID.forEach(g => migrateStatus(g.r)); }
 const rowChanged = g => g.orig < 0 || g.del || HEAD.some(h => (g.r[h] ?? "") !== (ROWS[g.orig][h] ?? ""));
 function cellHTML(gi, h, v) {
   const w = (COL[h] || [h, 140])[1];
@@ -713,7 +722,8 @@ function renderGrid() {
   }).join("");
   updInfo(); RSEL.paint();
 }
-function updInfo() { const n = GRID.filter(rowChanged).length; $("#gInfo").textContent = n ? `${n} dòng chưa lưu` : `${GRID.length} dòng`; $("#gSave").disabled = !n; }
+function updInfo() { const n = GRID.filter(rowChanged).length; $("#gInfo").textContent = n ? `${n} dòng chưa lưu` : `${GRID.length} dòng`; $("#gSave").disabled = !n;
+  const o = GRID.filter(g => !g.del && orphanRe(g.r)).length, b = $("#gOrph"); if (b) { b.hidden = !o; b.textContent = `⚠ Đấu lại thiếu Phiên sau (${o})`; } }
 function markRow(gi) { const tr = $(`#gb tr[data-g="${gi}"]`); if (!tr) return; const g = GRID[gi]; tr.className = g.del ? "del" : g.orig < 0 ? "new" : rowChanged(g) ? "chg" : ""; if (DUPS.has(g)) tr.classList.add("dup"); updInfo(); }
 function newRowObj() {
   const today = new Date().toISOString().slice(0, 10);
@@ -838,7 +848,7 @@ function classifySessions(rows, targets) {
     if (best) {
       const o = best.o;
       nw.loai_phien = "Đấu lại"; nw.phien_truoc = o.id;
-      o.phien_sau = o.phien_sau && o.phien_sau !== nw.id ? o.phien_sau : nw.id; o.con_hieu_luc = "Không";
+      o.phien_sau = o.phien_sau && o.phien_sau !== nw.id ? o.phien_sau : nw.id; if (!(+normNum(o.gia_trung_max) > 0)) o.con_hieu_luc = "Không";   /* bán được một phần: vẫn hiện trên bản đồ */
       if (["Chờ kết quả", "Sắp đấu giá"].includes(o.trang_thai)) o.trang_thai = "Đấu giá lại";
       if (!o.loai_phien) o.loai_phien = "Lần đầu";
       log.push(`${nw.id} = đấu lại ${o.id}`);
@@ -867,7 +877,7 @@ function fillOffline(r, all, mark) {
   /* nguồn thông báo / kết quả */
   if (["Sắp đấu giá", "Chờ kết quả", "Đấu giá lại"].includes(r.trang_thai) && r.link) { set("link_thong_bao", r.link); set("nguon_thong_bao", r.nguon); }
   if (r.link_thong_bao && r.link_thong_bao === r.link) set("nguon_thong_bao", r.nguon);
-  if (["Đã đấu giá", "Đã nộp tiền", "Hủy/bỏ cọc"].includes(r.trang_thai) && r.link && r.link !== r.link_thong_bao) { set("link_ket_qua", r.link); set("nguon_ket_qua", r.nguon); }
+  if (["Đã đấu giá", "Hủy/bỏ cọc"].includes(r.trang_thai) && r.link && r.link !== r.link_thong_bao) { set("link_ket_qua", r.link); set("nguon_ket_qua", r.nguon); }
   if (r.link_ket_qua && r.link_ket_qua === r.link) set("nguon_ket_qua", r.nguon);
   /* phiên trước / sau cùng khu */
   [r.phien_truoc, r.phien_sau].filter(Boolean).forEach(id => { const o = all.find(x => x.id === id); if (!o) return;
@@ -884,7 +894,7 @@ function fillOffline(r, all, mark) {
 }
 function needArticle(r) {
   const base = ["khu", "so_thua", "gia_khoi_diem", "dia_danh_cu"].filter(k => blank(r[k]));
-  const res = ["Đã đấu giá", "Đã nộp tiền"].includes(r.trang_thai) ? ["so_thua_trung", "gia_trung_max", "gia_trung_min", "tong_tien_ty", "nguoi_tham_gia"].filter(k => blank(r[k])) : [];
+  const res = ["Đã đấu giá"].includes(r.trang_thai) ? ["so_thua_trung", "gia_trung_max", "gia_trung_min", "tong_tien_ty", "nguoi_tham_gia"].filter(k => blank(r[k])) : [];
   return base.concat(res);
 }
 let gFilling = false;
@@ -902,7 +912,7 @@ $("#gFillAll").addEventListener("click", async () => {
   const todo = list.filter(gi => needArticle(GRID[gi].r).length && (GRID[gi].r.link_ket_qua || GRID[gi].r.link_thong_bao || GRID[gi].r.link)).slice(0, 30);
   for (const gi of todo) {
     const r = GRID[gi].r, mark = markFn(gi);
-    const isRes = ["Đã đấu giá", "Đã nộp tiền"].includes(r.trang_thai);
+    const isRes = ["Đã đấu giá"].includes(r.trang_thai);
     const links = [...new Set([isRes ? r.link_ket_qua : r.link_thong_bao, r.link, isRes ? r.link_thong_bao : r.link_ket_qua].filter(u => /^https?:\/\//.test(u || "") && !/news\.google\./.test(u)))];
     say(`Đang đọc bài ${read + fail + 1}/${todo.length}: ${r.id}…`);
     for (const u of links.slice(0, 2)) {
@@ -1198,10 +1208,24 @@ $("#gNote").addEventListener("click", () => {
   renderGrid();
   say(n ? `Đã chuẩn hóa ghi chú ${n} dòng (dòng màu vàng). Kiểm tra rồi bấm “Lưu tất cả lên GitHub”; “Hủy thay đổi” để bỏ.` : "Ghi chú mọi dòng đã đúng khuôn.", "ok");
 });
-$("#gCls").addEventListener("click", () => {
+$("#gOrph").addEventListener("click", () => { FILT = {trang_thai: new Set(["Đấu giá lại"]), phien_sau: new Set([""])}; renderGrid(); say("Đang lọc các phiên “Đấu giá lại” chưa có Phiên sau. Gõ mã phiên đấu lại vào cột Phiên sau rồi Lưu; bấm “✕ Bỏ tất cả bộ lọc” để xem lại toàn bộ.", "ok"); });
+/* phiên đã bị workflow chuyển sang data/phien-da-xoa.csv (Chờ kết quả / Đấu giá lại quá hạn) → khớp với phiên đấu lại mới thì đưa trở lại */
+const ARCH_PATH = "data/phien-da-xoa.csv";
+async function restoreFromArchive() {
+  let A = []; try { const j = await gh("GET", null, ARCH_PATH); A = parseCSV(b64dec(j.content)).rows; } catch (e) { return {ids: [], news: []}; }
+  const have = new Set(GRID.map(g => g.r.id)), news = GRID.filter(g => !g.del && g.r.id && !String(g.r.phien_truoc || "").trim()).map(g => g.r), ids = [], hit = new Set();
+  A.forEach(a => { if (!a.id || have.has(a.id)) return;
+    const m = news.filter(nw => siteMatch(nw, a) === 2); if (!m.length) return;
+    const r = Object.fromEntries(HEAD.map(h => [h, String(a[h] ?? "")])); GRID.push({r, orig: -1, del: false}); have.add(a.id); ids.push(a.id); m.forEach(x => hit.add(x)); });
+  return {ids, news: [...hit]};
+}
+$("#gCls").addEventListener("click", async () => {
+  const back = await restoreFromArchive();
   const live = GRID.filter(g => !g.del), rows = live.map(g => g.r), before = rows.map(r => JSON.stringify(r));
   const log = classifySessions(rows);
-  live.forEach((g, i) => { if (JSON.stringify(g.r) !== before[i]) markRow(GRID.indexOf(g)); });
+  if (back.news.length) log.push(...classifySessions(rows, back.news));
+  if (back.ids.length) log.unshift(`đưa trở lại từ phien-da-xoa.csv: ${back.ids.join(", ")}`);
+  live.forEach((g, i) => { if (g.orig < 0 || JSON.stringify(g.r) !== before[i]) markRow(GRID.indexOf(g)); });
   renderGrid();
   say(log.length ? `Đã phân loại: ${log.join("; ")}. Các dòng còn lại đặt “Lần đầu / Có”. Kiểm tra rồi bấm “Lưu tất cả”.` : `Đã điền “Lần đầu / Có” cho các dòng còn trống – không thấy phiên đấu lại nào.`, "ok");
 });
@@ -1370,7 +1394,7 @@ function fmtNote(text, r, frame) {
   return out.concat(ext, alt, src).join("; ");
 }
 /* tin chờ duyệt: chuẩn hóa ngay khi tải về (khung ② bỏ "Phiên lúc…") */
-function normPendNote(p) { const g = fmtNote(p.ghi_chu, p, frameOf(p)); if (g !== String(p.ghi_chu || "")) p.ghi_chu = g; }
+function normPendNote(p) { if (p.trang_thai === "Đã nộp tiền") { p.trang_thai = "Đã đấu giá"; if (!p.sau_dau_gia) p.sau_dau_gia = "Đã nộp đủ tiền"; } const g = fmtNote(p.ghi_chu, p, frameOf(p)); if (g !== String(p.ghi_chu || "")) p.ghi_chu = g; }
 
 /* ================= TIN CHỜ DUYỆT (cho-duyet.csv, do workflow gom tin tạo) ================= */
 const PEND_PATH = "cho-duyet.csv";
@@ -1878,7 +1902,7 @@ const AX = (() => {
 const PSTAT = {}, PAUTO = {}, AXC = {};   // trạng thái đọc bài, ô đã tự điền, bộ đệm nội dung bài (theo link)
 const KEYF = ["ngay", "xa", "dia_danh_cu", "khu", "so_thua", "gia_khoi_diem", "gia_trung_max", "so_thua_trung", "tong_tien_ty", "nguoi_tham_gia"];
 const BASICF = ["ngay", "xa", "khu", "so_thua", "gia_khoi_diem"], RESF = ["gia_trung_max", "so_thua_trung", "tong_tien_ty"];
-const missing = p => BASICF.concat(["Đã đấu giá", "Đã nộp tiền"].includes(p.trang_thai) ? RESF : []).filter(k => !String(p[k] ?? "").trim()).length;
+const missing = p => BASICF.concat(["Đã đấu giá"].includes(p.trang_thai) ? RESF : []).filter(k => !String(p[k] ?? "").trim()).length;
 async function readArticle(p) {
   if (!p || !p.link) return 0;
   const key = p.link; let n = 0; PSTAT[key] = ["…", "đang đọc bài…"]; renderPending();

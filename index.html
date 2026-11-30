@@ -52,8 +52,8 @@ select,input{height:40px;border:1px solid var(--line);border-radius:8px;backgrou
 .price{font-weight:700;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .price small{display:block;font-weight:400;color:var(--mute);font-size:11px}
 .tag{display:inline-block;font-size:11px;border-radius:99px;padding:1px 7px;background:var(--bg2);border:1px solid var(--line);margin-left:4px;white-space:nowrap}
-.legend{background:var(--card);color:var(--ink);padding:8px 10px;border-radius:8px;box-shadow:0 2px 10px #0003;font-size:12px;line-height:1.7}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend{background:var(--card);color:var(--ink);padding:10px 13px;border-radius:9px;box-shadow:0 2px 10px #0003;font-size:13.5px;line-height:1.75}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:7px;vertical-align:-2px}
 .leaflet-popup-content{font:14px/1.5 "Be Vietnam Pro",system-ui,sans-serif;margin:12px 14px}
 .pop h3{margin:0 0 4px;font-size:16px}
 .pop table{border-collapse:collapse;width:100%;font-size:13px}
@@ -86,8 +86,8 @@ footer{padding:16px max(3vw,14px);font-size:13px;color:var(--mute);border-top:1p
 .chartbox{position:relative;border:1px solid var(--line);border-radius:12px;padding:8px 8px 4px;background:var(--card)}
 .chartbox svg{display:block;width:100%;height:auto;overflow:visible}
 .chartbox .grid line{stroke:var(--line);stroke-width:1}
-.chartbox .ax text{fill:var(--mute);font-size:11px}
-.chartbox .lbl{font-size:11.5px;fill:var(--ink);font-weight:600}
+.chartbox .ax text{fill:var(--mute);font-size:12px}
+.chartbox .lbl{font-size:12.5px;fill:var(--ink);font-weight:600}
 .chartbox .pt{stroke:var(--card);stroke-width:2;cursor:pointer}
 .chartbox .pt:hover{stroke:var(--ink)}
 .ctip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;line-height:1.45;padding:6px 9px;border-radius:8px;max-width:260px;z-index:5;box-shadow:0 4px 14px #0003}
@@ -430,7 +430,7 @@ const T = {
 };
 /* Giá trị dữ liệu có bản dịch / Data values with translations (lọc vẫn dùng giá trị tiếng Việt) */
 const VAL = {
- status: {"Tất cả": "All", "Đã đấu giá": "Auctioned", "Chờ kết quả": "Awaiting results", "Sắp đấu giá": "Upcoming", "Hủy/bỏ cọc": "Cancelled / forfeited", "Đấu giá lại": "Re-auctioned (failed / unsold)", "Đã nộp tiền": "Paid in full"},
+ status: {"Tất cả": "All", "Đã đấu giá": "Auctioned", "Chờ kết quả": "Awaiting results", "Sắp đấu giá": "Upcoming", "Hủy/bỏ cọc": "Cancelled / forfeited", "Đấu giá lại": "Re-auctioned (failed / unsold)"},
  land: {"Đất ở": "Residential land", "Đất thương mại dịch vụ": "Commercial land", "Đất nông nghiệp": "Agricultural land", "Đất nông nghiệp công ích": "Public agricultural land", "Đất sản xuất kinh doanh": "Business land"},
  prov: {"Hà Nội": "Hanoi", "Bắc Ninh": "Bac Ninh", "Hưng Yên": "Hung Yen", "Phú Thọ": "Phu Tho", "Thái Nguyên": "Thai Nguyen", "Ninh Bình": "Ninh Binh"},
  after: {"Đã nộp đủ tiền": "Paid in full", "Đã nộp một phần": "Partly paid", "Đang trong hạn nộp": "Payment pending", "Quá hạn chưa nộp": "Overdue, unpaid",
@@ -884,9 +884,11 @@ function linkRelated(rows) {
   return rows;
 }
 
+/* phiên cũ đã được đấu lại (Còn hiệu lực = Không) và không có giá trúng → không vẽ chấm riêng; lịch sử hiện trong popup phiên mới */
+const oldNoPrice = d => String(d.con_hieu_luc || "").toLowerCase() === "không" && d.max == null;
 function filtered() {
   const tn = $("#fTinh").value, l = $("#fLoai").value, f = $("#fFrom").value, to = $("#fTo").value, q = qfold($("#fQ").value), sau = "";   /* đã bỏ bộ lọc "Sau đấu giá" */
-  return DATA.filter(d => (state.status === "Tất cả" || d.trang_thai === state.status) && (!tn || d.tinh === tn) && (!l || d.loai_dat === l) && (!sau || d.sau_dau_gia === sau)
+  return DATA.filter(d => (state.status === "Tất cả" || d.trang_thai === state.status) && (state.status === "Đấu giá lại" || !oldNoPrice(d)) && (!tn || d.tinh === tn) && (!l || d.loai_dat === l) && (!sau || d.sau_dau_gia === sau)
     && (!f || d.ngay >= f) && (!to || d.ngay <= to)
     && (!q || d._q.includes(q)));
 }
@@ -982,7 +984,7 @@ function projDistOf(d) {
 }
 /* giá trúng đại diện của một phiên: trung bình min–max (chỉ có max thì dùng max) */
 const repPrice = d => d.max == null ? null : d.min != null ? (d.min + d.max) / 2 : d.max;
-const isResWin = d => d.loai_dat === "Đất ở" && d.max != null && !BAD_AFTER.includes(d.sau_dau_gia) && (d.trang_thai === "Đã đấu giá" || d.trang_thai === "Đã nộp tiền");
+const isResWin = d => d.loai_dat === "Đất ở" && d.max != null && !BAD_AFTER.includes(d.sau_dau_gia) && d.trang_thai === "Đã đấu giá";
 function projCompareRows(d) {
   const k = projDistOf(d); if (!k) return [];
   if (d.loai_dat !== "Đất ở") return d.loai_dat === "Dự án" ? [[t("pjVsTC").replace("{h}", pjName(PROJD[k])), t("pjNotRes")]] : [];
@@ -1055,7 +1057,8 @@ function popup(d) {
   const afterTag = d.sau_dau_gia ? `<span class="tag ${BAD_AFTER.includes(d.sau_dau_gia) ? "bad" : d.sau_dau_gia === "Đã nộp đủ tiền" ? "ok" : ""}" style="margin:0 0 6px 4px">${esc(tv("after", d.sau_dau_gia))}</span>` : "";
   return `<div class="pop"><h3>${esc(d.xa)}, ${esc(tv("prov", d.tinh))}</h3><span class="tag" style="margin:0 0 6px" ${d.autoSt ? `title="${esc(t("autoSt"))}"` : ""}>${esc(tv("status", d.trang_thai))}${d.autoSt ? " *" : ""}</span>${afterTag}
    <table>${rows.map(r => `<tr><td>${r[0]}</td><td${r[2] ? ` data-mt="${esc(r[1])}"` : ""}>${esc(r[1])}</td></tr>`).join("")}</table>
-   ${d.relList && d.relList.length ? `<p style="margin:8px 0 0;font-size:13px"><b>${t("pRel")}</b> (${t("round")} ${d.round}/${d.relList.length + 1})<br>${d.relList.map(x => `<a href="#" data-go="${esc(x.id)}">${fdate(x.ngay)} · ${esc(tv("status", x.trang_thai))}${x.max != null ? " · " + PU(x.max) : ""}${x.lots != null ? " · " + x.lots + " " + plotsWord(x.lots) : ""}</a>`).join("<br>")}</p>` : ""}
+   ${d.relList && d.relList.length ? `<p style="margin:8px 0 0;font-size:13px"><b>${t("pRel")}</b> (${t("round")} ${d.round}/${d.relList.length + 1})<br>${d.relList.map(x => { const txt = `${t("round")} ${x.round}: ${fdate(x.ngay)} · ${esc(tv("status", x.trang_thai))}${x.max != null ? " · " + PU(x.max) : ""}${x.lots != null ? " · " + (x.won != null ? x.won + "/" : "") + x.lots + " " + plotsWord(x.lots) : ""}`;
+     return oldNoPrice(x) && state.status !== "Đấu giá lại" ? `<span style="color:var(--mute)">${txt}</span>` : `<a href="#" data-go="${esc(x.id)}">${txt}</a>`; }).join("<br>")}</p>` : ""}
    ${d.link ? `<p style="margin:8px 0 0"><a href="${esc(d.link)}" target="_blank" rel="noopener">${t("pSrc")}: ${esc(tv("src", d.nguon) || t("seeArticle"))} ↗</a></p>` : ""}
    ${d.link_thong_bao && d.link_thong_bao !== d.link ? `<p style="margin:2px 0 0;font-size:13px"><a href="${esc(d.link_thong_bao)}" target="_blank" rel="noopener">${t("pNotice")}${d.nguon_thong_bao ? ": " + esc(tv("src", d.nguon_thong_bao)) : ""} ↗</a></p>` : ""}
    ${d.link_ket_qua && d.link_ket_qua !== d.link ? `<p style="margin:2px 0 0;font-size:13px"><a href="${esc(d.link_ket_qua)}" target="_blank" rel="noopener">${t("pResult")}${d.nguon_ket_qua ? ": " + esc(tv("src", d.nguon_ket_qua)) : ""} ↗</a></p>` : ""}
@@ -1065,7 +1068,7 @@ function popup(d) {
 
 function render() {
   const list = filtered();
-  const done = list.filter(d => d.trang_thai === "Đã đấu giá" || d.trang_thai === "Đã nộp tiền");
+  const done = list.filter(d => d.trang_thai === "Đã đấu giá");
   const maxs = done.map(d => d.max).filter(v => v != null).sort((a, b) => a - b);
   const med = maxs.length ? (maxs.length % 2 ? maxs[(maxs.length - 1) / 2] : (maxs[maxs.length / 2 - 1] + maxs[maxs.length / 2]) / 2) : null;
   $("#stats").innerHTML = `<div><b>${done.length}</b><span>${t("stDone")}</span></div>
@@ -1112,6 +1115,7 @@ function anaBase() {
 function niceTicks(lo, hi, n) { const span = hi - lo || 1, raw = span / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
   const step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(s => span / s <= n) || 10 * mag; const out = []; const top = Math.ceil(hi / step) * step; for (let v = Math.floor(lo / step) * step; v <= top + 1e-9; v += step) out.push(+v.toFixed(6)); return out; }
 const dnum = s => Date.parse(s + "T00:00:00Z");
+let anaRT = 0; addEventListener("resize", () => { clearTimeout(anaRT); anaRT = setTimeout(() => { try { renderAna(); } catch (e) {} }, 200); });
 function renderAna() {
   if (!$("#ana")) return;
   document.querySelectorAll("#anaBy button").forEach(b => b.classList.toggle("on", b.dataset.by === ana.by));
@@ -1130,7 +1134,7 @@ function renderAna() {
   const box = $("#chart"); $("#ctip").hidden = true;
   if (!base.length) { box.innerHTML = `<p class="noda">${t("noData")}</p>`; }
   else {
-    const W = 900, H = 330, L0 = 56, R0 = 150, T0 = 14, B0 = 34;
+    const W = Math.max(560, Math.round(box.clientWidth || 900)), H = Math.round(Math.min(400, Math.max(300, W * 0.3))), L0 = 56, R0 = 160, T0 = 34, B0 = 34;   /* viewBox = bề rộng thật → cỡ chữ không bị phóng theo màn hình */
     const pts = ana.sel.flatMap(a => groups[a]);
     const xs = (pts.length ? pts : base).map(d => dnum(d.ngay)), ys = (pts.length ? pts : base).map(d => pv(d.max));
     let x0 = Math.min(...xs), x1 = Math.max(...xs); if (x1 - x0 < 864e5 * 20) { x0 -= 864e5 * 10; x1 += 864e5 * 10; }
@@ -1143,14 +1147,14 @@ function renderAna() {
     let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("chartY"))}"><g class="grid">${yt.map(v => `<line x1="${L0}" x2="${W - R0}" y1="${Y(v)}" y2="${Y(v)}"/>`).join("")}</g>
       <g class="ax">${yt.map(v => `<text x="${L0 - 8}" y="${Y(v) + 4}" text-anchor="end">${useUSD() ? "$" + v.toLocaleString("en-US") : fmt(v)}</text>`).join("")}
       ${months.map(v => `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${mlab(v)}</text>`).join("")}
-      <text x="${L0}" y="${T0 - 2}" class="ax" style="font-size:11px">${esc(t("chartY"))} (${UN()})</text></g>`;
+      <text x="${L0 - 48}" y="14" text-anchor="start" style="font-size:12.5px;font-weight:600">${esc(t("chartY"))} (${UN()})</text></g>`;
     const ends = [];
     ana.sel.forEach(a => { const g = groups[a].slice().sort((p, q) => p.ngay.localeCompare(q.ngay));
       if (g.length > 1) svg += `<polyline fill="none" stroke="${col(a)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="${g.map(d => X(dnum(d.ngay)) + "," + Y(pv(d.max))).join(" ")}"/>`;
       const last = g[g.length - 1]; ends.push({a, y: Y(pv(last.max)), x: X(dnum(last.ngay))}); });
     ana.sel.forEach(a => groups[a].forEach(d => { svg += `<circle class="pt" r="5" cx="${X(dnum(d.ngay))}" cy="${Y(pv(d.max))}" fill="${col(a)}" data-id="${esc(d.id)}" data-a="${esc(a)}"/>`; }));
     /* nhãn trực tiếp ở cuối đường (chỉ khi ≤ 4 đường), tránh chồng chữ */
-    if (ana.sel.length <= 4) { ends.sort((p, q) => p.y - q.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+    if (ana.sel.length <= 4) { ends.sort((p, q) => p.y - q.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 16) ends[i].y = ends[i - 1].y + 16;
       ends.forEach(e => { svg += `<text class="lbl" x="${W - R0 + 10}" y="${e.y + 4}">${esc(e.a.length > 20 ? e.a.slice(0, 19) + "…" : e.a)}</text><line x1="${e.x + 6}" x2="${W - R0 + 6}" y1="${e.y}" y2="${e.y}" stroke="var(--line)" stroke-dasharray="2 3"/>`; }); }
     box.innerHTML = svg + "</svg>" + (ana.sel.length ? "" : `<p class="noda">${t("anaSub")}</p>`);
   }
@@ -1228,7 +1232,7 @@ function applyLang() {
   $("#contact").innerHTML = CONFIG.FORM_URL ? `<a href="${esc(CONFIG.FORM_URL)}" target="_blank" rel="noopener">${t("formLink")}</a>` : t("formNone");
   $("#statusChips").innerHTML = ["Tất cả", "Đã đấu giá", "Chờ kết quả", "Đấu giá lại", "Sắp đấu giá", "Hủy/bỏ cọc"].map(s => `<button class="chip ${s === state.status ? "on" : ""}" data-s="${s}">${esc(tv("status", s))}</button>`).join("");
   if (DATA.length) {
-    const last = DATA.filter(d => d.trang_thai === "Đã đấu giá" || d.trang_thai === "Đã nộp tiền").map(d => d.ngay).filter(Boolean).sort().pop();
+    const last = DATA.filter(d => d.trang_thai === "Đã đấu giá").map(d => d.ngay).filter(Boolean).sort().pop();
     $("#updated").textContent = `${DATA.length} ${t("sessions")} · ${t("source")}: ${t(SRC)} · ${t("latest")}: ${fdate(last) || "—"}`
       + (lang === "en" ? (useUSD() ? ` · 1 USD = ${Math.round(RATE.usd_vnd).toLocaleString("en-US")} VND (Vietcombank, ${fdate(RATE.date)})` : "") : "");
     fillSelect($("#fTinh"), "tinh", "prov"); fillSelect($("#fLoai"), "loai_dat", "land");
