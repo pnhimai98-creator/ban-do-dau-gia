@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-11-30T00:25:44Z",
+ "cap_nhat": "2026-11-30T04:13:10Z",
  "muc": {
   "Cầu Trần Hưng Đạo": {
    "tu_khoa": [
@@ -882,11 +882,18 @@
      "ngay": "2026-11-16"
     },
     {
-     "tieu_de": "Đề xuất xây thêm đường cất hạ cánh phía Bắc sân bay Nội Bài",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVpuQkhLRTd3UFd0VE5OSnFyT3FPNnFsRjVvUTFhN0JBQmNiY0F6clJsSGx6dTBqM2dDR0NRRlB0dEZEZFE5Wi1GdkxmUHFpSDJtV2dsUEp3VUJ5NThXUDZ4MU5TYVhVUld4bFllN3pXcUFUNVdNUmNCUENxVHRXVWhVVWhtX01odFBzNXo1aldTMWhoSEo0TjM2OU8wQmZ2WUtPTkRBT20?oc=5",
-     "nguon": "Thời báo Tài chính Việt Nam",
-     "web": "https://thoibaotaichinhvietnam.vn",
-     "ngay": "2026-10-17"
+     "tieu_de": "Nghiên cứu chuyển toàn bộ chuyến quốc tế từ Nội Bài sang 'siêu sân bay' 8 tỷ USD sau khi hoàn thành, lãnh đạo Bộ Xây dựng và TP. Hà Nội nói gì?",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTzc2bDZpeTFlcW5DeTZFX3psVW5oN2FKRS16eUk0dmMxSW5YalNreVk3c3BFZDhlMGZMV3ZVS2x5aXJtZ2pNd2ZWOU1UQklhLVh2bGdSYl95bFBtN1Z1aEpyYTVTUk5RcHRaRHowZkZNeU1pS3RsYXBjRFNSOFZWcnprZ1pOUzhuVmN0SWFZYnVrVHFGYWF5Ulo3X1phX1Bua2ZTUUt0eHJid3hIT0NPcFJiek51VWtscGFoSlJHRDlUTzJfakdJVm9McW5rLTU0MmtqNlZYWW83ZUNnUDd6QmVMeWt4VVZiU0VmN05uOWpMdUdsZmJ2em1wbFBKWmFQZmZnT3FTOFJ3dw?oc=5",
+     "nguon": "CafeF",
+     "web": "https://cafef.vn",
+     "ngay": "2026-11-10"
+    },
+    {
+     "tieu_de": "Nghiên cứu chuyển toàn bộ chuyến bay quốc tế từ Nội Bài sang Gia Bình",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUDRRS0hzcVRYbm5GN01vamhKVmo5VllGUjdWWUE2UkFUdFY5UlBOMGlxZFBzTy15U0dsR3ctNWo0MTZpajl4Ni1YUFJ0d25rcUxiamVSbVBWcmp5eHlkZk1hcHpyQWdneVZpaXZiWElCVFZDb0VMSXFmRkpXR1dWaHBCaTZiQ0NFZnhXRFlINW94TUxwU0lrb2N1NUlENmltVE1nWGhQYnBtbXFPWDVpTG1VWjE?oc=5",
+     "nguon": "Vietstock",
+     "web": "https://vietstock.vn",
+     "ngay": "2026-11-09"
     }
    ],
    "trang_thai": "theo_doi",
@@ -897,7 +904,22 @@
     "quốc lộ 5",
     "QL5"
    ],
-   "tin": [],
+   "tin": [
+    {
+     "tieu_de": "Xã Mao Điền hoàn thành giải phóng mặt bằng dự án đường gom quốc lộ 5",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTYtYTZhM19WQkVJdzRiTDBpMU5nMU9HUldzVjVuaVR0MFVYaUlFTTVyamRONFVVMW1tV0V6U3NwaW1BSXJMQ0N5R0JDdHMyTWVyWk80QUZVbkJtUWJtUnlZcDZ6WU95ckVfZld4WmZ3YTdrSEFKSHNNTEl6a2JRY2E5bUsydjIxdVNfY29NR2dhcS0wZGN2em1Eal9wQWRRaGVzX0lB?oc=5",
+     "nguon": "Báo Hải Phòng",
+     "web": "https://baohaiphong.vn",
+     "ngay": "2026-09-21"
+    },
+    {
+     "tieu_de": "Tăng tốc bàn giao mặt bằng Dự án đường gom phía bắc quốc lộ 5",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmo5UEQzSXk0NDRsNlVYRC1hcGY4dUZBWTdlUmpWSFkzUFhBenl1Rm5UX0RSdUh1Z2hpQUcwXzVyNG5tdjY0d19TdWxsRHByYTJMejlqNW9IZzVmMDFrQXJ1ZTB6ckJmazNIc0MzRF9BRDBEWHZSdmVEeExvRkViUGI4SFpqQUNadmdoUVc5QjJLTDIybjc5b3Vjako?oc=5",
+     "nguon": "Báo Hải Phòng",
+     "web": "https://baohaiphong.vn",
+     "ngay": "2026-09-18"
+    }
+   ],
    "trang_thai": "theo_doi",
    "tim_them": "https://news.google.com/search?q=qu%E1%BB%91c+l%E1%BB%99+5&hl=vi&gl=VN&ceid=VN%3Avi"
   },
@@ -912,6 +934,13 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUFld3dxWDNUbVQ2TC1WMGRudlNLZjloUldIMjExMzNEYUc4SnlfczhaQkxjd25JSFBzcXQxXzFuRVZER0hZRHFrMzhydUNvNlNIcmhuUG5PS1JoWlMtTkJmeDRzaXFLYlM1QUtaeFZPTnhzU3NJOFI3NENBU2NIR3h2VXhIUUdsVDlOeUZqRy1PMFgwcmVwYjU5YzBTbGk0Z19sUjhwVDM2M1JoRG1BN3d1Rl9hSGltUXFYdXZETzZqdUhGSnRaZE5wdHY?oc=5",
      "nguon": "dangcongsan.vn",
      "web": "https://dangcongsan.org.vn",
+     "ngay": "2026-11-28"
+    },
+    {
+     "tieu_de": "Hà Nội: Tăng tốc thi công Quốc lộ 6 đoạn Ba La - Xuân Mai",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTFrRnhIZVZGT3NTUDZjYk91M2EzU1VRbndEN2ItTk9UMm9lZks4blZKTnhsdXBiYnFGeFkwRllSU3kzLUJJeW9GUGJta0xrd2RtaXIwQnR3Q1JlUllDZml1OXlQVm9WanRmWTRJdzdySC1SeXpLNzdhNTZQR0l3UFZxeUs5a0xJUDdOSlFxSHFtRlZuMVptRnpCMWZLdTVzX3c?oc=5",
+     "nguon": "diendangiaothong.vn",
+     "web": "https://diendangiaothong.vn",
      "ngay": "2026-11-28"
     },
     {
@@ -950,18 +979,11 @@
      "ngay": "2026-11-08"
     },
     {
-     "tieu_de": "Hà Nội đẩy nhanh tiến độ dự án nâng cấp Quốc lộ 6 và đường 70",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmRYN1I4dEFGLU05SFNxYTRvWUpQVG16UDVJTzNEV2xxVXVYZGwyU2VkaXY1eWlkelQ4c0Q4cElSLUlrdXNXSWF6enRzN0hUbU91aFRhX3J5RWxkTVpRMWF5SFJDMUtGZ2N3bXE1bUZBTmsxSEVLR0NFSjlkMkNlQV8wY3NSd3ZydlctTkNrajZ2V05wY3NNNXdR?oc=5",
-     "nguon": "Báo Hànộimới",
-     "web": "https://hanoimoi.vn",
-     "ngay": "2026-11-05"
-    },
-    {
-     "tieu_de": "Đẩy nhanh tiến độ Quốc lộ 6 và Đường 70",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGlWdGJDaERKUWZLN0VvUmVFVl9JSm9OdF96czIxREU1aXNtTTF5ZmZ3SnJ3R203b2NSaWlxM1JUVUltTFlmYXdUWWNYVHVCVV9qVjhfWnpYY2oySUlQNjNNRHIyN2Z0Zm1LajJKdTBRSmpKNThzSHpLbmc4WGdVai1tOE1OM1dRR2xLSEhR?oc=5",
-     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
-     "web": "https://hanoionline.vn",
-     "ngay": "2026-11-05"
+     "tieu_de": "Đẩy nhanh tiến độ dự án đầu tư xây dựng cải tạo, nâng cấp Quốc lộ 6 và đường 70",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa01iU0hscVVZM3FLdWdZNjh1b1ZMcFhDUnFGQWt2cERLMXNuYU54SWwzRnh3QjkweXF1ZzhZX3BVV2FvT194ZXV4NFNsRVR1VmpIOFN0TF9NYVpfVnJmcXBDNGJtUndZVjNzeXlwTFBzSkp5R1FFRmY1RlVLbTV0MFJYUThuMkgyQjNpdm51LW9pWnBUaGl1bG9OSWQzTFQzOTdNd2g5QnhrNGRicElSSXVNUl9nc1Y2NXdR?oc=5",
+     "nguon": "Pháp Luật Plus",
+     "web": "https://phapluatplus.baophapluat.vn",
+     "ngay": "2026-11-07"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1218,6 +1240,13 @@
      "ngay": "2026-11-06"
     },
     {
+     "tieu_de": "Hà Nội: Rào chắn đường Cổ Linh 3 tháng thi công đường trên cao kết nối cao tốc Hà Nội – Hải Phòng",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaXZ3UkN0Nm03aThzZ2ZLNmMyVzN4TWRFZ0ZRdzE5aElvckZzSUpBWkU3NTFPMWx1ckF5VnZkLVQ2Sm1nZTR3UV9SOWJZRFM0V3NhSy0xcHhvXzZOa29QdUpkTWVVazIyaFBxOEtfTWNKMjFoVG04a0JBZjJoNjlwNUNTa1kzNHBiR19RNDRaczd6QlNUeHgtdjJTbUt1alhrVVhTWVhyaDhiN3VlMXpDTTlhYy16OWRqU2tGWHVXbVl3NWNkdGYtSnhGdGd2TVQ3ejlHUDdYRQ?oc=5",
+     "nguon": "diendangiaothong.vn",
+     "web": "https://diendangiaothong.vn",
+     "ngay": "2026-10-30"
+    },
+    {
      "tieu_de": "Xây đường Cổ Linh trên cao, kết nối với cầu Vĩnh Tuy và cao tốc Hà Nội- Hải Phòng",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMklyU2UyQzV6TFFUbWVzOGhGaGRXbE80ZzByNl9yb083QUcxUWd1WHdpMnNUZHVVVkJtM1dJdFdUcW90RWZQU1lrZHFnYW1Bel85b3JGUHFDZ1FzcHIzYkJ6VlFkaVBsTGN4SkYxUV9ZUnJScEFGMk1EYnZYWlJYbTZzYTc2UVNJWGttdWR2RnY0cmxnaS1abVhENGVpeTF0b2RWSFdrU1FBU1kwaVJYX3FnMnYzUTlRejlKaGFfMnFLRnRKUTg2QldrSDc5dUk5VmFCcA?oc=5",
      "nguon": "Tin tức 24h",
@@ -1244,13 +1273,6 @@
      "nguon": "CafeLand",
      "web": "https://cafeland.vn",
      "ngay": "2026-10-12"
-    },
-    {
-     "tieu_de": "Khởi công dự án xây dựng tuyến đường trên cao dọc đường Cổ Linh kết nối với cao tốc Hà Nội - Hải Phòng",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORnVJbXZVMU5yQnNKemxzeUwweUp3eGZkY0NIZHRSN25WbkhlLU1rUjV0c1JZeEpNTkozU1BLNk5YRW5XY0prWkdWdzZ1bUE1aDFGbjlaMW1GWEhwT0FJd0VzelZXajg5c2FzSUxRZ09keGY5OVgxSzJVWkxrcGhsSjEyU09qLVB6WG5PVk1felljQ0M5YXAzZ3RfRnlZc2tnYmx2UGFTSzhndlY1WUJ4a1BEZkZvV3UzRmZYWndYcGhFSU5Ic1ZLakNHN0RLbHNlMkg1TzgyeXY1TzJqN3lOQzVCcw?oc=5",
-     "nguon": "hanoi.gov.vn",
-     "web": "https://hanoi.gov.vn",
-     "ngay": "2026-10-10"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1673,6 +1695,13 @@
    ],
    "tin": [
     {
+     "tieu_de": "Mặt bằng đạt trên 90%, đường 70 qua Đại Mỗ vẫn \"tắc\" vì vướng điện, nước",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdG1QZWJwd1Q3cFNtVFhfdHByQUdzUG15UGZIak5WeGN0Tmo0WDgwNENQd1dYRTF2Y1pRZ3FuTUltVHhoNEVBbmdiNkZteGFYcDR5YnhWMld3dTdpMFlfY2EzVEdTV0tISE5kbjVPSU1mSEVjY19fU0FzdXl4Nk1ROHd4bkJ1NVZCWkdBMF9FQmx1bUJ1WkYxM1ZsY0lFc1RGZWEtajZYSXNOdw?oc=5",
+     "nguon": "Laodong.vn",
+     "web": "https://laodong.vn",
+     "ngay": "2026-11-29"
+    },
+    {
      "tieu_de": "Nút giao Phạm Tu - Đường 70 tăng tốc thi công, hình hài dần lộ diện",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON19Sazh2bGxtcGd2U2JhcURUcUpOcmFSTjhWemZPY3RIVlMzemZ3a1hfZzEzX05qdDZ2elJVaUJBUE5GSEJFSlgyNk1LX1lWaVpWNms3OW5Fbnk0M1VwV0l0dDc1QUdnbUc1Q2wyMnJpakN1MlBfdU1qTU1KY1RKbUd6R1ltdUJyNHN0ZG5aUk5nbDBWRWdxczEzZi1ZVHZDY2hkMW9EZjByMFY3?oc=5",
      "nguon": "Việt Nam Mới",
@@ -1720,13 +1749,6 @@
      "nguon": "Báo Đấu thầu",
      "web": "https://baodauthau.vn",
      "ngay": "2026-11-10"
-    },
-    {
-     "tieu_de": "Phấn đấu hoàn thành GPMB dự án đường 70 trong tháng 12/2026",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3h5eEwycDd6TzNVVzF0T1pzM2tPOFVBSmtIeUppVjVLVDJDVWhQYmVxNXFESjJtMkdvQXNmYnZuRmNqMDdBMHJXZHNJOWxBQWw3TmYtaGJSZXJaRlVEMXNIYUlyTjNNTTJrQnNBZ195Ym5HZ3plcEFyWTB5WElBdzdNLTN0b1E1OUxSWDFmaElzYi1MUHpna0pmQ2NXaDJRbjY5QUpzY1k?oc=5",
-     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
-     "web": "https://hanoionline.vn",
-     "ngay": "2026-11-08"
     }
    ],
    "trang_thai": "theo_doi",
