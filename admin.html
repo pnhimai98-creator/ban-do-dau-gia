@@ -33,6 +33,10 @@ textarea{height:64px;padding:8px 10px;resize:vertical}
 .status.ok{color:var(--ok)}.status.err{color:var(--bad)}
 .two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:900px){.two{grid-template-columns:1fr}}
+.lkbox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;padding:10px;border:2px dashed var(--line);border-radius:10px}
+.lkbox.drag{border-color:#2f9e44;background:#ebfbee}.lkbox input{flex:1 1 320px;min-width:0}
+#fLinkMsg{flex-basis:100%;font-size:13px}#fLinkMsg.ok{color:#2b8a3e}#fLinkMsg.bad{color:#c92a2a}
+#f .af{background:#e6fcf5!important;outline:1px solid #63e6be}
 #pick{height:320px;border-radius:10px;border:1px solid var(--line)}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
@@ -184,6 +188,11 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
   <section class="card">
    <h2 id="formTitle">Thêm phiên mới</h2>
    <form id="f" autocomplete="off">
+    <div class="lkbox" id="fLinkBox">
+     <input id="fLink" type="url" placeholder="📰 Dán hoặc kéo-thả link bài báo vào đây – tự đọc bài và điền các ô còn trống">
+     <button type="button" class="btn pri" id="fLinkGo">🔎 Đọc bài &amp; điền</button>
+     <div id="fLinkMsg" class="muted"></div>
+    </div>
     <div class="grid">
      <label>Mã (tự sinh)<input name="id" readonly></label>
      <label>Ngày đấu giá<input name="ngay" type="date"></label>
@@ -627,6 +636,60 @@ function setMarker() {
 $("#btnLoad").addEventListener("click", load);
 $("#btnForget").addEventListener("click", () => { store.del("dgAdminToken"); $("#cToken").value = ""; $("#cRemember").checked = false; say("Đã xóa token khỏi máy này.", "ok"); });
 $("#btnNew").addEventListener("click", newForm);
+
+/* ---------- Form "Thêm phiên mới": dán / kéo-thả link bài báo → tự đọc bài và điền ô trống ----------
+   Dùng chung bộ đọc bài AX (như nút "Đọc bài" ở tab chờ duyệt). Chỉ điền ô đang trống, không ghi đè ô đã nhập. */
+const SRCNAME = {"baodauthau.vn": "Báo Đấu thầu", "baodautu.vn": "Báo Đầu tư", "vnexpress.net": "VnExpress", "dantri.com.vn": "Dân trí", "tienphong.vn": "Tiền Phong",
+  "laodong.vn": "Lao Động", "vietnamnet.vn": "VietNamNet", "vietnamfinance.vn": "VietnamFinance", "cafef.vn": "CafeF", "cafeland.vn": "CafeLand", "congly.vn": "Báo Công lý",
+  "hanoimoi.vn": "Hà Nội Mới", "anninhthudo.vn": "An ninh Thủ đô", "kinhtedothi.vn": "Kinh tế & Đô thị", "znews.vn": "Znews", "thanhnien.vn": "Thanh Niên", "tuoitre.vn": "Tuổi Trẻ",
+  "vtcnews.vn": "VTC News", "nguoiquansat.vn": "Người Quan sát", "24hmoney.vn": "24HMoney", "batdongsan.com.vn": "Batdongsan", "hanoionline.vn": "Hanoionline",
+  "vietnammoi.vn": "Vietnammoi", "baoxaydung.vn": "Báo Xây dựng", "reatimes.vn": "Reatimes", "daidoanket.vn": "Đại Đoàn Kết", "nhandan.vn": "Nhân Dân", "vov.vn": "VOV"};
+const srcOf = u => { try { const h = new URL(u).hostname.replace(/^www\.|^news\./, ""); return SRCNAME[h] || h; } catch (e) { return ""; } };
+let fLinkBusy = false;
+async function fillFormFromLink(url) {
+  url = String(url || "").trim(); const msg = $("#fLinkMsg");
+  if (!/^https?:\/\//i.test(url)) { msg.className = "bad"; msg.textContent = "Link không hợp lệ – cần bắt đầu bằng http(s)://"; return; }
+  if (fLinkBusy) return; fLinkBusy = true; $("#fLinkGo").disabled = true;
+  msg.className = "muted"; msg.textContent = "Đang đọc bài…";
+  const F = $("#f").elements, val = k => F[k] ? String(F[k].value || "").trim() : "", filled = [];
+  const put = (k, v, force) => { const el = F[k]; if (!el || v == null || v === "") return;
+    if (!force && val(k)) return; el.value = v; el.classList.add("af"); filled.push(k); };
+  try {
+    let txt = AXC[url]; if (!txt) { txt = await AX.fetchText(url); AXC[url] = txt; }
+    const tm = txt.match(/^Title:\s*(.+)$/m), row = {link: url, _tieu_de: tm ? tm[1].trim() : ""};
+    const ex = AX.extract(txt, row);
+    ["ngay", "xa", "dia_danh_cu", "khu", "so_thua", "so_thua_trung", "nguoi_tham_gia", "gia_khoi_diem", "gia_trung_min", "gia_trung_max", "tong_tien_ty"].forEach(k => put(k, ex[k]));
+    if (ex.tinh && ex.tinh !== val("tinh") && (!val("tinh") || val("tinh") === "Hà Nội" && !filled.includes("tinh"))) put("tinh", ex.tinh, true);
+    if (ex.loai_dat && ex.loai_dat !== val("loai_dat") && (!val("loai_dat") || val("loai_dat") === "Đất ở")) put("loai_dat", ex.loai_dat, true);
+    if (ex.trang_thai === "Đã đấu giá" && F.trang_thai && ["", "Sắp đấu giá", "Chờ kết quả"].includes(val("trang_thai"))) put("trang_thai", "Đã đấu giá", true);
+    const nm = srcOf(url), done = val("trang_thai") === "Đã đấu giá";
+    put("link", url); put("nguon", nm);
+    if (done) { put("link_ket_qua", url); put("nguon_ket_qua", nm); } else { put("link_thong_bao", url); put("nguon_thong_bao", nm); }
+    if (ex.ghi_chu) { const cur = val("ghi_chu"), add = ex.ghi_chu.split("; ").filter(x => !cur.includes(x));
+      if (add.length) { const r = {ngay: val("ngay"), trang_thai: val("trang_thai")}; F.ghi_chu.value = fmtNote(cur ? cur + "; " + add.join("; ") : add.join("; "), r, done ? 2 : 1); F.ghi_chu.classList.add("af"); filled.push("ghi_chu"); } }
+    if ((!val("lat") || !val("lng")) && val("xa")) { msg.textContent = "Đang tìm tọa độ xã…";
+      const g = await AX.geocode(val("xa"), val("tinh")); if (g) { put("lat", g.lat); put("lng", g.lng); if (F.vi_tri) F.vi_tri.value = "gần đúng"; try { setMarker(); } catch (e) {} } }
+    $("#fLink").value = "";
+    msg.className = filled.length ? "ok" : "bad";
+    msg.textContent = filled.length ? `✓ Đã điền ${filled.length} ô từ bài${row._tieu_de ? " “" + row._tieu_de.slice(0, 80) + "”" : ""}. Ô nền xanh = tự điền, hãy soát lại trước khi lưu (tọa độ chỉ là trung tâm xã).`
+      : (txt.length < 800 ? "Chỉ đọc được rất ít chữ – mở bài và nhập tay." : "Bài không có thêm dữ liệu cho các ô còn trống.");
+  } catch (e) { msg.className = "bad"; msg.textContent = `Không đọc được bài (${e.message || e}) – mở bài và nhập tay.`; }
+  fLinkBusy = false; $("#fLinkGo").disabled = false;
+}
+(() => {
+  const box = $("#fLinkBox"), inp = $("#fLink");
+  $("#fLinkGo").addEventListener("click", () => fillFormFromLink(inp.value));
+  inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); fillFormFromLink(inp.value); } });
+  inp.addEventListener("paste", () => setTimeout(() => fillFormFromLink(inp.value), 0));   /* dán xong là tự đọc */
+  const urlOf = dt => (dt.getData("text/uri-list") || dt.getData("text/plain") || "").split(/\s+/).find(x => /^https?:\/\//i.test(x)) || "";
+  ["dragenter", "dragover"].forEach(ev => box.addEventListener(ev, e => { e.preventDefault(); box.classList.add("drag"); }));
+  ["dragleave", "dragend"].forEach(ev => box.addEventListener(ev, () => box.classList.remove("drag")));
+  box.addEventListener("drop", e => { e.preventDefault(); box.classList.remove("drag"); const u = urlOf(e.dataTransfer); if (u) { inp.value = u; fillFormFromLink(u); } });
+  /* bỏ nền xanh khi người dùng tự sửa ô / bấm "Phiên mới" */
+  $("#f").addEventListener("input", e => { if (e.target !== inp) e.target.classList.remove("af"); });
+  $("#btnNew").addEventListener("click", () => { $("#f").querySelectorAll(".af").forEach(x => x.classList.remove("af")); $("#fLinkMsg").textContent = ""; });
+})();
+
 $("#f").addEventListener("input", e => { const f = $("#f");
   if (editIdx < 0 && (e.target.name === "tinh" || e.target.name === "ngay")) f.elements.id.value = nextId(f.elements.tinh.value, f.elements.ngay.value);
   if (e.target.name === "lat" || e.target.name === "lng") setMarker(); });
