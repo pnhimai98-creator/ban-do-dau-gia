@@ -190,6 +190,7 @@ footer{padding:16px max(3vw,14px);font-size:13px;color:var(--mute);border-top:1p
 </section>
 <section class="ana" id="pjcmp" hidden aria-labelledby="pjT">
  <h2 id="pjT" data-t="pjTitle"></h2><p class="sub" id="pjSub"></p>
+ <div id="pjPer" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 10px"></div>
  <div class="rank rk-pj" id="pjTable"></div>
 </section>
 <section class="ana" id="reports" aria-labelledby="repT">
@@ -368,8 +369,8 @@ const T = {
   pjNote: "Ghi chú", pjLink: "Website / bài viết về dự án", pjFind: "Tìm dự án", pjFindPh: "Tìm tên dự án, chủ đầu tư…", pjFindNone: "Không thấy dự án phù hợp",
   pjVsTC: "So với liền kề thứ cấp ({h})", pjVsSC: "So với liền kề sơ cấp ({h})", pjWin: "giá trúng", pjStart: "giá khởi điểm", pjN: "dự án",
   pjLegend: "Dự án thấp tầng (màu theo giá liền kề)",
-  cPjRel: "Độ tin cậy", relHi: "Cao", relMid: "Trung bình", relLo: "Thấp", pjMaxOnly: "* chỉ có giá trúng cao nhất", pjRange: "khoảng", pjWinRep: "giá trúng đại diện", pjNotRes: "Không so: phiên đất dự án",
-  pjTitle: "So sánh giá đấu giá với giá dự án thấp tầng", pjSub: "Theo quận/huyện cũ (Hà Nội), chỉ tính phiên đất ở đã có kết quả (không tính đất dự án, phiên hủy/bỏ cọc). Giá trúng đại diện của mỗi phiên = trung bình giá trúng thấp nhất và cao nhất (chỉ có giá cao nhất thì dùng giá đó, đánh dấu *); giá của huyện = bình quân theo số thửa trúng, nên phiên nhiều thửa có trọng số lớn hơn. Giá dự án = giá liền kề trung vị theo diện tích đất, kỳ {q}. Độ tin cậy thấp: ít phiên, ít thửa hoặc ít dự án để so – chỉ nên tham khảo.",
+  cPjRel: "Độ tin cậy", relHi: "Cao", relMid: "Trung bình", relLo: "Thấp", pjMaxOnly: "* chỉ có giá trúng cao nhất", pjPerKy: "Cùng kỳ báo cáo ({r})", pjPerNam: "Cả năm {y}", pjPerAll: "Mọi năm (chỉ tham khảo)", pjPerInfo: "Đang tính {n} phiên trong {r}; {m} phiên ngoài khoảng này không tính.", pjPerAllWarn: "Đang tính cả các phiên khác kỳ với báo cáo dự án – giá đất thay đổi theo thời gian nên tỷ lệ chỉ để tham khảo, độ tin cậy luôn Thấp.", pjRange: "khoảng", pjWinRep: "giá trúng đại diện", pjNotRes: "Không so: phiên đất dự án",
+  pjTitle: "So sánh giá đấu giá với giá dự án thấp tầng", pjSub: "Theo quận/huyện cũ (Hà Nội), chỉ tính phiên đất ở đã có kết quả (không tính đất dự án, phiên hủy/bỏ cọc) trong khoảng thời gian chọn bên dưới – mặc định cùng kỳ báo cáo dự án ±1 quý, để không so giá đấu giá năm cũ với giá dự án năm nay. Giá trúng đại diện của mỗi phiên = trung bình giá trúng thấp nhất và cao nhất (chỉ có giá cao nhất thì dùng giá đó, đánh dấu *); giá của huyện = bình quân theo số thửa trúng, nên phiên nhiều thửa có trọng số lớn hơn. Giá dự án = giá liền kề trung vị theo diện tích đất, kỳ {q}. Độ tin cậy thấp: ít phiên, ít thửa hoặc ít dự án để so – chỉ nên tham khảo.",
   cPjDist: "Quận/huyện cũ", cPjN: "Phiên · thửa trúng", cPjWin: "Giá trúng đại diện", cPjTC: "Liền kề thứ cấp", cPjRTC: "Giá đấu giá / giá thứ cấp", cPjSC: "Liền kề sơ cấp", cPjRSC: "Giá đấu giá / giá sơ cấp", cPjTS: "Giá thứ cấp / giá sơ cấp", pjTip: "{a} / {b} tr/m² · {n} dự án",
   cPjUp: "Phiên sắp tới", cPjFut: "Dự án sắp triển khai", pjFutTxt: "{n} dự án · {c} căn", pjNone: "Chưa có dữ liệu dự án (du-an-huyen.csv).",
   repBtn: "Báo cáo", repNewTab: "Mở tab mới ↗", repDown: "Tải về", repNew: "MỚI", repPeriod: "Kỳ", repDlgT: "Báo cáo định kỳ theo quý", repQ: "Quý {q}/{y}", repCount: "{n} báo cáo", repOther: "Khác",
@@ -420,8 +421,8 @@ const T = {
   pjNote: "Notes", pjLink: "Project website / article", pjFind: "Find project", pjFindPh: "Search project or developer…", pjFindNone: "No matching project",
   pjVsTC: "vs. secondary townhouses ({h})", pjVsSC: "vs. primary townhouses ({h})", pjWin: "winning bid", pjStart: "starting price", pjN: "projects",
   pjLegend: "Low-rise projects (colour = townhouse price)",
-  cPjRel: "Reliability", relHi: "High", relMid: "Medium", relLo: "Low", pjMaxOnly: "* highest bid only", pjRange: "range", pjWinRep: "representative winning price", pjNotRes: "Not compared: project land",
-  pjTitle: "Auction prices vs. low-rise project prices", pjSub: "By former district (Hanoi), residential-land sessions with results only (project land and cancelled/forfeited sessions excluded). Each session's representative price = midpoint of lowest and highest winning bid (highest only when that is all we have, marked *); the district price is weighted by plots won, so larger sessions count more. Project price = median townhouse price per land area, period {q}. Low reliability = few sessions, plots or comparable projects – treat as indicative only.",
+  cPjRel: "Reliability", relHi: "High", relMid: "Medium", relLo: "Low", pjMaxOnly: "* highest bid only", pjPerKy: "Same period as report ({r})", pjPerNam: "Whole year {y}", pjPerAll: "All years (indicative only)", pjPerInfo: "Using {n} sessions within {r}; {m} sessions outside this window are excluded.", pjPerAllWarn: "Sessions from other periods than the project report are included – land prices move over time, so ratios are indicative only and reliability is always Low.", pjRange: "range", pjWinRep: "representative winning price", pjNotRes: "Not compared: project land",
+  pjTitle: "Auction prices vs. low-rise project prices", pjSub: "By former district (Hanoi), residential-land sessions with results only (project land and cancelled/forfeited sessions excluded), within the period chosen below – by default the project report quarter ±1 quarter, so older auctions are not compared with current project prices. Each session's representative price = midpoint of lowest and highest winning bid (highest only when that is all we have, marked *); the district price is weighted by plots won, so larger sessions count more. Project price = median townhouse price per land area, period {q}. Low reliability = few sessions, plots or comparable projects – treat as indicative only.",
   cPjDist: "Former district", cPjN: "Sessions · plots won", cPjWin: "Representative winning price", cPjTC: "Secondary townhouse", cPjRTC: "Auction price / secondary price", cPjSC: "Primary townhouse", cPjRSC: "Auction price / primary price", cPjTS: "Secondary price / primary price", pjTip: "{a} / {b} · {n} project(s)",
   cPjUp: "Upcoming sessions", cPjFut: "Upcoming projects", pjFutTxt: "{n} projects · {c} units", pjNone: "No project data yet (du-an-huyen.csv).",
   repBtn: "Reports", repNewTab: "Open in new tab ↗", repDown: "Download", repNew: "NEW", repPeriod: "Period", repDlgT: "Periodic reports by quarter", repQ: "Q{q} {y}", repCount: "{n} report(s)", repOther: "Other",
@@ -994,20 +995,36 @@ function projCompareRows(d) {
     `${PU(ref)} (${n} ${t("pjN")}) · ${bl} ${P(base)} = ${Math.round(base / ref * 100)}%`]); });
   return out;
 }
-/* độ tin cậy: đủ phiên/thửa đấu giá VÀ đủ dự án để so */
+/* độ tin cậy: đủ phiên VÀ đủ thửa đấu giá VÀ đủ dự án để so (1 phiên dù nhiều thửa vẫn là Thấp) */
 function relOf(nS, nP, nProj) {
   if (!nS || !nProj) return 0;
   if (nS >= 3 && nP >= 50 && nProj >= 5) return 3;
-  if ((nS >= 2 || nP >= 20) && nProj >= 2) return 2;
+  if (nS >= 2 && nP >= 20 && nProj >= 2) return 2;
   return 1;
+}
+/* khoảng thời gian so sánh theo kỳ báo cáo dự án (PJQ, VD "2026-Q3"): "ky" = quý báo cáo ±1 quý, "nam" = cả năm, "all" = mọi năm */
+let pjPer = "ky";
+function pjWindow() {
+  const z = String(PJQ || ""); let y = 0, q = 0, m = z.match(/(\d{4})\D*Q\s*([1-4])/i);
+  if (m) { y = +m[1]; q = +m[2]; } else if ((m = z.match(/Q\s*([1-4])\D*(\d{4})/i))) { q = +m[1]; y = +m[2]; }
+  if (!y) return null;
+  const norm = (yy, qq) => qq < 1 ? [yy - 1, qq + 4] : qq > 4 ? [yy + 1, qq - 4] : [yy, qq];
+  const [y0, q0] = norm(y, q - 1), [y1, q1] = norm(y, q + 1), p2 = n => String(n).padStart(2, "0");
+  return {y, ky: [`${y0}-${p2(q0 * 3 - 2)}-01`, `${y1}-${p2(q1 * 3)}-${q1 === 2 || q1 === 3 ? "30" : "31"}`], nam: [`${y}-01-01`, `${y}-12-31`],
+    lab: {ky: `Q${q0}/${y0} – Q${q1}/${y1}`, nam: String(y)}};
 }
 function renderProjCmp() {
   const box = $("#pjTable"), sec = $("#pjcmp"); if (!box || !sec) return;
   sec.hidden = !Object.keys(PROJD).length; if (sec.hidden) return;
   $("#pjSub").textContent = t("pjSub").replace("{q}", PJQ);
+  const win = pjWindow(); if (!win && pjPer !== "all") pjPer = "all";
+  const rng = pjPer === "all" ? null : win[pjPer], inWin = d => !rng || (d.ngay >= rng[0] && d.ngay <= rng[1]);
+  $("#pjPer").innerHTML = (win ? [["ky", t("pjPerKy").replace("{r}", win.lab.ky)], ["nam", t("pjPerNam").replace("{y}", win.lab.nam)]] : []).concat([["all", t("pjPerAll")]])
+    .map(([k, l]) => `<button class="chip ${k === pjPer ? "on" : ""}" data-per="${k}">${esc(l)}</button>`).join("") + `<span class="k" id="pjPerInfo" style="margin-left:6px"></span>`;
+  let nIn = 0, nOut = 0;
   const g = {}; Object.keys(PROJD).forEach(k => g[k] = {k, h: PROJD[k], ss: [], up: 0});
   DATA.forEach(d => { const k = projDistOf(d); if (!k) return;
-    if (isResWin(d)) g[k].ss.push(d);
+    if (isResWin(d)) { if (inWin(d)) { g[k].ss.push(d); nIn++; } else nOut++; }
     if (UPCOMING.includes(d.trang_thai)) g[k].up++; });
   const rows = Object.values(g).map(x => {
     let sw = 0, sp = 0, nP = 0, lo = null, hi = null, maxOnly = false;
@@ -1016,7 +1033,8 @@ function renderProjCmp() {
     const w = sw ? sp / sw : null;
     const rTC = w != null && x.h.tcTH ? w / x.h.tcTH : null, rSC = w != null && x.h.scTH ? w / x.h.scTH : null;
     const relTC = relOf(x.ss.length, nP, +x.h.thu_cap_th_n || 0), relSC = relOf(x.ss.length, nP, +x.h.so_cap_th_n || 0);
-    return {...x, w, nP, lo, hi, maxOnly, rTC, rSC, rel: Math.max(relTC, relSC)}; })
+    const rel = Math.max(relTC, relSC);
+    return {...x, w, nP, lo, hi, maxOnly, rTC, rSC, rel: pjPer === "all" ? Math.min(rel, 1) : rel}; })
     .filter(x => x.ss.length || x.up || x.h.tcTH || x.h.scTH || +x.h.tuong_lai_du_an)
     .sort((a, b) => b.rel - a.rel || (a.rTC ?? a.rSC ?? 9) - (b.rTC ?? b.rSC ?? 9) || b.up - a.up || (+b.h.tuong_lai_can || 0) - (+a.h.tuong_lai_can || 0));
   const rc = r => r == null ? "—" : `<b class="${r < .5 ? "lo" : r < .8 ? "mid" : "hi"}">${Math.round(r * 100)}%</b>`;
@@ -1033,8 +1051,10 @@ function renderProjCmp() {
       <td>${relTag(x.rel)}</td>
       <td class="n">${x.up || "—"}</td><td class="k">${+x.h.tuong_lai_du_an ? esc(t("pjFutTxt").replace("{n}", x.h.tuong_lai_du_an).replace("{c}", fmt(+x.h.tuong_lai_can || 0))) : "—"}</td></tr>`).join("")
     + `</tbody></table>` + (rows.some(x => x.maxOnly) ? `<p class="k" style="margin:6px 0 0">${t("pjMaxOnly")}</p>` : "");
+  $("#pjPerInfo").textContent = pjPer === "all" ? t("pjPerAllWarn") : t("pjPerInfo").replace("{n}", nIn).replace("{r}", win.lab[pjPer]).replace("{m}", nOut);
 }
 function initProjCmp() {
+  $("#pjPer").addEventListener("click", e => { const b = e.target.closest("[data-per]"); if (!b || b.dataset.per === pjPer) return; pjPer = b.dataset.per; renderProjCmp(); });
   $("#pjTable").addEventListener("click", e => { const tr = e.target.closest("tr[data-h]"); if (!tr) return;
     $("#fQ").value = tr.dataset.h; render(); $("#map").scrollIntoView({behavior: "smooth", block: "start"}); });
 }
