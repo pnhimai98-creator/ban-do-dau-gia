@@ -83,6 +83,9 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 .sheet tr.new td{background:light-dark(#ecfdf3,#13291c)}
 .sheet tr.del td{background:light-dark(#fdecec,#33191a);opacity:.6}
 .sheet tr.del input{text-decoration:line-through}
+.sheet tr.dup td{box-shadow:inset 0 2px 0 #e8a33d,inset 0 -2px 0 #e8a33d}
+.sheet .dupb{display:inline-block;margin-left:3px;padding:0 4px;border-radius:6px;background:#e8a33d;color:#fff;font-size:11px;font-weight:700;cursor:help}
+#gDup.on{background:#e8a33d;color:#fff;border-color:#e8a33d}
 .sheet tr.err td{box-shadow:inset 0 -2px 0 var(--bad)}
 .pend-t{min-width:260px;max-width:340px;padding:6px 8px!important;font-size:13px;white-space:normal}
 .pend-t a{font-weight:600}.pend-t .warn{color:var(--bad);font-size:12px}
@@ -138,7 +141,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 
  <section class="card" id="gridCard" hidden>
   <div class="row" style="justify-content:space-between;margin-bottom:10px">
-   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
+   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
    <div class="row"><button class="btn" id="gFull" title="Mở bảng tính toàn màn hình (Esc để thoát)">⛶ Toàn màn hình</button><button class="btn" id="gXlsx" title="Tải các dòng đang hiện (theo bộ lọc / lọc nhanh) ra file Excel">⬇ Tải Excel</button><button class="btn" id="gUndo">Hủy thay đổi</button><button class="btn pri" id="gSave">Lưu tất cả lên GitHub</button></div>
   </div>
   <div class="gwrap"><table class="sheet"><thead id="gh"></thead><tbody id="gb"></tbody></table></div>
@@ -660,6 +663,7 @@ const SELECTS = {trang_thai: ["Sắp đấu giá", "Chờ kết quả", "Đã đ
   sau_dau_gia: ["Đang trong hạn nộp", "Đã nộp đủ tiền", "Đã nộp một phần", "Quá hạn chưa nộp", "Bỏ cọc", "Đã hủy kết quả", "Chưa rõ"]};
 const DATALISTS = {tinh: "dlTinh", loai_dat: "dlLoai", nguon: "dlNguon"};
 let FILT = {};   // bộ lọc theo cột: {cột: Set các giá trị được hiện}
+let DUPS = new Map(), DUPONLY = false;   // soát nghi trùng: {dòng GRID → {grp, why}}, đang chỉ hiện dòng nghi trùng
 let GRID = [];   // [{r: rowObj, orig: index in ROWS or -1, del: bool}]
 const ORDER = ["id", "ngay", "trang_thai", "loai_phien", "con_hieu_luc", "phien_truoc", "phien_sau", "xa", "tinh", "khu", "dia_danh_cu", "so_thua", "so_thua_trung", "gia_khoi_diem", "gia_trung_min", "gia_trung_max", "tong_tien_ty", "nguoi_tham_gia", "loai_dat", "nguon", "link", "nguon_thong_bao", "link_thong_bao", "nguon_ket_qua", "link_ket_qua", "ghi_chu", "gia_nha_nuoc", "sau_dau_gia", "sau_dau_gia_ngay", "lat", "lng", "vi_tri"];
 const gCols = () => ORDER.filter(h => HEAD.includes(h)).concat(HEAD.filter(h => !ORDER.includes(h)));
@@ -685,7 +689,7 @@ document.addEventListener("click", e => {
   p.addEventListener("change", e2 => { const x = e2.target; if (x.value) hideCol(k, x.value, !x.checked); });
   p.addEventListener("click", e2 => { const x = e2.target.closest("[data-sh]"); if (!x) return; e2.stopPropagation(); const s = hid(k); s.clear(); if (x.dataset.sh === "none") colsOf(k).forEach(h => s.add(h)); saveHide(k); rerender(k); draw(); });
 });
-function gridFromRows() { Object.keys(AUTOG).forEach(k => delete AUTOG[k]); GRID = ROWS.map((r, i) => ({r: {...r}, orig: i, del: false})).sort((a, b) => (b.r.ngay || "").localeCompare(a.r.ngay || "")); }
+function gridFromRows() { DUPS.clear(); DUPONLY = false; dupBtn(); Object.keys(AUTOG).forEach(k => delete AUTOG[k]); GRID = ROWS.map((r, i) => ({r: {...r}, orig: i, del: false})).sort((a, b) => (b.r.ngay || "").localeCompare(a.r.ngay || "")); }
 const rowChanged = g => g.orig < 0 || g.del || HEAD.some(h => (g.r[h] ?? "") !== (ROWS[g.orig][h] ?? ""));
 function cellHTML(gi, h, v) {
   const w = (COL[h] || [h, 140])[1];
@@ -694,6 +698,7 @@ function cellHTML(gi, h, v) {
 }
 /* dòng có đang hiện theo lọc nhanh + bộ lọc cột không (dùng chung cho bảng và nút Tải Excel) */
 function gridShown(g, qq) {
+  if (DUPONLY && !DUPS.has(g)) return false;
   if (qq && !gCols().some(h => String(g.r[h] || "").toLowerCase().includes(qq))) return false;
   return !Object.entries(FILT).some(([h, set]) => !set.has(String(g.r[h] ?? "").trim()));
 }
@@ -704,12 +709,12 @@ function renderGrid() {
   $("#gb").innerHTML = GRID.map((g, gi) => {
     if (!gridShown(g, qq)) return "";
     const cls = g.del ? "del" : g.orig < 0 ? "new" : rowChanged(g) ? "chg" : "";
-    return `<tr data-g="${gi}" class="${cls}"><td class="rn">${gi + 1}</td>${gColsV().map(h => `<td${AUTOG[gi] && AUTOG[gi].has(h) ? ' class="auto" title="Tự điền – hãy soát lại"' : ""}>${cellHTML(gi, h, g.r[h])}</td>`).join("")}<td><button class="xbtn" data-x="${gi}" title="${g.del ? "Bỏ xóa" : "Xóa dòng"}">${g.del ? "↺" : "✕"}</button></td></tr>`;
+    return `<tr data-g="${gi}" class="${cls}${DUPS.has(g) ? " dup" : ""}"><td class="rn"${DUPS.has(g) ? ` title="${esc("Nghi trùng với:\n" + DUPS.get(g).why.join("\n"))}"` : ""}>${gi + 1}${DUPS.has(g) ? `<span class="dupb">⚠${DUPS.get(g).grp}</span>` : ""}</td>${gColsV().map(h => `<td${AUTOG[gi] && AUTOG[gi].has(h) ? ' class="auto" title="Tự điền – hãy soát lại"' : ""}>${cellHTML(gi, h, g.r[h])}</td>`).join("")}<td><button class="xbtn" data-x="${gi}" title="${g.del ? "Bỏ xóa" : "Xóa dòng"}">${g.del ? "↺" : "✕"}</button></td></tr>`;
   }).join("");
   updInfo(); RSEL.paint();
 }
 function updInfo() { const n = GRID.filter(rowChanged).length; $("#gInfo").textContent = n ? `${n} dòng chưa lưu` : `${GRID.length} dòng`; $("#gSave").disabled = !n; }
-function markRow(gi) { const tr = $(`#gb tr[data-g="${gi}"]`); if (!tr) return; const g = GRID[gi]; tr.className = g.del ? "del" : g.orig < 0 ? "new" : rowChanged(g) ? "chg" : ""; updInfo(); }
+function markRow(gi) { const tr = $(`#gb tr[data-g="${gi}"]`); if (!tr) return; const g = GRID[gi]; tr.className = g.del ? "del" : g.orig < 0 ? "new" : rowChanged(g) ? "chg" : ""; if (DUPS.has(g)) tr.classList.add("dup"); updInfo(); }
 function newRowObj() {
   const today = new Date().toISOString().slice(0, 10);
   const r = Object.fromEntries(HEAD.map(h => [h, ""])); 
@@ -1122,6 +1127,68 @@ const RSEL = (() => {
   const sel = () => { const R = rect(); return R && S ? {t: S.t, rows: R.rows} : null; };
   return {paint, multi, clear, sel};
 })();
+/* ================= SOÁT NGHI TRÙNG PHIÊN (Bảng tính) =================
+   Hai dòng bị coi là NGHI TRÙNG (một phiên nhập 2 lần) khi: cùng tỉnh, có chung tên xã/phường (xã ghi 2 tên vẫn khớp),
+   ngày đấu giá cách nhau ≤ DUP_GAP ngày, và có dấu hiệu: cùng mã lô / tên khu, cùng giá khởi điểm, cùng số thửa,
+   cùng giá trúng cao nhất, cùng link bài. Dòng thiếu ngày cần ≥ 2 dấu hiệu.
+   KHÔNG báo: cặp Phiên trước/Phiên sau (đấu lại); khác mã lô (VD X5 với X7); khác cả giá KĐ lẫn số thửa;
+   chỉ trùng link bài mà khác tên khu (một thông báo nhiều khu). Chỉ báo để soát, không tự xóa dòng nào. */
+const DUP_GAP = 3;
+function dupPair(a, b) {
+  if (!a.id || !b.id || a.id === b.id) return null;
+  if (a.phien_truoc === b.id || b.phien_truoc === a.id || a.phien_sau === b.id || b.phien_sau === a.id) return null;
+  if ((a.tinh || "Hà Nội") !== (b.tinh || "Hà Nội")) return null;
+  const xs = r => String(r.xa || "").split(/[,;\/&+]| và | - /i).map(hfold).filter(Boolean);
+  const XA = xs(a), XB = xs(b); if (!XA.length || !XA.some(x => XB.includes(x))) return null;
+  let gap = null;
+  if (a.ngay && b.ngay) { const d = Math.abs((new Date(normDate(a.ngay)) - new Date(normDate(b.ngay))) / 864e5); if (!isNaN(d)) gap = Math.round(d); }
+  if (gap != null && gap > DUP_GAP) return null;
+  const A = siteKey(a), B = siteKey(b);
+  const ci = [...A.codes].filter(c => B.codes.has(c)).length, wi = [...A.words].filter(w => B.words.has(w)).length, minW = Math.min(A.words.size, B.words.size);
+  if (A.codes.size && B.codes.size && !ci) return null;                 /* khác mã lô → lô khác */
+  const khuDiff = !ci && A.words.size && B.words.size && !wi;           /* cả hai có tên khu, không chung từ nào */
+  const num = v => { const t = String(v ?? "").trim(); if (!t) return null; const x = +normNum(t); return isNaN(x) ? null : x; };
+  const kA = num(a.gia_khoi_diem), kB = num(b.gia_khoi_diem), kdSame = kA != null && kB != null && Math.abs(kA - kB) < 0.01, kdDiff = kA != null && kB != null && !kdSame;
+  const tA = num(a.so_thua), tB = num(b.so_thua), thSame = tA != null && tB != null && tA === tB, thDiff = tA != null && tB != null && !thSame;
+  if (kdDiff && thDiff) return null;                                     /* khác cả giá KĐ lẫn số thửa → lô khác */
+  const why = [];
+  if (ci) why.push("cùng mã lô"); else if (wi >= 2 || (minW && wi === minW)) why.push("cùng tên khu");
+  if (kdSame) why.push("cùng giá KĐ");
+  if (thSame) why.push("cùng số thửa");
+  const mA = num(a.gia_trung_max), mB = num(b.gia_trung_max); if (mA != null && mB != null && Math.abs(mA - mB) < 0.01) why.push("cùng giá trúng cao nhất");
+  const strong = why.length;
+  const links = r => ["link", "link_thong_bao", "link_ket_qua", "link_sau_dau_gia"].map(k => String(r[k] || "").trim().replace(/#.*$/, "").replace(/\/+$/, "")).filter(v => /^https?:\/\//.test(v));
+  const LA = links(a), LB = links(b); if (LA.some(l => LB.includes(l))) why.push("cùng link bài");
+  if (!strong && (khuDiff || kdDiff || thDiff)) return null;             /* chỉ trùng link mà khu / giá / số thửa khác → khu khác cùng thông báo */
+  if (gap == null) { if (why.length < 2) return null; }
+  else if (!why.length) { if (gap > 0 || khuDiff) return null; why.push("cùng xã, chưa đủ thông tin khác để phân biệt"); }
+  return (gap == null ? "một dòng thiếu ngày" : gap ? `cách ${gap} ngày` : "cùng ngày") + " · " + why.join(", ");
+}
+function scanDups() {
+  DUPS.clear();
+  const live = GRID.filter(g => !g.del && g.r.id), par = new Map(live.map(g => [g, g])), pairs = [];
+  const root = g => { while (par.get(g) !== g) g = par.get(g); return g; };
+  for (let i = 0; i < live.length; i++) for (let j = i + 1; j < live.length; j++) {
+    const w = dupPair(live[i].r, live[j].r); if (!w) continue;
+    pairs.push([live[i], live[j], w]); const x = root(live[i]), y = root(live[j]); if (x !== y) par.set(x, y);
+  }
+  const groups = new Map();
+  pairs.forEach(([x, y]) => [x, y].forEach(g => { const k = root(g); if (!groups.has(k)) groups.set(k, new Set()); groups.get(k).add(g); }));
+  const last = set => [...set].map(g => String(g.r.ngay || "")).sort().pop() || "";
+  const list = [...groups.values()].sort((P, Q) => last(Q).localeCompare(last(P)));
+  list.forEach((set, n) => set.forEach(g => DUPS.set(g, {grp: n + 1, why: []})));
+  pairs.forEach(([x, y, w]) => { DUPS.get(x).why.push(`${y.r.id} (${w})`); DUPS.get(y).why.push(`${x.r.id} (${w})`); });
+  return list;
+}
+function dupBtn() { const b = $("#gDup"); if (!b) return; const n = new Set([...DUPS.values()].map(d => d.grp)).size; b.textContent = DUPONLY ? `✕ Thoát soát trùng (${n} nhóm)` : "🔍 Soát nghi trùng"; b.classList.toggle("on", DUPONLY); }
+$("#gDup").addEventListener("click", () => {
+  if (DUPONLY) { DUPONLY = false; DUPS.clear(); dupBtn(); renderGrid(); say("Đã thoát soát trùng – bảng hiện lại toàn bộ.", "ok"); return; }
+  const list = scanDups(), total = GRID.filter(g => !g.del).length;
+  if (!list.length) { dupBtn(); renderGrid(); say(`Không thấy phiên nghi trùng trong ${total} dòng.`, "ok"); return; }
+  DUPONLY = true; dupBtn(); renderGrid();
+  const head = list.slice(0, 8).map((set, n) => { const g = [...set].sort((a, b) => String(a.r.ngay).localeCompare(String(b.r.ngay))); return `⚠${n + 1}: ${g.map(x => x.r.id).join(" ↔ ")} – ${DUPS.get(g[0]).why[0].replace(/^\S+ \(|\)$/g, "")}`; });
+  say(`Có ${list.length} nhóm nghi trùng (${DUPS.size}/${total} dòng), bảng đang chỉ hiện các dòng này. ${head.join("; ")}${list.length > 8 ? "; …" : ""}. Rê chuột vào ô ⚠ ở cột # để xem lý do. Dòng trùng thật: bấm ✕ cuối dòng (giữ dòng đủ thông tin hơn) rồi “Lưu tất cả lên GitHub”. Bấm “✕ Thoát soát trùng” để hiện lại toàn bộ.`, "ok");
+});
 $("#gCls").addEventListener("click", () => {
   const live = GRID.filter(g => !g.del), rows = live.map(g => g.r), before = rows.map(r => JSON.stringify(r));
   const log = classifySessions(rows);
