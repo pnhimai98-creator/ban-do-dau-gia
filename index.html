@@ -22,7 +22,10 @@ h1{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0}
 .stats div b{display:block;font-size:20px;line-height:1.1}
 .stats div span{font-size:12px;color:var(--mute)}
 .rkbar{margin:14px 0 8px;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px}
-.rkbar select{font:inherit;color:var(--ink,#222);padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.rkbar label{white-space:nowrap}
+.rkbar select{width:auto;max-width:220px;flex:0 0 auto;font:inherit;color:var(--ink,#222);padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.mapwin{margin:0;padding:6px 14px;font-size:11.5px;color:var(--mute);font-style:italic;border-bottom:1px solid var(--line)}
+.item.old{opacity:.72}.item.old b::after{content:" ↗";font-weight:400;color:var(--mute)}
 .rkwin{margin:-4px 0 6px;font-size:11.5px;color:var(--mute);font-style:italic}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:calc(100vh - 84px);min-height:560px}
 #map{height:100%;z-index:1}
@@ -335,7 +338,7 @@ const T = {
   srcSheet: "Google Sheets", srcFile: "file data.csv", srcSeed: "dữ liệu mẫu trong trang",
   province: "Tỉnh/thành", landType: "Loại đất", from: "Từ ngày", to: "Đến ngày", all: "Tất cả",
   search: "Tìm xã, khu, địa danh cũ", searchPh: "VD: Đông Anh, Thanh Oai, thôn Văn Quán",
-  stDone: "phiên có kết quả", stWon: "thửa trúng", stMax: "giá trúng cao nhất (tr/m²)", stMed: "trung vị giá mỗi phiên (tr/m²)", stUp: "phiên sắp tới / chờ KQ", stNext: "sắp đấu giá + đấu giá lại", stWait: "chờ kết quả", stYear: "12 tháng", recFrom: "gần nhất, từ {d}", recNote: "Chỉ tính các phiên trong 12 tháng gần nhất (từ {d} đến nay).", recYear: "Chỉ tính các phiên năm {y}.", recAll: "Tính tất cả các phiên có trong dữ liệu.", winLbl: "Thời gian cho các bảng Top:", win12m: "12 tháng gần nhất", winYear: "Năm {y}", winAll: "Tất cả", stYearT: "Các số tổng chỉ tính phiên có ngày đấu giá trong 12 tháng gần nhất, gồm cả phiên sắp tới (vẫn theo bộ lọc đang chọn)",
+  stDone: "phiên có kết quả", stWon: "thửa trúng", stMax: "giá trúng cao nhất (tr/m²)", stMed: "trung vị giá mỗi phiên (tr/m²)", stUp: "phiên sắp tới / chờ KQ", stNext: "sắp đấu giá + đấu giá lại", stWait: "chờ kết quả", stYear: "12 tháng", recFrom: "gần nhất, từ {d}", recNote: "Chỉ tính các phiên trong 12 tháng gần nhất (từ {d} đến nay).", recYear: "Chỉ tính các phiên năm {y}.", recAll: "Tính tất cả các phiên có trong dữ liệu.", winLbl: "Thời gian cho các bảng Top:", win12m: "12 tháng gần nhất", win6m: "6 tháng gần nhất", recNote6: "Chỉ tính các phiên trong 6 tháng gần nhất (từ {d} đến nay).", mapWin: "Bản đồ chỉ hiện các phiên trong 12 tháng gần nhất (từ {d}). Phiên cũ hơn vẫn có trong danh sách – bấm để mở bài báo nguồn.", oldItem: "Phiên cũ hơn 12 tháng – không hiện trên bản đồ. Bấm để mở bài báo nguồn.", infNews: "Tin mới nhất", infNoNews: "Chưa có tin trong 120 ngày qua.", infMore: "Tìm thêm tin", infRun: "Đã đi vào vận hành – không theo dõi tin tự động.", infUpd: "Tự cập nhật", winYear: "Năm {y}", winAll: "Tất cả", stYearT: "Các số tổng chỉ tính phiên có ngày đấu giá trong 12 tháng gần nhất, gồm cả phiên sắp tới (vẫn theo bộ lọc đang chọn)",
   newsTitle: "Kết quả mới nhất", newsLine: (d, x, p) => `${d} — ${x}: trúng cao nhất ${p}`, newsLine2: (d, x, n) => `${d} — ${x}: đấu giá thành công${n ? " " + n + " thửa" : ""}, chưa công bố giá trúng`, newsGo: "Xem trên bản đồ", none: "Chưa có",
   empty: "Không có phiên nào khớp bộ lọc.", mapErr: "Không tải được thư viện bản đồ. Kiểm tra kết nối mạng.", mapLabel: "Bản đồ các phiên đấu giá", statusGroup: "Trạng thái",
   topWin: "trúng cao nhất", startP: "khởi điểm", plots: "thửa", unit: "tr/m²", bn: "tỷ", won: "trúng", highest: "cao nhất",
@@ -386,7 +389,7 @@ const T = {
   srcSheet: "Google Sheets", srcFile: "data.csv file", srcSeed: "built-in sample data",
   province: "Province/City", landType: "Land type", from: "From", to: "To", all: "All",
   search: "Search commune, site, former place name", searchPh: "e.g. Đông Anh, Thanh Oai, Văn Quán village",
-  stDone: "auctions with results", stWon: "plots sold", stMax: "highest winning bid ({u})", stMed: "median price per auction ({u})", stUp: "upcoming / awaiting results", stNext: "upcoming + re-auctioned", stWait: "awaiting results", stYear: "12 months", recFrom: "latest, since {d}", recNote: "Only auctions in the last 12 months (since {d}).", recYear: "Only auctions in {y}.", recAll: "All auctions in the data.", winLbl: "Period for the Top tables:", win12m: "Last 12 months", winYear: "Year {y}", winAll: "All time", stYearT: "Header totals count only auctions dated in the last 12 months, including upcoming ones (filters still apply)",
+  stDone: "auctions with results", stWon: "plots sold", stMax: "highest winning bid ({u})", stMed: "median price per auction ({u})", stUp: "upcoming / awaiting results", stNext: "upcoming + re-auctioned", stWait: "awaiting results", stYear: "12 months", recFrom: "latest, since {d}", recNote: "Only auctions in the last 12 months (since {d}).", recYear: "Only auctions in {y}.", recAll: "All auctions in the data.", winLbl: "Period for the Top tables:", win12m: "Last 12 months", win6m: "Last 6 months", recNote6: "Only auctions in the last 6 months (since {d}).", mapWin: "The map shows only auctions from the last 12 months (since {d}). Older auctions stay in the list – click one to open its source article.", oldItem: "Older than 12 months – not shown on the map. Click to open the source article.", infNews: "Latest news (Vietnamese)", infNoNews: "No news in the last 120 days.", infMore: "Search more news", infRun: "In operation – news not tracked automatically.", infUpd: "Auto-updated", winYear: "Year {y}", winAll: "All time", stYearT: "Header totals count only auctions dated in the last 12 months, including upcoming ones (filters still apply)",
   newsTitle: "Latest results", newsLine: (d, x, p) => `${d} — ${x}: top bid ${p}`, newsLine2: (d, x, n) => `${d} — ${x}: ${n ? n + " plots " : ""}sold, winning bids not yet published`, newsGo: "Show on map", none: "None yet",
   empty: "No auctions match the filters.", mapErr: "Could not load the map library. Please check your connection.", mapLabel: "Map of land auctions", statusGroup: "Status",
   topWin: "top bid", startP: "starting price", plots: "plots", unit: "M VND/m²", bn: "bn VND", won: "sold", highest: "highest",
@@ -765,6 +768,25 @@ const boundaryAt = (lat, lng) => featAt(BOUND, lat, lng);
 const districtAt = (lat, lng) => featAt(DIST, lat, lng);
 const bbox = g => { let a = [180, 90, -180, -90]; const walk = c => typeof c[0] === "number" ? (a = [Math.min(a[0], c[0]), Math.min(a[1], c[1]), Math.max(a[2], c[0]), Math.max(a[3], c[1])]) : c.forEach(walk); walk(g.coordinates); return a; };
 async function exists(u) { try { const r = await fetch(u, {method: "HEAD", cache: "no-store"}); return r.ok; } catch (e) { return false; } }
+/* Tin hạ tầng (data/tin-ha-tang.json – workflow "Cập nhật tin hạ tầng"): bấm vào cầu/đường/metro/sân bay → popup tin mới nhất */
+let INFNEWS = null, INFKEYS = [];
+const foldV = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ").trim();
+async function loadInfraNews() {
+  const j = await getJSON("data/tin-ha-tang.json"); if (!j || !j.muc) return; INFNEWS = j; INFKEYS = [];
+  Object.keys(j.muc).forEach(ten => [ten, ...(j.muc[ten].tu_khoa || [])].forEach(k => { const f = foldV(k); if (f.length >= 3) INFKEYS.push({k: f, ten}); }));
+  INFKEYS.sort((a, b) => b.k.length - a.k.length);
+}
+function infraNewsKey(...txt) { if (!INFNEWS) return null; for (const s of txt) { const f = foldV(s); if (!f) continue; const h = INFKEYS.find(x => f.includes(x.k)); if (h) return h.ten; } return null; }
+function infraPopup(title, sub, ...keys) {
+  const ten = infraNewsKey(title, ...keys), m = ten ? INFNEWS.muc[ten] : null;
+  const q = "https://news.google.com/search?q=" + encodeURIComponent(String(title).split(" · ").pop()) + "&hl=vi&gl=VN&ceid=VN:vi";
+  let h = `<div class="pop"><h3>${esc(title)}</h3>${sub ? `<div style="font-size:12px;color:var(--mute)">${sub}</div>` : ""}<div style="margin-top:8px;padding-top:6px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.45">`;
+  if (m && m.van_hanh) h += `<b>📰 ${esc(t("infNews"))}</b><div style="color:var(--mute)">${esc(t("infRun"))}</div>`;
+  else { const tin = m ? (m.tin || []).slice(0, 5) : [];
+    h += `<b>📰 ${esc(t("infNews"))}</b>` + (tin.length ? `<ul style="margin:4px 0 0;padding-left:16px">${tin.map(x => `<li style="margin-bottom:4px"><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.tieu_de)}</a><br><span style="color:var(--mute)">${esc(x.nguon || "")}${x.ngay ? " · " + fdate(x.ngay) : ""}</span></li>`).join("")}</ul>` : `<div style="color:var(--mute)">${esc(t("infNoNews"))}</div>`); }
+  h += `<a href="${esc(m && m.tim_them || q)}" target="_blank" rel="noopener">${esc(t("infMore"))} ↗</a>` + (m && INFNEWS.cap_nhat ? `<div style="color:var(--mute);font-size:11px">${esc(t("infUpd"))} ${fdate(String(INFNEWS.cap_nhat).slice(0, 10))}</div>` : "");
+  return h + "</div></div>";
+}
 async function getJSON(u) { try { const r = await fetch(u + "?t=" + Date.now(), {cache: "no-store"}); return r.ok ? await r.json() : null; } catch (e) { return null; } }
 /* Dựng một lớp hạ tầng (đường + nhãn) vào nhóm g / build one infrastructure layer into group g */
 const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
@@ -777,6 +799,7 @@ function makeInfraLayer(k, fs, g) {
     onEachFeature: (f, l) => { const p = f.properties, ln = k === "metro" ? metroLine(p) : null, rn = bk === "vanh_dai" ? ringNo(p) : null;
       const title = p.kind === "ga_metro" ? (p.code ? p.code + " · " : "") + (p.name || "") + (ln ? ` (${t("lineW")} ${ln})` : "") : ln ? `${t("lineW")} ${ln} · ${p.name || ""}` : bk === "vanh_dai" ? `${t("lyRing")} ${rn || ""} · ${placeName(p)}`
         : (bk === "cao_toc" || bk === "quoc_lo" || bk === "duong_tinh") ? [p.ref, p.name && p.name !== p.ref ? p.name : ""].filter(Boolean).join(" · ") || t(bk === "cao_toc" ? "lyExp" : bk === "quoc_lo" ? "lyQL" : "lyDT") : (p.name || "");
+      l.bindPopup(() => infraPopup(title, esc(stLabel(p.status)), p.name, p.ref, p.code), {maxWidth: 340});
       l.bindTooltip(`<b>${esc(title)}</b><br>${esc(stLabel(p.status))}${p.approx ? ` · <i>${esc(t("approxRoute"))}</i>` : ""}${p.via && lang !== "en" ? `<br><span style="font-size:12px">${esc(p.via)}</span>` : ""}${p.where && lang !== "en" ? `<br><span style="font-size:12px">${esc(p.where)}</span>` : ""}${p.confidence ? `<br><span style="font-size:12px">${esc(t("confW"))}: ${esc(lang === "en" ? ({cao: "high", "trung bình": "medium", "thấp": "low"}[p.confidence] || p.confidence) : p.confidence)}</span>` : ""}`, {sticky: true}); }});
   g.addLayer(gj);
   const addLabels = (groups, maxN, gap, color, exp, cls, fg) => Object.keys(groups).forEach(key => labelPoints(groups[key], maxN, gap).forEach(ll => {
@@ -815,6 +838,7 @@ async function loadExtraLayers() {
   map.getPane("infraLbl").style.pointerEvents = "none";
   const zcls = () => { const z = map.getZoom(), el = map.getPane("infraLbl"); el.classList.toggle("z-lt10", z < 10); el.classList.toggle("z-lt12", z < 12); };
   map.on("zoomend", zcls); zcls();
+  loadInfraNews();   /* tin hạ tầng, tải song song / infra news, loaded in parallel */
   let [bd, inf, pv, dt, hasRoads, pm, pr, ps] = await Promise.all([CONFIG.BOUNDARY_URL ? getJSON(CONFIG.BOUNDARY_URL) : null, CONFIG.INFRA_URL ? getJSON(CONFIG.INFRA_URL) : null,
     CONFIG.PROVINCE_URL ? getJSON(CONFIG.PROVINCE_URL) : null, CONFIG.DISTRICT_URL ? getJSON(CONFIG.DISTRICT_URL) : null, CONFIG.ROADS_URL ? exists(CONFIG.ROADS_URL) : false,
     CONFIG.PLANNED_METRO_URL ? getJSON(CONFIG.PLANNED_METRO_URL) : null, null,
@@ -848,6 +872,7 @@ async function loadExtraLayers() {
     CONFIG.AIRPORTS.forEach(a => { if (a.lat == null || a.lng == null) return;
       const m = L.marker([a.lat, a.lng], {icon: L.divIcon({className: "ap-ic", iconSize: [28, 28],
         html: `<span style="background:${ST_COLOR[a.status] || "#495057"};border-style:${!a.status || a.status === "hien_huu" ? "solid" : "dashed"}">✈</span>`})});
+      m.bindPopup(() => infraPopup(lang === "en" && a.name_en ? a.name_en : a.name, esc(stLabel(a.status)), a.name), {maxWidth: 340});
       m.bindTooltip(() => `<b>${esc(lang === "en" && a.name_en ? a.name_en : a.name)}</b><br>${esc(stLabel(a.status))}${a.approx ? " · " + esc(t("approxPos")) : ""}`);
       g.addLayer(m); });
   }
@@ -1091,16 +1116,17 @@ function popup(d) {
 }
 
 /* mốc "12 tháng gần nhất": từ cùng ngày năm trước đến nay (phiên sắp tới vẫn được tính) / rolling 12-month window */
-const REC_FROM = (() => { const d = new Date(); d.setFullYear(d.getFullYear() - 1); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); })();
+const isoAgo = m => { const d = new Date(); d.setMonth(d.getMonth() - m); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const REC_FROM = isoAgo(12), REC6_FROM = isoAgo(6);
 const in12m = d => String(d.ngay || "") >= REC_FROM;   /* header luôn 12 tháng / header always last 12 months */
 let rkWin = "12m";   /* khoảng thời gian của 3 bảng Top: "12m" | "all" | "2026"… / period for the Top tables */
-const inRecent = d => rkWin === "all" ? true : rkWin === "12m" ? in12m(d) : String(d.ngay || "").slice(0, 4) === rkWin;
-const recNote = () => rkWin === "all" ? t("recAll") : rkWin === "12m" ? t("recNote").replace("{d}", fdate(REC_FROM)) : t("recYear").replace("{y}", rkWin);
+const inRecent = d => rkWin === "all" ? true : rkWin === "12m" ? in12m(d) : rkWin === "6m" ? String(d.ngay || "") >= REC6_FROM : String(d.ngay || "").slice(0, 4) === rkWin;
+const recNote = () => rkWin === "all" ? t("recAll") : rkWin === "12m" ? t("recNote").replace("{d}", fdate(REC_FROM)) : rkWin === "6m" ? t("recNote6").replace("{d}", fdate(REC6_FROM)) : t("recYear").replace("{y}", rkWin);
 function fillRkWin() {
   const sel = $("#rkWin"); if (!sel) return;
   const yrs = [...new Set(DATA.map(d => String(d.ngay || "").slice(0, 4)).filter(y => /^\d{4}$/.test(y)))].sort().reverse();
-  if (rkWin !== "12m" && rkWin !== "all" && !yrs.includes(rkWin)) rkWin = "12m";
-  sel.innerHTML = `<option value="12m">${esc(t("win12m"))}</option>` + yrs.map(y => `<option value="${y}">${esc(t("winYear").replace("{y}", y))}</option>`).join("") + `<option value="all">${esc(t("winAll"))}</option>`;
+  if (!["6m", "12m", "all"].includes(rkWin) && !yrs.includes(rkWin)) rkWin = "12m";
+  sel.innerHTML = `<option value="6m">${esc(t("win6m"))}</option><option value="12m">${esc(t("win12m"))}</option>` + yrs.map(y => `<option value="${y}">${esc(t("winYear").replace("{y}", y))}</option>`).join("") + `<option value="all">${esc(t("winAll"))}</option>`;
   sel.value = rkWin;
 }
 function render() {
@@ -1116,7 +1142,7 @@ function render() {
   if (map) {
     layer.clearLayers(); markers = {};
     const pts = [];
-    list.forEach(d => { if (d.lat == null || d.lng == null) return;
+    list.forEach(d => { if (d.lat == null || d.lng == null || !in12m(d)) return;   /* bản đồ chỉ hiện 12 tháng gần nhất / map: last 12 months only */
       const up = HOLLOW.includes(d.trang_thai);
       const r = d.max != null ? 7 + Math.min(10, (d.won || d.lots || 5) / 6) : 8;
       const m = L.circleMarker([d.lat, d.lng], {radius: r, color: up ? markColor(d) : "#0006", weight: up ? 3 : 1, fillColor: markColor(d), fillOpacity: up ? 0.15 : 0.85, dashArray: up ? "4 3" : null})
@@ -1125,12 +1151,12 @@ function render() {
     if (pts.length && !state.fitted) { map.fitBounds(pts, {padding: [40, 40], maxZoom: 12}); state.fitted = true; }
     spreadMarkers();
   }
-  $("#list").innerHTML = list.length ? list.map(d => `<div class="item" data-id="${esc(d.id)}" tabindex="0">
+  $("#list").innerHTML = `<p class="mapwin">${esc(t("mapWin").replace("{d}", fdate(REC_FROM)))}</p>` + (list.length ? list.map(d => `<div class="item${in12m(d) ? "" : " old"}" data-id="${esc(d.id)}" tabindex="0"${in12m(d) ? "" : ` title="${esc(t("oldItem"))}"`}>
     <span class="dot" style="background:${markColor(d)}"></span>
     <div><b>${esc(d.xa)}</b><span class="tag">${esc(tv("status", d.trang_thai))}</span>${d.round > 1 ? `<span class="tag" title="${esc(t("reAucT"))}">↻ ${esc(t("reAuc"))} · ${t("round")} ${d.round}</span>` : ""}${d.sau_dau_gia ? `<span class="tag ${BAD_AFTER.includes(d.sau_dau_gia) ? "bad" : d.sau_dau_gia === "Đã nộp đủ tiền" ? "ok" : ""}">${esc(tv("after", d.sau_dau_gia))}</span>` : ""}<div class="m">${fdate(d.ngay)} · ${esc(tv("prov", d.tinh))}${d.dia_danh_cu ? " · " + esc(d.dia_danh_cu) : ""}</div>
     <div class="m">${esc(pick(d, "khu") || "")}${d.lots != null ? ` · ${d.won != null ? d.won + "/" : ""}${d.lots} ${plotsWord(d.lots)}` : ""}</div></div>
     <div class="price">${d.max != null ? P(d.max) : d.start != null ? P(d.start) : "—"}<small>${d.max != null ? t("topWin") : d.start != null ? t("startP") : ""}${d.max != null || d.start != null ? " · " + UN() : ""}</small></div></div>`).join("")
-    : `<div class="empty">${t("empty")}</div>`;
+    : `<div class="empty">${t("empty")}</div>`);
   renderAna();
   renderProjCmp();
 }
@@ -1229,7 +1255,8 @@ function spreadMarkers() {
     grp.forEach((k, n) => { const a = 2 * Math.PI * n / grp.length - Math.PI / 2; ms[k].setLatLng(map.layerPointToLatLng(c.add(L.point(R * Math.cos(a), R * Math.sin(a))))); });
   }
 }
-function goTo(id) { const m = markers[id]; highlight(id); if (m && map) { $("#map").scrollIntoView({behavior: "smooth", block: "center"}); map.setView(m.getLatLng(), Math.max(map.getZoom(), 13)); m.openPopup(); } }
+function goTo(id) { const m = markers[id];
+  if (!m) { const d = DATA.find(x => x.id === id); if (d && !in12m(d)) { const u = d.link_ket_qua || d.link || d.link_thong_bao; if (u) window.open(u, "_blank", "noopener"); return; } } highlight(id); if (m && map) { $("#map").scrollIntoView({behavior: "smooth", block: "center"}); map.setView(m.getLatLng(), Math.max(map.getZoom(), 13)); m.openPopup(); } }
 function initAna() {
   $("#anaBy").addEventListener("click", e => { const b = e.target.closest("[data-by]"); if (!b || b.dataset.by === ana.by) return; ana.by = b.dataset.by; ana.sel = []; ana.slot = {}; ana.touched = false; renderAna(); });
   $("#anaChips").addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (!b) return; const a = b.dataset.a; ana.touched = true;
@@ -1349,7 +1376,9 @@ async function init() {
   ["#fTinh", "#fLoai", "#fFrom", "#fTo", "#fQ"].forEach(s => $(s).addEventListener("input", render));
   $("#anaClean").addEventListener("change", renderAna);
   $("#rkWin").addEventListener("change", e => { rkWin = e.target.value; renderAna(); });
-  $("#list").addEventListener("click", e => { const it = e.target.closest(".item"); if (!it) return; highlight(it.dataset.id);
+  $("#list").addEventListener("click", e => { const it = e.target.closest(".item"); if (!it) return;
+    if (it.classList.contains("old")) { const d = DATA.find(x => x.id === it.dataset.id), u = d && (d.link_ket_qua || d.link || d.link_thong_bao); if (u) window.open(u, "_blank", "noopener"); return; }
+    highlight(it.dataset.id);
     const m = markers[it.dataset.id]; if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 13)); m.openPopup(); } });
   $("#news").addEventListener("click", e => { const a = e.target.closest("[data-go]"); if (!a) return; e.preventDefault(); goTo(a.dataset.go); });
   $("#list").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches(".item")) e.target.click(); });

@@ -15,7 +15,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px max(3vw,14px);border-bottom:1px solid var(--line)}
 h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 10px}
-main{padding:16px max(3vw,14px) 60px;max-width:1300px;margin:0 auto}
+main{padding:16px max(2vw,14px) 60px;max-width:none;margin:0 auto}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;background:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px}
 label{display:grid;gap:3px;font-size:12px;color:var(--mute)}
@@ -141,7 +141,7 @@ th .hbtn{border:0;background:none;color:var(--muted,#888);cursor:pointer;padding
 
  <section class="card" id="gridCard" hidden>
   <div class="row" style="justify-content:space-between;margin-bottom:10px">
-   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn pri" id="gFillAll" title="Điền các ô còn trống: từ phiên trước/sau cùng khu, từ ghi chú, đọc bài báo trong các cột link, tìm tọa độ xã. Không ghi đè ô đã có.">✨ Tự điền ô trống</button><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gNote" title="Đưa ghi chú mọi dòng về khuôn: Tổng diện tích; Tổng giá khởi điểm (đồng); Hạn nộp hồ sơ; Tiền đặt trước; Giờ phiên; Tổng giá khởi điểm (tỷ). Bỏ ghi chú nội bộ của workflow.">🧹 Chuẩn hóa ghi chú</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gOrph" hidden title="Phiên “Đấu giá lại” chưa có Phiên sau – nối tay (gõ mã phiên đấu lại vào cột Phiên sau). Quá 60 ngày chưa nối, workflow sẽ chuyển sang data/phien-da-xoa.csv">⚠ Đấu lại thiếu Phiên sau</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
+   <div class="row"><button class="btn" id="gAdd">＋ Thêm dòng</button><button class="btn pri" id="gImpBtn">📋 Dán từ Google Sheets</button><button class="btn pri" id="gUpBtn" title="Tải file Excel (.xlsx, .xls) hoặc .csv lên – dữ liệu cập nhật theo file">📤 Tải lên Excel</button><input type="file" id="gUpFile" accept=".xlsx,.xls,.xlsm,.csv,.tsv" hidden><button class="btn" id="gCls" title="Điền Loại phiên / Còn hiệu lực / Phiên trước – Phiên sau cho các dòng còn trống, nhận ra phiên đấu lại cùng khu">🔁 Tự phân loại phiên</button><button class="btn" id="gDup" title="Tìm các dòng có thể là cùng một phiên bị nhập 2 lần: cùng xã, ngày cách ≤ 3 ngày, trùng khu / mã lô / giá KĐ / số thửa / link bài. Chỉ báo, không tự xóa.">🔍 Soát nghi trùng</button><button class="btn" id="gClean" title="Xóa các dòng mới chưa nhập xã/khu/link">Xóa dòng trống</button><button class="btn" id="gOrph" hidden title="Phiên “Đấu giá lại” chưa có Phiên sau – nối tay (gõ mã phiên đấu lại vào cột Phiên sau). Quá 60 ngày chưa nối, workflow sẽ chuyển sang data/phien-da-xoa.csv">⚠ Đấu lại thiếu Phiên sau</button><button class="btn" id="gFclr" hidden>✕ Bỏ tất cả bộ lọc</button><button class="btn" data-cols="grid" title="Ẩn / hiện cột">☰ Cột</button><input id="gq" type="search" placeholder="Lọc nhanh…" style="width:200px"><span class="muted" id="gInfo"></span></div>
    <div class="row"><button class="btn" id="gFull" title="Mở bảng tính toàn màn hình (Esc để thoát)">⛶ Toàn màn hình</button><button class="btn" id="gXlsx" title="Tải các dòng đang hiện (theo bộ lọc / lọc nhanh) ra file Excel">⬇ Tải Excel</button><button class="btn" id="gUndo">Hủy thay đổi</button><button class="btn pri" id="gSave">Lưu tất cả lên GitHub</button></div>
   </div>
   <div class="gwrap"><table class="sheet"><thead id="gh"></thead><tbody id="gb"></tbody></table></div>
@@ -898,7 +898,7 @@ function needArticle(r) {
   return base.concat(res);
 }
 let gFilling = false;
-$("#gFillAll").addEventListener("click", async () => {
+$("#gFillAll")?.addEventListener("click", async () => {
   if (gFilling) return;
   const sel = RSEL.sel(), qq = $("#gq").value.trim().toLowerCase();
   const list = (sel && sel.t === "grid" && RSEL.multi() ? sel.rows : GRID.map((g, i) => i).filter(i => gridShown(GRID[i], qq))).filter(i => !GRID[i].del);
@@ -1199,7 +1199,7 @@ $("#gDup").addEventListener("click", () => {
   const head = list.slice(0, 8).map((set, n) => { const g = [...set].sort((a, b) => String(a.r.ngay).localeCompare(String(b.r.ngay))); return `⚠${n + 1}: ${g.map(x => x.r.id).join(" ↔ ")} – ${DUPS.get(g[0]).why[0].replace(/^\S+ \(|\)$/g, "")}`; });
   say(`Có ${list.length} nhóm nghi trùng (${DUPS.size}/${total} dòng), bảng đang chỉ hiện các dòng này. ${head.join("; ")}${list.length > 8 ? "; …" : ""}. Rê chuột vào ô ⚠ ở cột # để xem lý do. Dòng trùng thật: bấm ✕ cuối dòng (giữ dòng đủ thông tin hơn) rồi “Lưu tất cả lên GitHub”. Bấm “✕ Thoát soát trùng” để hiện lại toàn bộ.`, "ok");
 });
-$("#gNote").addEventListener("click", () => {
+$("#gNote")?.addEventListener("click", () => {
   let n = 0;
   GRID.forEach(g => { if (g.del) return; const a = String(g.r.ghi_chu || ""), d = String(g.r.dia_danh_cu || "");
     const b = fmtNote(a, g.r, g.r.trang_thai === "Sắp đấu giá" ? 1 : 2); if (b !== a) g.r.ghi_chu = b;
