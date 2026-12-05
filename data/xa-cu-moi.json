@@ -1,4 +1,5 @@
 {
+"bac ninh|an duong": "Nhã Nam",
 "bac ninh|dai bai": "Gia Bình",
 "bac ninh|hoan son": "Đại Đồng",
 "bac ninh|hong thai va cac khu khac": "Việt Yên",
@@ -30,6 +31,7 @@
 "ha noi|kim lu": "Đa Phúc",
 "ha noi|kim no": "Thiên Lộc",
 "ha noi|lien": "Từ Liêm",
+"ha noi|lien hiep": "Hát Môn",
 "ha noi|long bien": "Long Biên",
 "ha noi|nam hong": "Phúc Thịnh",
 "ha noi|nam phong": "Phú Xuyên",
@@ -45,6 +47,7 @@
 "ha noi|pleiku": "Pleiku",
 "ha noi|quang tien": "Quang Tiến",
 "ha noi|sai son": "Quốc Oai",
+"ha noi|son tay": "Sơn Tây",
 "ha noi|tam dong cu": "Tiến Thắng",
 "ha noi|tam hiep": "Hát Môn",
 "ha noi|tan dan": "Kim Anh",
@@ -52,6 +55,7 @@
 "ha noi|thach ban": "Long Biên",
 "ha noi|thanh cao": "Bình Minh",
 "ha noi|thanh xuan": "Chương Mỹ",
+"ha noi|thuong coc va thi tran phuc tho": "Phúc Thọ",
 "ha noi|thuong thanh": "Việt Hưng",
 "ha noi|tien duoc": "Thanh Xuân",
 "ha noi|tien thang": "Tiến Thắng",
@@ -59,6 +63,7 @@
 "ha noi|tien yen": "Sơn Đồng",
 "ha noi|trach my loc va tich loc": "Trạch Mỹ Lộc và Tích Lộc",
 "ha noi|trach my loc va xa tho loc": "Sơn Tây",
+"ha noi|tran phu": "Hoàng Mai",
 "ha noi|trang viet": "Mê Linh",
 "ha noi|trung hoa": "Yên Hòa",
 "ha noi|truong thinh": "Ứng Thiên",
@@ -76,5 +81,6 @@
 "ninh binh|nam hoa lu": "Nam Hoa Lư",
 "ninh binh|nghia phu": "Hồng Phong",
 "phu tho|cu yen": "Liên Sơn",
+"phu tho|tien luong": "Tiên Lương",
 "thai nguyen|yen dinh": "Chợ Mới"
 }
