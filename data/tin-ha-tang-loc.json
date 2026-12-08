@@ -369,11 +369,6 @@
 "giu": 0,
 "ngay": "2026-11-05"
 },
-"cao toc ha noi - hai phong|https://news.google.com/rss/articles/CBMiygFBVV95cUxORVFnZ0VVbnZXc2tLSlJCd3lpaFAxdWRlVU8yREVfQnV6OW16NzZJZUJvLVFHLVVOeU8tM0JEbGhrckxId2dLQTVqTy1RZElTX0U0Mnd3WHRVakEtQ2VMdUZaU2NCc2JXa2dtZFE2WU9FdDRVY2R4VFhJRUJLRW0wNVB4UmhaZUlOVjM1V3ZEUmZSVGtWTkJTaUJkVU5qbG1PVmRKRlZ4blFIanhfMjAyY0hpTmpFOUFiaEUwSFVXbXRwQ2FhN2ZKTFRB?oc=5": {
-"cach": "Gemini",
-"giu": 0,
-"ngay": "2026-08-09"
-},
 "cao toc ha noi - hai phong|https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0VXZktMdU9yVzkzYXExeWJEYU1KODhYdk1oY01PV25pNHZVMkxIVFpoWnhLSENybDFTZHlXTlRkbVl1NDZkeE1WQ1hDNERMOTFNckRYeURQRVk1S3pKTGZjX3VNMlk0WUpBS2lSWTlDRUN3WUZ2NzZvNzVrbkpwajAxdm5qdDBWSXd6Rjhybm14UXNCalk0LWVSZ21SUlNmVUxEbWNoVk8zWUh6Rks1QmtCdV93OVlNNExIRllkUWRMSnEzY0V0TFpR?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -399,6 +394,11 @@
 "giu": 1,
 "ngay": "2026-11-03"
 },
+"cao toc ha noi - thai nguyen|https://news.google.com/rss/articles/CBMilgFBVV95cUxOVE0xd2g4aDFiRFduNGp5cmlEZ0V4MW11YjhDSTBpR3MyaF8tT3lUVm1iQk9QclZQRWxVWXFwb1lYbWFNZHJyR3VOV04xRlFYMWhONGxKSkdRR2tzMTIwMHVUbWtQenhPSmFTMzcxSFdUUVZNNkY4TW5iNVY3cDNRM2YxV2VEeXRpb3ZYT0VEbzNuVEQ0eVE?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-12-07"
+},
 "cao toc ha noi - thai nguyen|https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHpxVnZzeEtqX2RQTTNzUmRRbUlaZE1YYnpTTUVXd0U2Vjd0RE1ab0NYd2xIY3J5TnRtZlk4TFE4OTdYTjNTckludk5CNWExbkdSMVNxYk5seEdEZGIzUHRVY3FpV1EwaElIV0dyQzJrd0JjOUFRU2F4WmM2VUM0c0VuemI5ajdzUlh1MTU0SXFNd2R3UWdJ?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -423,6 +423,11 @@
 "cach": "Gemini",
 "giu": 0,
 "ngay": "2026-09-05"
+},
+"cao toc ha noi - thai nguyen|https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0JNV2VkN3ZsZmxydk5oRXRXd3hKNzBQdUJEcUJSNTBXaGgyV3JwWjZBc0M2bnM1UXJvQms1dkJ4RUhoMjNHeThkYWtiWkQtV2djQlgwcllHejhJa2k5SFM1czVPbzhZSzZoc2VidmdNUTJFT1pJVVRlY21Nelp3VjVieExVSzYzWUVlaG9VLWE0aW1VOXBVTWVZYklSTlV5ek5qTGVfSGRIdw?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-12-07"
 },
 "cao toc ha noi - thai nguyen|https://news.google.com/rss/articles/CBMirAFBVV95cUxNNk9MZjRuTEltcWlhTklBcnF2cmsyOE5qNFhqM0hxYjBvaFRoQjY4azJJUUx1TzdIWkUxOGtHVXQ3ZThmVGVHNG56cFJxYVNDUWhnMkZOakVUa0k2MmlBRXdtNWlLd2VLN1lZNVFIV3ZhcExJeElHWXA1X1AtTFZFd0ktM3h2SmllRUNEWTBmQ0VmQ3lzM2pkTmpsMWFpNUxQTEVTMi1GTDh5TUZG?oc=5": {
 "cach": "Gemini",
@@ -1009,6 +1014,11 @@
 "giu": 0,
 "ngay": "2026-09-26"
 },
+"cao toc phap van - cau gie|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVZHVDM4czhGOE5XZzZCZ3dob0RlVUdlMGN1UzVKVGg1MURwZXQwQmRtb0N2QjZzQkdaZFBuOVNqMllOX05ERk1ta3ZkR2k4MFNwYzhHZUFiQldSczB6dHQyanF0bnBKUE93MWxSWjhNaFl1RXU1d0dIX1g4TVVTbi1oMkFnV2xaOGJzaFFuVU03YVMyUWhqcHpJdlZBQWdwRDV3UnhHZzRGZ3M?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-11-04"
+},
 "cao toc phap van - cau gie|https://news.google.com/rss/articles/CBMirAFBVV95cUxQTm5fTXR4RzFaa2pOX3VtdXVISTRtX0RyTTNpWDBjbGVuamlmdTByc2pQU0tDcVJ3UGx1M3hjSll2OXdtdmIwdk9CZjVkendDR2lqYnhqNkRXcHFaLVZiWHJ2RFNRTEx1LUw3dkM4MGNXYzJ0UXIxY3Y0dzRwem5sTktoVVJ3UVNGWXBwdVI0ME4yMnJIMHJ2YmRZMDAxUW5NU0dRU0hhLUxmRzZx?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -1319,6 +1329,11 @@
 "giu": 1,
 "ngay": "2026-11-29"
 },
+"cau duong|https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVJIQndVM05QUWlfcUl5VUZMQnVwcVVQM0oxN1BrSTZaTGFuZ2xOSWtzLTFWdy1RU2RFSmRWMmotVUgzS0hNVUdVQXpCX1J5Wl9GWktIeGNjZG1YS1VpRl9oU1JiNnJfTjh0TjZydkJEdThXa2hiMURJTnFUQzVqRS1CZm9NZFQ3Z09aOGtHUjBJclhVTTNZNjlNdzNqRU91UnpFbVRpUQ?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "cau duong|https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTFKSDFqZGQ4ZEpaM0JERDlOSk1aazQwZ1h0cm93Mk9tN19kRXFpZ1VPMk1JVjVfSXJ6VmFweVFnOXJiUjN6VExZRGdDX3V3Z0dwaHpWM2lLcHN4TndacjhYRWhDV2lUM2pzZ2VqR09kYkxYckl5OWxTRDV2UTVFZ1M3S3Rvb0ljZ1dTRWpzWDBSZGxILThLQ29ROHVPSldKbG42WkNRV2Q?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -1473,6 +1488,16 @@
 "cach": "Gemini",
 "giu": 0,
 "ngay": "2026-09-06"
+},
+"cau hong ha|https://news.google.com/rss/articles/CBMikgFBVV95cUxOTlFtNnBzOEN3X1hxT0VSR1VUWktPbWw1aVJaN2laUW4wdXpGTXlZU1NxNWhWei1OOGd1TFdfVjRxeThSTW10OWpZZkVTOEZCdGhUR0xGSi1tQzZPbWZRYTQtZ2oza2RHTmZiU2NYX3FyZHdXeFB3b3EwNXhPVDA3Q2Fpc3pDWnR5SU11OVUydmw5dw?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
+"cau hong ha|https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzl5WnJNUnhvWmJJZWU5bzdJZFFDcDA1LW9Zel9ySGg5ekhEUzBjZnRyUlpjMXloaGNFZF9UcGhreUNuZTBIcWhJV1JXc09kSTd0VDl3VUViYTJITmhsb2dWTlE5TGtjSzB5dGhRZlFwNzRScF9uRDFvaGYtWUFBRUMtS2YycmFfVHhFVmJzd2lFQQ?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
 },
 "cau hong ha|https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVE1ak8xSjNnYTZldDhQcVpLaXREX3puY05YZ25xRlpXMWwwa2VwTXo0S0Z5YThUcWJOQkFqUkJGSFZORmxxUUxhVzVZeHhzNXhsdEZkR29scmRUV21YbF9SaTJDS01hQzE4T04zQ1dKbm1iT3oyYXJwclRkX092c212dk0tZDFhbkVxbEVYN2ZtbTg?oc=5": {
 "cach": "Gemini",
@@ -1704,6 +1729,11 @@
 "giu": 1,
 "ngay": "2026-12-02"
 },
+"cau me so|https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUpfRTlzS1VnT1R5OEQwX0dZa1p6RGlUMHpoQkFMcU5hSlM4YUZ1Rmd1eUZpQmFxd0k0TVoxVWRmbUNJSWc2VGtsZXlPLU52S3ZjSWVJTnd6UTlRdm0xcHNub1FBM213bzdpWGpXOFJkRHhQdjFYY0dyNTFiNjFLVTZFM2tuRVhudW5SUWpCV2tlZ2JWX09IbEREc3JjeFBvYVE?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-11-04"
+},
 "cau me so|https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjVwSDZIanNJQXZBUGlsV1gzb1hHMmhZa0tvTlk2QlRnaTcxVHV6YTcxMzNzNkFCZDFjVS1HeHg4VkNmamp0WlBpUnZUZGpUOHFuNWZDR2x6dnEwdEQ1R3NsbDFDUTA1UGJUM2s0UHNiU3A0U3d3eWlKZUwxV3JibFpSZkN3a3IxYnJvTWVGdzVwVWY1cUdveUdpamViQjVYVzJF?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -1763,6 +1793,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-08-13"
+},
+"cau me so|https://news.google.com/rss/articles/CBMiugJBVV95cUxNN053dVpVdXF1TUN0akRnMWdHRlk5dzhpWkwtc3VJVDZYLW0xLUVrOTFWc1JfU1R0LVNjVDJyZ2JvWkhKUlhRVFpVOUdlY3Nvazl0VmQyZC1SSlNLUkVjRkJ4dEd2QWVOU2tOelFObFB2UnVTZDFaWEotZFB1c1U3a2ZfemNjWnFVby0yMDhIaGN6LXlJWTBJYjc4Y3AtMUpJWlo3SjFPYVk2cXNEQXRJX1ZhbE1DdHpXWU9nZ2lGZF9tVk9oVVRhMWZkTXpJeE51bmp5TEFOXzRQRXRmcGJMakcxcEF3eWN4VnJvb2NHeXI3enRheWI4QjJLaE83RnFULWhISDJGem1aTWFmX2picG1QRGQzNEdlcll0MHZ4SUFsdjRyaVNPS0J4QWtCX25fckFTZ0tTMUoxdw?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-09-06"
 },
 "cau me so|https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWgwZlh5eHEzYTBTZE10bmMzNkx3X191X1pXRXoyZkdUNXlxQjdVWXhqUnJpMWwyd3VxTXBxSVFra3l6SDBBMXBiWTljU2FNR2d1bVk5YU9xencyY0hCYzBkYWhSR040RGhQUHR4b1dZV0JKNFp0em8xdGp1V3BJdGJHbF9Va0hJN2ZxNWY2N2ZTcWRsWWxGNXpWZC1EekhZeXh0aE9JTWtPWjlqdGZ1TDM3d1BnakVZV3ZBUW0zdE5Ra2Rqc0dv?oc=5": {
 "cach": "Gemini",
@@ -1939,6 +1974,11 @@
 "giu": 1,
 "ngay": "2026-10-26"
 },
+"cau thuong cat|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGZ1dnVEMV80TnNiUHRjSnY1R3h4cUc2Tzk1WktmUDJxY0xCNXJTaVBKcG4xZzlFNUNNNmh2anU3Ynh3Y2N4cUhxbWNyTFVJa19NUHhDbE95bUhSd3pYTU5HRTQwT0FIT1NuT2phNERMeTlNcHBOdG11cnNPcEdJemNVOFJ1ZlRROVJPcHZodkI2d0Vrc2ZuVTNUWlZ4cXJ3dmYwMWNnZG13ZFU?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "cau thuong cat|https://news.google.com/rss/articles/CBMirAFBVV95cUxNT1ZsQ282WTdXeUhRNklUT19Fa3B6WkRMRjNNUTFGdDZOcXZnRE9FbzdDTWp3WGVId2dsSVdaMDBDalppelNVQ29lSl9LdmlRZUdtWU9PZUZ6cElWZGpjVFdfTlQ1S2VSM3VJN05JbHFGV2oyQVdDdGZoQ3hTanpoYm9iMWc2MjFvemQyVFNSaE41TGlXRV94YjJPcEpiZjE2Nm1mb0NYNWpreW0z?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -2018,6 +2058,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-11-28"
+},
+"cau tran hung dao|https://news.google.com/rss/articles/CBMigAFBVV95cUxQUC1hbGhOWU02cmpUZkRZV0NmZGdaT0JreFVELVJyMGRwSjJYZXJuRUUwMzR0QnlLQ195ZG5OTzA1YTl2WWNIb2JER3g1ZDYxcmJMN0gwcGpHcE5qZVBRNFA5bS03VTlwcGlQdjM3WmVIVExIZnNYTWZuTFhTaFFXdw?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-06"
 },
 "cau tran hung dao|https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWxVSl9qTkVabi1OMTdnbUZveE52X3BWYnBKeW05ZF90dTJ4YlpxclpZaE1MTGdNdTB6b256QzZjeWRwZTRCUEY4UmhLQVpGRWVIaW9jWEc1RHNpTzBEZHpEd0pEdlJycWh4SkhKX21GNTF6bXN3RmI1YTVNYUx6S1J2dw?oc=5": {
 "cach": "Gemini",
@@ -2224,6 +2269,11 @@
 "giu": 1,
 "ngay": "2026-09-22"
 },
+"cau tran hung dao|https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXhLZGNkdl9oV09LNFk0aHVXME96ZFFLd3JvdzNDNHRJRGpxbzJ0WGo3bTdKYWd6bFpfaVNrRWRJWm93SDBUeHpHeUk1WnJldjN6d3RQaWxsYUJibWE4MnVld3FscVFmcl9qU2FZYkVJcXJiVEVqZll5cDQteDhLQWlJekZBb2k1MGVDVXlKRmM0SktnNjl6THJoVWhDVVhENjFraG5CNjNaeTBKSE9j?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-01"
+},
 "cau tran hung dao|https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHpuaDlHc3pjLTQ5STNZUXdqeUJPS3lfdzlLb1FFUjhqZF9ISFo0N0RSTklXSHBuX25TSGxQOUl6cWJlYl82SFZJRHBQOUtRV3NqSEJWbFJpRGNod1B1NjlmWEYzY09DUkhEM0xjYUN4amsxbHZKRGs4d2IzNHkwb01pV2tVSkZOemF4R1NtUHRucENfeHRVSDdPdnNDZ0ZTcEFvZ1JQd1RCeU5nWExz?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -2248,6 +2298,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-09-25"
+},
+"cau tran hung dao|https://news.google.com/rss/articles/CBMiswFBVV95cUxOd25ZbHZISGduaVQxVllhdGZ2SVFiODVrTlBnZ1VfM1JOSzNqeUZsR09pZVlNZ3BUVFdfUml5cWJwb2NTUm50ZlBpdklwTFhzcTJlV3pmTmZXSVdLWV9faGswZWlyR2ExRHhEMW9lQWp0dDdYR0V6UW9iUmY4SXluUHVCLUFjb3l6V05JTmtETUpYT0RZbGpsQ3pfMm5NNmxRbVpKRzA2VEtQLWUwUm5xMW9SOA?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-09-14"
 },
 "cau tran hung dao|https://news.google.com/rss/articles/CBMitgFBVV95cUxON25VZHVQQTNNbm1IOWFQOVhtZU1GZmhoOWRBaDdRb3NDRGxWTmljaGlROTZmNjZrTmpYdjU1eHlfOHYxdkJqR3F1NjdwZVVuY3Q2RmhuVGlpcVBUMi15LVBDbzFGejZwXzJsaDllUEhDWkZ1eTJzSEJfWl9vLVNkdF9pcTZRSUhvbS10c1laQnZWbkVQaTIwd1JHbXZ5WjhMdHJYZUh6ZTVMYUtOWFdtRzlVa2VCQQ?oc=5": {
 "cach": "Gemini",
@@ -3074,6 +3129,11 @@
 "giu": 0,
 "ngay": "2026-11-26"
 },
+"duong 70|https://news.google.com/rss/articles/CBMixwFBVV95cUxQal83NDlzbTQ5TG1pVnV1SzVjQmExbDlaMVRfZWFvLW5LZDZBMW9CWkhELVFPSDBUOGtMVUlzT2wtUlA4dkxRb0xndmd3Sm1VdzVJQ085SXZ3VjZxcy0xLTdGbHZkS216UGx4MWlIWk5xdWhGRkJHcWY1UWM5U2RIMEx1QmNVM1B6M0QzOUJGbmZ3WjFia05rVDE4UUpwdUZ3eWFBc3NkanNvbDVoWjF0UkhHTThPRXQ5RU1YQjliWjcwdE9BSVpR?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-11-20"
+},
 "duong 70|https://news.google.com/rss/articles/CBMizAFBVV95cUxQUmF6MTl3YUN0Qmw3ZWdkdm9DQ2JLcERaLWUwUjh4aVQ0cXd3SkxMNHJXWURDVk9FOHA2cF9falRYRDJmaks0NXNUQURRSzN4VWkwOGd4czAwei16ZVBFTHFFRHNoazRZcTJWcG45Y1o4VzhSTE1CS3dWZ0Z2MFZ3dW1HSVJJaFNyaG01NEs0RnRXM0Q1ZmRKbDZ1aExpY0JRMFJGeTFHalI2YmVSY3ZjQWRfbFVwTmtoTnFPOHpwalB2eG52MTBsbFJLcVA?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -3558,6 +3618,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-11-24"
+},
+"duong sat lao cai - ha noi - hai phong|https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDRSWWxWM2RraTRDZUl5LWZWT1FOWm5tZExhcFU4WnBBS3BQaGlDa0xjODlScG1VZTVZcHpGRUUwTXlpWGNJMkVmSE1Wek1aaHJzcnl2dENYcWZpUzQySEo1eHFxUEY4REtNbm1ja2M5R3BneG1kYXpHVVBXMWo0ckRlOFhFdWNUS0RrYjFRcGhadkNBbTVCRGk2UEh4NlNO?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
 },
 "duong sat lao cai - ha noi - hai phong|https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVZjLTF2SGtBWWZzS0U5TENiYXRIQlctSU5qUHpWNWpqdW1rZkpJajZEemtwbjMwMnVJaDNzSmNpWVQzal9OTXVwZ2lIdGtHeFM2Y0cwdU45Q01QUjZYeEh3UWozR2hTTUpUWmFNaEptWGw0ckp2UkhWMF9Ja205ZlVzdzJHeTFWVHBMLUR1NFpvN3NqWW5tQkhDTl9UekFiVTc3OQ?oc=5": {
 "cach": "Gemini",
@@ -4664,6 +4729,11 @@
 "giu": 0,
 "ngay": "2026-11-17"
 },
+"duong vanh dai 1|https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmNPTVRMYURBaUVXSHFNY0lNR3dnUDFrVVZsemo1LXplSEZua1JleFZLQmctQnpad0ktTkdIbHJPS1FHXy03RmQzbkJYSjhLYTkzMlMzY2RERUtnYnJtekxFNEpaMERLdmVHOWFYd1JvckN6SkJOUmNpOU42VG5iNi03ZzBrZVRERE8tWU9tTTNfcmJ3RU9DUXFscDFIS0NpTG1TOWJ2ejR4LWltUXc?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-11-29"
+},
 "duong vanh dai 1|https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVNDNE9feWNvYUtOX2k1Ykhzb2kwUktuRG1vMjRtR1NsX2ZTcmpSbkpqeWctSVNpMEZ0dUxvZnJXZHRJSHRQR0VxcGdwQVoza2RSQ0hwWWhsbWk2bHBEOHN5cUU1UDluMG9lT0l5ZkdxNkNmbTNhSUU4b1k3a0NtYnU2QnB4MURWSjNXbS1ySFYyTFFSR2VaSzNjdHNxUERZM3pJV3duTUxvandya0E?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -4829,16 +4899,6 @@
 "giu": 1,
 "ngay": "2026-10-31"
 },
-"metro nhon - ga ha noi|https://news.google.com/rss/articles/CBMi0gFBVV95cUxPakhzcTJhYUNGVWE0em5tb01LRkhTNkVqT1hZSFdOMG4yOUtJM2JCdy1mN2haOEdtaDhhMXBiYkVjSVdzQWd2UEZlYjFSbTBzRmJ2R0luajhRaXlEU2xtcU9DNnlhVDJNUGU3LUVURFQwZXRwZVIwMzZkUUV1Z0ZscV80aG9Od3RDN3pFRV9NZlkyTGt4UTR4Z2xRQXd2dVFIR21GSy1UVkJTQ3lQdFN5NFBpdmdYT29oVUp1S0pfa2c0eUJGb3Q5NVlqZE5kNEg2eVE?oc=5": {
-"cach": "Gemini",
-"giu": 1,
-"ngay": "2026-08-09"
-},
-"metro nhon - ga ha noi|https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcDdmOUJwZkdhUFpVRmtGRDVrMzBxdFhiVEZ5YUd1NVp5QVBUdHFGaXV2V051TklRVERJMUtqNjFqT2hKX3hRbWNVRV8tTzJ2R250cUJnWEJaMnFnZVZCbThJTFJtbHdMYjdPMUVfbmVFN0pnXzMyODhSWXBmZw?oc=5": {
-"cach": "Gemini",
-"giu": 1,
-"ngay": "2026-08-09"
-},
 "metro nhon - ga ha noi|https://news.google.com/rss/articles/CBMigwJBVV95cUxNUHg5amNUX1h0M1RYaGhzTDZFNTgyRG5Vdy1WRlpqTUZDWUpxZTkxcUY2VlBCVjljNXQxOTR0NlQtOGk0UDBQdHVxdDVmOUQ1ZnljeFV0cElFWU4wanVhaTN4RkxyX0prcTJ1MWdiZVVIOGhUTHYyLXNTMGpMTEo3U0VTSmI3MGRSRVhBbjhSUE0zeTl0V2xVUE0tMHJuSjZxQTZBV2Z2aXMyTmphYXh2dnBrc0VyUldOekIzV3JpVWt4S0VCcWRWV2dVb1pBQTk4dU5fOVRBOUVBV1E0aGQtUUEwX0s0MGpCVE1IZTY4MXA5WXg2V25YNnBpb0o4UHZRaXNj?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -4878,11 +4938,6 @@
 "cach": "Gemini",
 "giu": 0,
 "ngay": "2026-10-22"
-},
-"metro nhon - ga ha noi|https://news.google.com/rss/articles/CBMimgFBVV95cUxQanlaSFNRRGFOU0VvU2FMTnRseEVENVVjQkVTdDZwRUNVLXZ3T1ZOYWlYd0JBWXNTQjcwTUJJdC03NjVUZjhuODY5UGZjbXh2eDBIOGNoME1UV3dzZmZOS01BZWdpdXdJR1RrOWdrUnFuM2FZdVdfNDFGUkI5ZzgyREVZNTMwcWFILTdLOV9pcVgxSFpLUHIzRkl3?oc=5": {
-"cach": "Gemini",
-"giu": 1,
-"ngay": "2026-08-09"
 },
 "metro nhon - ga ha noi|https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTFLcGtISVNTZ0tBeWZZV2FLdWxYMi1aSjNrbVBIdjF1b2xsN0wwdTR2bklkaXVIOWdfWlBORmNQbkdadm9pVXd6c1dneGJ0UGRGdENCSzZHRU9CVml5VUJnX0NnRjRBbDQwVUFCZi00VUt2Q3RIZ2FPTHZVWHo4bmV2Z21mQ3RxZGszSVR4T0thT0tsdTlJbEdYRFM?oc=5": {
 "cach": "Gemini",
@@ -5434,6 +5489,11 @@
 "giu": 0,
 "ngay": "2026-11-10"
 },
+"quoc lo 18|https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLU5hVU0zQ1h3Z0ZES0JVN1dfaGZDVmw5a0ttUTV1YnpHX3BKN25sMXh2b3czYllOWlZ1ZTZnQVFqQTdNSDJuZ3VkbzdRZEJpcDhiQzZkRHNvRHpaSzFkNVY2b0xCeFFabDItUVBSOHNrX3BQeHlXcnFsc2NuTGhhVk9MUW9WMksyWjFERDlEWjZuQUZqbkZYdmdURlZHcFJISmJBcVJrQVo?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-11-02"
+},
 "quoc lo 18|https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGQ4OWRJejRUOV96ZkR6ZEMtbXRIeW5lejVpLWlsT0dNLU9yZnFjSzNhVnZYbFBINjR6aVpvYVNTN19BYkF1eWZfSDBlOTBwOFBiNFRmMDdQOVFtX0RienRNaHlyZC1yclVPVWpOQ1pnUjZlRDB5Q1VNNXlVNkNPWTUtWjVGOTRmTjFIM3hSQi1vd19WU05iUjFWQ0IyRUpUY0EtcF9Zc0E?oc=5": {
 "cach": "quy tắc",
 "giu": 0,
@@ -5478,6 +5538,16 @@
 "cach": "quy tắc",
 "giu": 0,
 "ngay": "2026-10-05"
+},
+"quoc lo 18|https://news.google.com/rss/articles/CBMixAFBVV95cUxQODVaell4VWJ5REFDaGo1MjA3V1hheXY1MlZ2ZVZhTjRnNDFTb3h4YWg5b0NhUGNYcnRrSzJ4UEh1Snd3aTVqZjhxeEphbjdROFVYZ0gxUzJHUEdUdW14MC1mdjlKOW41VlhxQ3JmN1FITFVHWGloa0VveGFzMXRiMWJIaW5rNDFhcjBoeUZDSm5pdmhJWkZ1c2kxMURwLS1NTmtsTGVyREMyeXZUT0xuUmZmZEtSSVpDWHEzdkVfRjVWVUZU?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-10-28"
+},
+"quoc lo 18|https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVJkYzlZNDNfbTRNRnpncUpWQWtib1N4SHVkOHlHSVJlazFyM1VPTzk1TldPOUxiX0paY3FzaUM0b1BNVjFTSV9zd1Raa21ZYVprR0xZSkZPLUdpamtJNjc0QWFINDF3MEVBR0o5X0lacHR1VGFLcFVraG1TdTgzYnJOcWVRNGhYMHBBbWYyTVhFUE1SQlNoVmQySXpNQnplRmF5LWlEclJvQXF3bGZ6WlFyNVU1YU15dUUwb3htMkZHMGdYRUVj?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-12-06"
 },
 "quoc lo 18|https://news.google.com/rss/articles/CBMizwFBVV95cUxPQkpTdWJqNk5pd09mb2JmS2p1Y0E2UzB2NnpaeDNxODNybVFLREEtaml3dHpmVFlSQnFDTjIyc0tLMmg0eUFoRU5waDZSeThmazlZZUNOcW9ySDNDTjNYbUp0eDVhb1NMa19YT1ZMeTRHb0t5V1ZaZGdlS05WckNMOGJoU0I4UEtqaXFaZzFVdGVDRXlfYjJSeFJ2Z094dkItekhwb3dYX1N4NmpfaWstZjBETHhwQXRTbTFBdTlVbV9OTHVXM1RtSGVqQWJodGs?oc=5": {
 "cach": "Gemini",
@@ -5669,6 +5739,11 @@
 "giu": 1,
 "ngay": "2026-09-23"
 },
+"quoc lo 32|https://news.google.com/rss/articles/CBMisAFBVV95cUxPU2c3d3I2Q0JHT3Z0eFhKQlE5WGoyVHotRFlQa004NkotdjZvQVRUVzg2ZzZjN1UwUWFEeVVLY0tlRHRpX2g1Q0F0dG5XcDFfQWMzWVFncHU3NGRlaUdZVW9ScmFSR1A1UkhRRHBScFZ0NzAwVXBGMkZCMmJvX2dKQ0prbHIyNXhHOW9RTmJwRWllWExZMGlEamFkYV9uTVVYSGVJV0JvUnpfMEZ5YkpPQw?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "quoc lo 32|https://news.google.com/rss/articles/CBMisgFBVV95cUxPZElYTnZHazhrYWp4alhiSkdESkZjX1hjWnR6QVZpMWp5MGJ5T1JmT3RaZGQxUzZLT1hZbVVmTmV0bU1wN0laYVJDRDZmdS1OQS11NWxJNmJLdWlYRk1lNmFtSkZNZ0Fzcm10dEQ5RzhKbldWaEZnNWpaNzZoRWRzbWxibzMtZW9lRjRFUzRGWTM1cnBxNm93bFptQjY0STJmU2s5YjhtTWhhYkhxWGloRGln?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -5678,6 +5753,11 @@
 "cach": "quy tắc",
 "giu": 0,
 "ngay": "2026-09-17"
+},
+"quoc lo 32|https://news.google.com/rss/articles/CBMiswFBVV95cUxPZENOcjFiZ1J6QjA2elh0VXhxOVU0X2tZOGN5MVNRVS15WUp0SDNUcE5FSEJFWGUzTElySkpyTHlTYXJLU0JBTTc3aHRDSDZaVzB3RGJQQW92ZzliRklYQzBGR2lrcC15S29YajZ1M0dDTHltaUt1RnRjLXlQOUhiaG1xdHIydW81ckZOX09KdHU4eldsd3NfQWg4YzNKT3lpa3p4UnFKd3ctSXhDd2w0VVVmOA?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
 },
 "quoc lo 32|https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFJhU0pBWE1JT093b0wtUl84ZHR0TGQtdXUwTlpmLTFDUlp2dTRuOXVfNkJDc2RKMWV2TDJ1clNLQnZCVGMyYmtSLWl4QlB2UEhHeE9qOWNJc0dzaHBFX0JTU1pUdjEzZWVYcFBaOFFjc3F5VWplMzFIWGRLWVV1T2tTcTVGck5Wd3ZxenRMY1JmMzJBazFrSVNDNnpoVWMzb2FObHlGc1ZlTlIwNTVqMUpxTHdjUQ?oc=5": {
 "cach": "Gemini",
@@ -5769,6 +5849,11 @@
 "giu": 0,
 "ngay": "2026-11-23"
 },
+"quoc lo 5|https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMkRwZF94NDl6Z29ZLVd0Nk1GLUtqc0lLdXVhcUZWeVZlcGNwNXJ3aHBIaHNnbW9WeHBZWk1yQmlXQmZ5UjlCZ2Y5UjlXQWZDRWFaMGlqclJnWHRidzVKWUJZWjFBY2VEZVhxbUJuSlBJcmJUSUR4OHRqbkZjZw?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-09-24"
+},
 "quoc lo 5|https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmp0bUtaMDlMdnRYZG9jRzd2VlRZbzVzb1FTdnpyNVNmRFpwdUFWSHpWQUlCWmtQV1BRU0licjNTeGZrUHB3RzZWcjcwR3A4M2w4MjNiVzhZZzQ1RHhBb295X0tkMXdUX3VwV2VsSG9wcTNwVHhSeWp0SldlQlF1bw?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -5788,6 +5873,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-09-25"
+},
+"quoc lo 5|https://news.google.com/rss/articles/CBMihAJBVV95cUxQakh1ZXJuQkhpQTdKOVRURkZCektZbEZFNU05eWdEejdEYy1GYmZqVmFRbDVOY0J1bnVTaHZjY1lLNXdockRqQzZBY2JLZmVhUjY3YnJKQlc2SWlIX3RUdmdVSF9NSktsdDFaa0FVajZDS0JiZGpYVzRzeEYxbkFDYzQzcnBVbHBRNUY2c1hrbUhSYnNBVFBSOUtubkd4RlhVTUYydjFBOE9SZnV3Ujgxd082Tlh6bnBmeDh5d2l6aEhvV2NzOWN4bl8zdDJNV01uaEV5V2p0dUpxdVl3a1FUWkF0Z3I1M0trWTNiaGkwLWdOS1U4cWZYRmxVb1p5c1pwUkUzOA?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-10-05"
 },
 "quoc lo 5|https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWg5X2tTdW1OeC1jSEtDOXNpZ0JfdUtITXBFeUZtcjJHaGI5SE5LUk15bnd5b2g2alVpSURzZzhZRTZuVjVsQWkzcDBNVGlhVnUzbUJ4b1lMcWM2bkVBS3F6REFCSUp6VnYwRWdMTHcxaUZQMG1yU2Vrb1lKNEpvWWpBUmw5a0U?oc=5": {
 "cach": "quy tắc",
@@ -6044,6 +6134,11 @@
 "giu": 1,
 "ngay": "2026-09-23"
 },
+"quoc lo 6|https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGw1RXRyZ0o0dDhGUUZCbjdQRVR2YU44S2xUX1QzMldLMUk3TmpxSURuaGxubDBjSHJLMVRyOXJuOG9MWlBTZjNLNWVLa3pVTGR3WUVIeVQ1TG1tQ2V4Mnk5VnZ5ZkNSWTBaWGpHTENxc0kxYWhXWVFmUDAzOHd6NDhqVG0?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "quoc lo 6|https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlZaRzBlenRiQWh3YXg4WERFTlZZeFpPelNvYXpOMjBGYlhxSHd4VnFUeHZIWmZaU3p3aGNRVlBVTlA2UHJUMC1UWm5BREtaUXdvaG5oTDdvNVFxUkVCRmNoQ19UZS1LVFlPdzhodVRqQ1dHRTJuWmNKNW02bDhaWHBvU1BWdw?oc=5": {
 "cach": "quy tắc",
 "giu": 0,
@@ -6078,6 +6173,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-10-07"
+},
+"quoc lo 6|https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVI4dVhLeGtFWXhQQ3NXSVR1Tkl3ck1YcjVLWFZLcUNRY1lhcl9GN0dKZDZSVDI4N28tRDlOdXVjUTFIN21zaWU1dFBDNWxOcnZ2Z1dqUEtHaW9sdWZBYlJZM1hqY1kyYkE5Q0JwR25OZnh3d05GRTFZcmFZanNIdGkwYVBJT2EtV3dLOG40ZVZGZw?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-10-27"
 },
 "quoc lo 6|https://news.google.com/rss/articles/CBMikgJBVV95cUxOMHYzdC1aQTRaWHBOTmVYOEtIczk2S0lzX1h5UXJOTk1lYWRQZlc5cENJNlA2M1lxQVF3NjVWamx2RjY0eHhJSmRJVmFvZzc4cDI1V0RvWHJibGdUM1NQVEpwYWdQV0h4Uk9xZER2d2F2WVcwd0p4S016TEVtYTk3VmFpQnc0dVc2Q3E3YzVFYzlfTjJpcmdidkxTTV9OVWhVWHNITmFaM0xPNGoxOFVUNkF5TTVXeDBtUGRlLS1ranZQUmpVZkRPbEJreHdQdTlGUTFFbWNzSGUzQ3Jwd2RMcjRiRERCZmEwXzktbzJYMlN3R05TTm1oWk5EbkR4ZjVIWFF5dlVrUU1UV0lEOS1NMVNR?oc=5": {
 "cach": "Gemini",
@@ -6394,6 +6494,11 @@
 "giu": 1,
 "ngay": "2026-12-01"
 },
+"quoc lo 6|https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaTJNTTZNZXBEdHJlQjdfMGVWRF9ZdVkydl9CMExtWVJCOVRKWUMzX3htbTBLWnRRTFFOY0h0Qm9KOWI4Rk9vai03dDI0UE4ySHg0eF9aYVJ5T0tWbm5HNjM5OEZaczZKSWJHczlnTkhqRjNyRlpjZ3RLdWxMRHVBWnMteURUcVJEQVIxU2hRRTlPVUFXdWx6S3hhT1ctbENrcHZlTmxxRk44MlR5Y3RtaTJJSm05ZG9V?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-11-30"
+},
 "quoc lo 6|https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa01iU0hscVVZM3FLdWdZNjh1b1ZMcFhDUnFGQWt2cERLMXNuYU54SWwzRnh3QjkweXF1ZzhZX3BVV2FvT194ZXV4NFNsRVR1VmpIOFN0TF9NYVpfVnJmcXBDNGJtUndZVjNzeXlwTFBzSkp5R1FFRmY1RlVLbTV0MFJYUThuMkgyQjNpdm51LW9pWnBUaGl1bG9OSWQzTFQzOTdNd2g5QnhrNGRicElSSXVNUl9nc1Y2NXdR?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -6513,6 +6618,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-12-03"
+},
+"san bay gia binh|https://news.google.com/rss/articles/CBMif0FVX3lxTE8zemhERTdhOElyWFNMaktoRU9od1BNNDhIOWNrU2hJbGZLeHBRb1NYbnF3bks0QUVhb1g1NnhEaVlmeWRtWU9WUjNZd21LdzBtYUZyM2x3Z3ppaTBVTHk4VnhBZzVnZmYyM1Z6U1Fuck03dE94b2VYS2VwVGtPSUU?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
 },
 "san bay gia binh|https://news.google.com/rss/articles/CBMifEFVX3lxTE13OEVUY3lZSndnUHo3WFU3MnFqWGtSV3drM3FnVWQ3MEptNGlibXVmbkViWExMN0phRHJJVjItSWJRZTFHM0ZuMm5udzlELXNzMi0zNkFCUmNyY1FLSXBIWlJSZ1pZS2MwaDB2V1RYM0VfM2hrYnROdVJMNU0?oc=5": {
 "cach": "Gemini",
@@ -6649,6 +6759,11 @@
 "giu": 1,
 "ngay": "2026-11-24"
 },
+"san bay gia binh|https://news.google.com/rss/articles/CBMingFBVV95cUxOZUhkSEdzelhVN1RISGV3QjVHSUdSMEUtSThKbDR1WVJyTWx1VHJtNWdWRUpnX1JVTWJMSV91cmdocnB6TUpVRkstb215Q0E0ZnUta3c5Zng4ekxCMGdZZTBaSDd6YkYzU3JqbTlTTExwMDlCOGppUDQ3QUk1Qk43aGJvekw1dVRLanJBbUdhYmI5QzNaeDFKMERaeFNLZw?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "san bay gia binh|https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzRGaTJLMEdYV29LODdTY1VjUjdTTmxQak9fcFliaFlxTFRXQTE0dW1aMDNaeHEteGxoYkJWSUVTaHg1UTFSUEMtV3hONVhMR2ItZkRXS0VDTmRvVUt2cWFwSTFmZUNZTjRwWEh1T19sMHc0Z1p5VkZqbkxMdEZKNVdIYWhhSm8zYUxRenNfRkZVSS1GUFpwbFVNMzFHVm8?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -6714,6 +6829,16 @@
 "giu": 1,
 "ngay": "2026-11-09"
 },
+"san bay gia binh|https://news.google.com/rss/articles/CBMipAFBVV95cUxQTE15cXV5NmZnMkFsZnNnSk5Da1oyTFY0R0xqY1VWc0p0TlJiUlI0UUd3MHVqcTJRSVFJelAySnpyaXE4aGNQVE84YTVHdVpWcnB1M0VOYjZVUWxnb1RBNEJBNFBGd3JocDJ6cU5Va3kzR0t6Ym1iZl9ZUFRNTkh3dnNIRXpMMHhWMFpUblhCSDRucDhlX0NVUVhJN0dQenpvTUtIXw?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
+"san bay gia binh|https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzllUWJtcHpRUFBXcG1zN1ZiZXBENlhhVUdfdmlFQURtVjV4R096VmdjZHZjZzZsOUVVSHI3b1pxOW5jYU4xb2hkOWFlUXZtUlNtVmZrVS1URVREaUpRNjZ3blY2YUozdjlhTG94ekd2VWc5cHpTUWF6NVZJMDk0VDZydm5udGZIT3pxUWp6THFvTV9qelZxaEtmWEN6VkhHdEJWTm1B?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
+},
 "san bay gia binh|https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3duUjJzeFdZX0NUR0ZtMWpPc0ktcFE4MU5pU19PeVpVMXBZNFp4ak14M2VhZDc4UUtVTmNWQXJUOHdtVHBpVFE4SXBoTGNqR2gzdFVudk9oTDBNRTh2ckhJZjRpWTljcVhaNzBZc3F4ckpuSzhuaXFwRmJUX2F3TWwwX0dBU2Y2MHlCdEJmcWtWZlRZcG9TeTB4d1dQYmZxdDlUd3FVdw?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -6723,6 +6848,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-11-24"
+},
+"san bay gia binh|https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHRTam44aEViTkpJM1ZTbGpGOGxuT096NTRoMHdMU2pOekRWMktDaG5IdTBSZ3E5aThXeTVzMGdJUE0tVm5lYllQN04teUVCOER6MjdXZVVTU21FVVhLcFQweUxmUWw4UFFfeXd0QWtnc0hJNmhoeFBzZW1Ub0VDdXNLakpkaDAyemtJUEVkczU1eTRmY3dKdlNsUnZXcFdvaEFMdGN6WnM?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-12-02"
 },
 "san bay gia binh|https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFMzYkhUdV9NRDQ5WUVoYll3SXpkUS1pU3g2enVUU0dOcExvT2dJSmdGcVRWZW42TGhZc00tUEltWlgtdzdhc0c4WU1kOEwyZlB2MktHdERZOUhQWjAwMHBoWVNNaXZJTVVVYUVVUVlPV1NWYXNFZFI0cU1KOHdSdUVHWGQ4U003NzRRcHVZV1BiRTUxYkJZVDY1WlZFTnZhQ2l0djRiX2U?oc=5": {
 "cach": "Gemini",
@@ -6934,6 +7064,11 @@
 "giu": 1,
 "ngay": "2026-08-22"
 },
+"san bay gia binh|https://news.google.com/rss/articles/CBMivgFBVV95cUxPLU5NejdxRlY3QlNYc2FsQXJCNkpCSjhEQ2NRTlhRU0dPYWdjWEdLR3d0bm9sS1o4V1U2ZU5jNWd5U2RyZU9VUmdnV3NKbHN5aGdqZTZxWDdXejZyY2x0MXFianIyY0s2MnNEY2gyTHVreDlqMjRRaTBkb0xrakhDRFZwQzJEaTU1cTlXMi1QX0dQQl9UMGhiNWI5TjZlcEc4eEFWQU9qRXpCMEc2ZlFHaUJSYTN3S294SWNpTGJn?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-12-03"
+},
 "san bay gia binh|https://news.google.com/rss/articles/CBMivgFBVV95cUxPUGNJZzUxQ3EwYkVQcldzenlhYm5MS0YwR1hkSGpDTUl4Vl90aEJaci1iOGNqbVAtSm9fc3AwbldvMXFjRGpFc3AydE5BSDVUTTVRZlpVSkxuRVJzT0Y2Ni1aamI2R2MyU3IwbWRJaWlrSTNBMGFFSzJZUnNaNmNPYnFqRHQ5N2tMVlc3QmxkMnBTeDVLdmRaR0xIdzdETXpXckZVYmZacU94VFgxamtTeDhtNlR1MUVWc1dlSXpR?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -7144,6 +7279,11 @@
 "giu": 0,
 "ngay": "2026-10-12"
 },
+"san bay noi bai|https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2FvVVBLNi1wY0tqc1dMR2N3cEJ1QVVXdjhPVjNGWkt5VnlEQ0Y3Wi1Tblo2WkZBSkVzWnkwZnR3bTJYaE5pNEwxZzRaNlNZbXhidE1HMTJtYVlnQnFxbmhMRHlkS0I4SmtsczVmTU5KSUVQcEZEa3JNYTVjN2Q4TC1BckdnX2JzcXc?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-11-24"
+},
 "san bay noi bai|https://news.google.com/rss/articles/CBMiigJBVV95cUxOTzc2bDZpeTFlcW5DeTZFX3psVW5oN2FKRS16eUk0dmMxSW5YalNreVk3c3BFZDhlMGZMV3ZVS2x5aXJtZ2pNd2ZWOU1UQklhLVh2bGdSYl95bFBtN1Z1aEpyYTVTUk5RcHRaRHowZkZNeU1pS3RsYXBjRFNSOFZWcnprZ1pOUzhuVmN0SWFZYnVrVHFGYWF5Ulo3X1phX1Bua2ZTUUt0eHJid3hIT0NPcFJiek51VWtscGFoSlJHRDlUTzJfakdJVm9McW5rLTU0MmtqNlZYWW83ZUNnUDd6QmVMeWt4VVZiU0VmN05uOWpMdUdsZmJ2em1wbFBKWmFQZmZnT3FTOFJ3dw?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -7178,6 +7318,11 @@
 "cach": "Gemini",
 "giu": 0,
 "ngay": "2026-11-25"
+},
+"san bay noi bai|https://news.google.com/rss/articles/CBMikAFBVV95cUxNaC1mbVFqRW9mai0xNlJQeGYxUXByWGRIWVZsXzlfNVR6RWxZb002YnBaNVJMakFCX0MxOWFmeDV5Q0tUSkVPVUI5eFFQYU85bnMzRFN4azgzdUotTWwtZjlTQnR1LTczc3AwcFo2MTJScWQyMU9ZSXRzV2h3Rldhd3dCQ2pWUGRSNHY0LV96dXM?oc=5": {
+"cach": "quy tắc",
+"giu": 0,
+"ngay": "2026-11-28"
 },
 "san bay noi bai|https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXRLMGRzSGM0SjdxMmFsSWhuOHZkV0dmamJhNGxTZkZFdVVkQ3JBa1Q1Y2tWZ3QyVXk5WnRRUUg2OUZmS0Z6SXdGeHl0WFV1YnVMcWZRZlpfN2pxd1BhaEt5LTcyQmZMRzJSM29fY1N4NzZNTHlrTUthNmgwMmdzM0p1ZDVmZml1aTRCTnRIbTVFQQ?oc=5": {
 "cach": "Gemini",
@@ -7359,6 +7504,11 @@
 "giu": 0,
 "ngay": "2026-11-11"
 },
+"san bay noi bai|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVlFbGRWa0hZckJjRlhYbTBKZE1BZ2FzN0VjZ1pwMDA4ZUhnTmxtYW9IeHotZU1oNEpzdWNpYkpaZ0NHdDJIbXVZZGJsS29pVjR4WTJjSVQ0dEtWX0NacWFWclgxUC1NUG56QzZndUlOM2IxTEdINGFFcnJUME45U0RmTDhHLXFDU0NtYmVmV3NiR0ZiQnFIVWRUNXYtdXYyRE5TOEtBM0J0R3M?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-12-07"
+},
 "san bay noi bai|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t4WmIyd1lJMFlZQnZfdWNTb0FYcjZFd3dpUkxnLW43aDZFVjZhSDhLc1R2dXNfbjBxd2ZFUVM0WXFjbGxOSVFON1Rid0hrZGRjUGRPdGp3V2c0R0FKX0VGV2FhT0FPR08ta3BWc1dYMXRqOXJpUlpEX1Q2SEZCWnE3S1V1UWViRWlOblNUbldmODI3QnRRUTQ1SlFmQXp2TTh0NERYNXlCbWc?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -7498,6 +7648,11 @@
 "cach": "Gemini",
 "giu": 0,
 "ngay": "2026-12-01"
+},
+"san bay noi bai|https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2lmSjBkUk5ZZXpSWElkdlFuUXYyblg3OTFBcnJsLWs2SW5pV2hxSURfN1pSX3lIbmxpZzgyWHlxX1BCQ3AzNEVpY3RXMXY4MmdhelZOdlNqaEoyR2stc2FZc1VxeWptRkQtNHk2aFl2WnJCckZuWGRqU2xJbHN3RkZqOTFEalJaaEowRmlBTjc1N1lPVFYyT0RQSFgtOWYzWHE1b2xNYjdyaFZ5R3ZzcnFZcjllcUE?oc=5": {
+"cach": "Gemini",
+"giu": 0,
+"ngay": "2026-12-03"
 },
 "san bay noi bai|https://news.google.com/rss/articles/CBMitwFBVV95cUxQdloyN3FxMlUyS1VhNHdPRzZCNWlab3dTMEthd1oxNUh1MWV6SEZlb1F1alJRTjVxa1Rha0d2d2djRWI1U1pCcFNCQlNnX3Fob1BybDB1Y21TcDFvMVBuUXV5YU01eFFDa2p2LXd6dWJOdDNHLTkwdVBJaDhuUUswUTRYVkJoYUtJMjhCRWFERms1UDV2UGp6ZDRwWC11Tld4REcxT0RobDZ3ZHNLTDV5bmt6US1DNjg?oc=5": {
 "cach": "quy tắc",
@@ -7734,6 +7889,11 @@
 "giu": 1,
 "ngay": "2026-09-29"
 },
+"truc tay thang long|https://news.google.com/rss/articles/CBMizAFBVV95cUxQVW1Dek5sUDd5R2NkVXlKXzZQaWU2T1dZY0dMUGE4eHpCLWp4YmtwVENhc1pBUzFCNkIxZWNjaXE2Z2FFc0tZbFBEQVZJcFFrLWk3YWI0S0VWSHhiSUF3Q2hvWGZwVHJ6RmluUXh1bmpsaHpoV1Y5NFRtbHlibzFjMkpVdVVmZnhmcHRUejNmbG1BZnhkV3U1ZFVuVVhUQkFDN0g4T3RzVDIzNkwwT0J0WTNZVmtkenM3ZnFEWExEeTJXTU0wSXo3WWo1ZEo?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-08-31"
+},
 "tuyen duong sat do thi so 3|https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmU5eHdxN0xnMmVUVklrSmF5MTVhdXBYamRNSWxRLVdvM3Bld3FIcEFGWjUxMVVvN1lrRld1Mk80V0dVS3U4MHJJM0dyNHpKOUtMRVhESmRsTnktbWRXN3h4T1VBWmp0YW5sNUt2eE0tbklKVy1Gd3RBX19hYUg1dXdiRDEzWl9oSE53YXM3VE81MEZ2c1g0Wl9jUGk?oc=5": {
 "cach": "Gemini",
 "giu": 0,
@@ -7788,6 +7948,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-11-06"
+},
+"vanh dai 2.5|https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFpRT1lCZFNfZG82QVdBczI2cEF5cUdJZFB2MGduZEluRUpPbzBFeUllRzVUTWMzS2l2Vll1TzZSdmRaVTlGandhQ1AtcVBETmdsN2dVNlV3WDhwQzZjbmRFOTl6U1lMSGk1bXRoU0pOaGxmRjhIY1I5ZnJVVWhWMGtqQ3hOd0tEZWh2MHNub0Vnc2lyZW85ZlpFVW00M1JhSHJPeGxndUpiSVF4dGxmeEFWQ0RvOTRfUXM3M3Q1R3hPMVFyZ2l3MTl1c1dVRHBYeVpwQ1ln?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-05"
 },
 "vanh dai 2.5|https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWhMeGNqaG9rYzM1U3BZMG9TWVRfY1NESWZBeWQtSzQtOHJlLUYwS18xN25oSVZoMFlJbFpTWUZQUmlHZ21rWnhIRlNZZEg3NEluRGxidmFHMmJDNUx4M3FzZGNFOTRaS2pxbzlyZnNSYklHWThDejQ1WENqMldyZ1F5NF9TX3ZzYjVOTDI0LV8tNUh3ZExPZEhTS1hSbGJTbzJKa0lmZ3VhSzF2eVEzMUFQYWdUdUsza21DSTBpZXN5WDlQQmE2SkRNNTNiVkpmcm9OMlNsY3QxY01wRnctS091UWtXcVU?oc=5": {
 "cach": "Gemini",
@@ -7988,6 +8153,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-12-04"
+},
+"vanh dai 2.5|https://news.google.com/rss/articles/CBMipgFBVV95cUxOQW5lU2dPOXBaamxYS2V3ZUU5UzdNaUg3MzNiN1Fxc1RuQURxcklLYTFYM3Q4VXVfdlJncUJTeW9ESjV2N1g1Z05YajM5MzBaWHdUNEM0SkdKTjNjTjlfOWtmUkNCSlFCVXE4OHkza3RfVVZzYm5vbjVtY0RnRzhLeVhveU5HTHEtZ1VSeDV1WDlkS3ZQdXdUNFZwN016NVpoOXZ5aEZ3?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-08"
 },
 "vanh dai 2.5|https://news.google.com/rss/articles/CBMipgFBVV95cUxOUmNlbkVSZmVzZUNySlhKdTNiV3NuUkUxUEw4MWlfeGc4N2NKVGVPNkdQakM3cVVFeF9xay1rM3hETDE2a2xpODA3eDJpN1M2MDV0UGJ1dzJxeHh2ZmFkTWxZZGZzZUlZS1FQTUtuYW12V3FPYmR6YzFDdTdxMXVBa1E4M2VycllSdk5SQWJjd1hUblByTVBKOGE2X3JfdFc2dWFSU0d3?oc=5": {
 "cach": "Gemini",
@@ -8509,6 +8679,11 @@
 "giu": 1,
 "ngay": "2026-12-05"
 },
+"vanh dai 3.5|https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1l4MnRGXzFza0dwem1IME1lOFZUWkVhaXRJSHVVMnEweHg5NWw3YXlFTUxhN2JidXRyTWF6aXRmVmo4alZURW1CYWtTS011bGw3REpIX0R2N2NrWlVQZGNMeWVzLXhlSzk0MUV6UUprcnVxZlF3Vm5BZHY3aVczRkJXM3BhR3JfY1YxVVgwTU02aDRic21LMFNhVEx3c0JwVWxjcVo2R0VlaU00NC1vQV9NcXE?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-01"
+},
 "vanh dai 3.5|https://news.google.com/rss/articles/CBMitAFBVV95cUxNc1otckgyZUltTXBoN1lxRkZPYmxnWS05TFVTV3dneHlMcXU0RTNZRG01TnpUSE12dDFmQUlJRGwwV2hyVmlFSENTeFU5LU5hQkVucmVSbzNUWlUwb3pYMlRMMGJRbUcyZXROZzVYamlEcktSVE5kdXVCVDNTVlZaa0wzOUtxOGVubjFOVVhQUGxHUWFxQ1Y5bE5xemRRejEzR253NWxIVFI3YlJKYzJCd1NjejU?oc=5": {
 "cach": "Gemini",
 "giu": 1,
@@ -8618,6 +8793,11 @@
 "cach": "Gemini",
 "giu": 1,
 "ngay": "2026-11-22"
+},
+"vanh dai 3.5|https://news.google.com/rss/articles/CBMiygFBVV95cUxONzk1M20zOTNhSEVZaHY4cDFIOU9pT0RXd2xJQW9iWlNsREdueEt0SGVNRl9NeVZhQmkzUllkbjY2NUdva3JlcVNfclEtTDJRS0pLdU0tVm44eFE5bngzNHpybmxUdEFIc2tadXE1ZGY3MTZSREEwUWVVRGFUNDA4VUpEYnV0ZHFDYnhYRUtub2Y4YVdCRVJMNFZYVzVUNjJqVDRON3pQNl85SEFkc2MxYlFtNEU0eWxid2cwSDVsRnRYZTdIZ0RCTEJn?oc=5": {
+"cach": "Gemini",
+"giu": 1,
+"ngay": "2026-12-07"
 },
 "vanh dai 3.5|https://news.google.com/rss/articles/CBMiygFBVV95cUxORk53d3Ruci1wQmVBZVlWMGJJc0dKTlhGZTNmcno1TmRMMlMyc0tGUUpIT0pzUGxxQzNfbVNCZnJGT3kyQ1BXQlRKSTlkckdKMDdZekxNN25uNlBGWlRNT3ZfSzZQQV95cTlpVmZMZDlsZlV4ajFadksyZFRQWnIwQXZDU3dDb0kyTU9vTmRVVTl6WnhUZnBpM2hpcnlpYjdSRkpaNGNoSEVzcnRHdWJsYmZoaXVXZUw3VWQweFNyOWpMejJqTUJSTmdB?oc=5": {
 "cach": "Gemini",
