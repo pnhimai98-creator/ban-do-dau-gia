@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-19T02:36:51Z",
+ "cap_nhat": "2026-12-20T02:20:16Z",
  "muc": {
   "Cầu Trần Hưng Đạo": {
    "tu_khoa": [
@@ -555,6 +555,13 @@
      "ngay": "2026-12-19"
     },
     {
+     "tieu_de": "Đường Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng đang hoàn thiện những hạng mục cuối",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUluVzlkLVM3cEgybUlhT1BzUENRSjJpSC1jdURuM2c2MERuUG04VFI3WXA5R0hmOHNZUm5ld2RGZm00dEZEMUMxVThtNDVBc01PTE9rYThWTVpPVXBTMWE4VktFcjVGUVRfSkJFZU5HbDhhWXg2U3R0Mk5CcWZJSkM0Z0FSNDJQeDk5Y0UyVVZjRTdFemNYMkhsM003ak5vR0R4V0Vla2ZzdTRRZGNZelB6dEFxTGpY?oc=5",
+     "nguon": "Báo Dân Việt",
+     "web": "https://danviet.vn",
+     "ngay": "2026-12-19"
+    },
+    {
      "tieu_de": "Vành đai 2,5 đoạn Nguyễn Trãi - Đầm Hồng vẫn thi công dang dở",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHN3eTFTcTFNakEyS1NOUHJMNjhydW95Ti1WenlESFNOR2w3WTRacjJMNEJzWlV6b0trNTV5QllDNnlDcnR2bXJhc2lVNjhvTXZQY1FHN3lFcElKTWdwS2M1TVIxTWhpT0pfX05XN1V3OXI1S25IZGlMQXM1bG8tdFZMRUdXd2x2N04teEtxYVdiZTlPb2FZSzdYeXIwUQ?oc=5",
      "nguon": "Laodong.vn",
@@ -594,13 +601,6 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVJ3Sl9lNHRnaGV3RWw2RUlyVUh3ZmV2NkV3MDJ1OXA2eTZabzQzMXppVF95WUtLTHZQRkRrcGgtZjh3YU9DeE9DZDhTdlM2d2p2bklUcWtZZldMMTAtZWtxVlB1VzNPbTR2QmQ0eTRpMFU0c25LQU5LTU5iVWpsZFBrc0NIbGo1VlVrNVVDYmhDSEFPVDlDT0h1WXZXM0x5ZFJj?oc=5",
      "nguon": "Báo Đại Đoàn Kết",
      "web": "https://daidoanket.vn",
-     "ngay": "2026-12-16"
-    },
-    {
-     "tieu_de": "Đường Vành đai 2.5 đoạn Ngụy Như Kon Tum - Nguyễn Trãi rộng 40m đã thảm nhựa, tăng tốc thi công để thông xe cuối năm nay",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcHdudExiV2p6bEhEdzRsVmpyYTA2dVpCSWJRNUprdHJVS3ZUX1dTaHQ1QmxHNnJGcDBTN1JZTjBTMU9ORzAwb3pHcXZsYXZpTEhPRzh6MFRrU29MUVBVQVg4aU1mcUszSkFpWU9LV0hzQlktYjc1RkhnRzV5cU9Gc3J3VkItN1JDdGFFczlvYnlKSlV0aExfNDFZTUNIWkdpUUFBRk9lZDl4NTJQRWpRdV9UWG9JX3lrZWlrTlFibmZnSmtvUHJVeHJ0MGM2ME13N0h5UVRwV2VHYk9MdnpydTBWNTE?oc=5",
-     "nguon": "Báo Dân Việt",
-     "web": "https://danviet.vn",
      "ngay": "2026-12-16"
     }
    ],
@@ -1276,6 +1276,13 @@
    ],
    "tin": [
     {
+     "tieu_de": "Cao tốc Hà Nội - Hải Phòng lùi thời điểm tăng phí",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHZjd3lORkY1VXZuSXNZckFyX1BFdHN5RlpvUEZqanhidDhCanJObXdyNkVtLTNQUU94d0lsQmp1WFctYlhQalE5azZ3bFRmTDJCRk1FanJ3QmJlOHVNM3ZKTFdqdUkxQ0RGZnZaZ0lBdmlWMDZ5UDRyTHRMVDh2STBFbEpLVUFQdk1QTERBT3kwdG1VaG1MNg?oc=5",
+     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
+     "web": "https://hanoionline.vn",
+     "ngay": "2026-12-19"
+    },
+    {
      "tieu_de": "Giãn lộ trình tăng phí cao tốc Hà Nội - Hải Phòng: Doanh nghiệp vận tải thêm \"khoảng thở\"",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVJGVVlnYXNrMzVtVXpOUl81aTFKcXdnVnRCTGJiSlpuaXlqTi1KcktPOWRnaUE5aVFNNU05WU9fVUcyNGt6S2xLeFYwZmtvbEtFMUpBU3o1Tk1BcWhnVERRN2h6TnItMjhEeFk2cDF4eElBamV4d0hOLVl3RUFzbGljaUxCSDNsSVZ6Ymw0aHJ6SHBRbEtFNkRkZkdnOVhaOWRLWE9lRHZiRWhLZkxzTE1zWGU3bE5SblNndVpmeFlWZmQxZW9R?oc=5",
      "nguon": "Tạp chí Diễn đàn Doanh nghiệp",
@@ -1323,13 +1330,6 @@
      "nguon": "Vietnam.vn",
      "web": "https://www.vietnam.vn",
      "ngay": "2026-12-16"
-    },
-    {
-     "tieu_de": "Lý do lùi tăng phí cao tốc Hà Nội - Hải Phòng",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONmEycU1sV3NJc3Fac3p2Z29hUDE5eHBreTNITHNURjR1TmZDaGlmV1hiUF9zaXJqbXE0eW1sQ04tVWFPaTJ0RXo3LURhNHhpU3NFT0hmOHQ4MURZT0MtazRPaXNrWGYzZUZqOWsycGZ5OFZldGhTcjdkOThVT2xBSGlDUHd1WVk?oc=5",
-     "nguon": "Báo Tiền Phong",
-     "web": "https://tienphong.vn",
-     "ngay": "2026-12-15"
     }
    ],
    "trang_thai": "theo_doi",
@@ -4260,10 +4260,10 @@
    "tin": [
     {
      "tieu_de": "Bắc Ninh: Đầu tư khẩn cấp 16.376 tỷ đồng làm đường kết nối sân bay Gia Bình với Hà Nội",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSm85T0oyS1IxbVBNWmdVS2U5Z2VjdEthdWk2c213Q2VFeE5RaEI3VHFibDk0NjdhVndBbjNlU2VEWlZrVFpRWWtEU3Z0TWdhRHlBMXFzX3JDWUNaME9kZFdDaFNneTBQblJ0OUUwZWotZ0I4emYtOU1NR19VSUFrQy1YWE13dHlyVHl2cUh2OXlQTEFPTy1yOGZGUlh6ejI1TmdhNFc5SEphQ0EtQ3lvUThSUDhEY2R2QWtBVHR3SEZQczZJVElHREhjcDc?oc=5",
-     "nguon": "Thuonghieucongluan.com.vn",
-     "web": "https://thuonghieucongluan.com.vn",
-     "ngay": "2026-12-17"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcG9rVW1jTTZHLXhiUjNKc05ISjcxYW1rOUFGM2lBZUozMkZSWG1RVmtQYWZfYlQ5a1BGcmt4em5IOVRwWEhPb1MwNVZOZUFPY1drTkdvTWpZUFZ6a250VnN4Zk5zOWtWa3M2QTZVd0wxT1NPTFItZGF5WWF3UTM1R1VLb0d4TWlLSXVmeVpfX0d6MTFOUy1LNm9kLWZnV2ppVXFUdlFkaHZSZE0zNGh3RGxzVEpRR3VXOGFQaWhTamNsYVRJ?oc=5",
+     "nguon": "Báo Bắc Ninh",
+     "web": "https://baobacninhtv.vn",
+     "ngay": "2026-12-19"
     },
     {
      "tieu_de": "Dự án đường kết nối sân bay Gia Bình với Hà Nội: Sản lượng thi công đạt hơn 2.159 tỷ đồng",
