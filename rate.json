@@ -1,12 +1,12 @@
 {
-  "usd_vnd": 25870.0,
+  "usd_vnd": 25920.0,
   "type": "transfer",
-  "buy": 25840.0,
-  "transfer": 25870.0,
-  "sell": 26250.0,
-  "bank_time": "12/20/2026 5:08:23 PM",
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20T17:09:12+07:00",
+  "buy": 25890.0,
+  "transfer": 25920.0,
+  "sell": 26300.0,
+  "bank_time": "12/21/2026 2:11:11 PM",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T14:22:18+07:00",
   "source": "Vietcombank",
   "source_url": "https://portal.vietcombank.com.vn/UserControls/TVPortal.TyGia/pXML.aspx"
 }
