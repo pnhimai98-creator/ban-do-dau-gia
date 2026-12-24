@@ -4,9 +4,9 @@
   "buy": 25740.0,
   "transfer": 25770.0,
   "sell": 26150.0,
-  "bank_time": "12/24/2026 2:27:34 PM",
+  "bank_time": "12/24/2026 6:20:10 PM",
   "date": "2026-12-24",
-  "fetched_at": "2026-12-24T14:30:00+07:00",
+  "fetched_at": "2026-12-24T18:29:07+07:00",
   "source": "Vietcombank",
   "source_url": "https://portal.vietcombank.com.vn/UserControls/TVPortal.TyGia/pXML.aspx"
 }
