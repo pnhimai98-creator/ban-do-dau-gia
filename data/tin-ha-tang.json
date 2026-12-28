@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-27T02:50:32Z",
+ "cap_nhat": "2026-12-28T03:15:46Z",
  "muc": {
   "Cầu Trần Hưng Đạo": {
    "tu_khoa": [
@@ -72,6 +72,20 @@
    ],
    "tin": [
     {
+     "tieu_de": "Cầu Tứ Liên bắt đầu đúc dầm nút giao Nghi Tàm sau hơn một năm khởi công",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDY5VGdPNDlCU2FFdENpV3dQYW4yaEU2aXJvb0k5ZDdNeHpnVHBoVlRSZXlGak9XMnl3OGd1RHAtaUhUUkViQnhZbVhnMVdLa3pqanljX0diM1E3ekJDdVQ3TkQ4SFVfZzFXeEhxYjRreWdmajI3OXo2ZWNKVFgwZ3JFZHNOX1pRZWVGTzRqRk9qdmxkRHVBNUlsT0tsLUhjSEZMSmdoY2pkVW9KemJ0X3hyY3Q?oc=5",
+     "nguon": "Việt Nam Mới",
+     "web": "https://vietnammoi.vn",
+     "ngay": "2026-12-28"
+    },
+    {
+     "tieu_de": "Cầu Tứ Liên hoàn thành 84 cọc khoan nhồi",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGhkaUJDSVFJeF9Cc29SbWliWUt5WThpdk1CWVYtLU1Wa19xYmt6RVc4RzNNZldySm1MS0lvMG5MeHkwZl94b2pQRHRhS3ZPUDMyVHJZbEpRV2pOLXJyUllBZXpzTEt4MU44VVp6QVB0blp1eFhPV1JkeEdHYjdIWU5EYXNscEk2RDBSLUlB?oc=5",
+     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
+     "web": "https://hanoionline.vn",
+     "ngay": "2026-12-27"
+    },
+    {
      "tieu_de": "Cầu Tứ Liên dần thành hình, hai trụ tháp khổng lồ nổi bật giữa sông Hồng",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUzBnMDJueG54WTR3N2RLYzE4Q1l2YlFoLUU3Unl3NjQ1NkhPQmI5NENoR1NhVGFsTnJQUU5fZ2tFQzl1NFRhbkFLMzBDYlhqQmtNczAzU2tLUWRsd3ZSU3NsZVZTVzZxaEVuYWpNaExWeHpacTl5VkdzMnJrSno4YkVMb0dpa3hGZ2ZjYjVncF9WMFoxeEpqbHM5T2FXUF9Gb0swSUVPLURSbTIxTEo3blFPRWJPVkF0R2xTbF95b0l6cHFNYkVyZWFB?oc=5",
      "nguon": "Tin tức 24h",
@@ -111,20 +125,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOG1NUmtDZVhUbFNPNnlGT2FBbi1Zb1lfVE81TWRBNXZRclJYQktEMHhuaU9Ja1JUTnQxX2czWnJyTzlFYTB0clV2OVRxdm5CRFh4VGJzOTN0Tng4QnRBT2JobVgyREFrNjlDUF90aEpWajBueWR2OW14MlVETU9hRUVUcW0xMDhXdWtta0pjOHFMTzVWWkdTQ3kwYkNicHhvWkFfcnFXazl0dw?oc=5",
      "nguon": "Báo Dân trí",
      "web": "https://dantri.com.vn",
-     "ngay": "2026-12-15"
-    },
-    {
-     "tieu_de": "Trực tiếp kiểm tra siêu cầu Tứ Liên hơn 20.000 tỷ, Bí thư Thành ủy Hà Nội yêu cầu tăng tốc thi công",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDNqT1J1U0NzLVRDXzFlRjFqQlJvUFBVTm5OX2RjR2xXeXdaRFFXUzl6NFY3VXU3Wk1XOS1qV2p1UWVXem1YbW9OM1VoUlRjOGt6TnM5WUxhalZLX3kyQ1BkYWFaQUVpUmZkdnFQekpWUzJJZlZ3akx3RHoyejVCQkthdE93bEhhNDNwYXVtN0hpalRuZlBpc0NzRFlheEVQRnFKQXllb3JfWWRsNjliVjZGU0k0c2VuQWFwcGJJaTBZTC1FWVlieTUyOGhTMEE?oc=5",
-     "nguon": "Người Quan Sát",
-     "web": "https://nguoiquansat.vn",
-     "ngay": "2026-12-15"
-    },
-    {
-     "tieu_de": "Bí thư Hà Nội yêu cầu đẩy nhanh tiến độ cầu Tứ Liên, đường trục Tây Thăng Long",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDZFWUwtLS12ekZtMi1IalZ1QnB1c09SejdDSU4tODducVlNSlpoTkFlaFNLWVUwZGsyVjlKaU1uaEVabnpfYzFTbVlJSklpRnlOdDRVTGRsamlvVUxtLV84U1ZTTlREZE5zUGthSkpxeUJseHJXSnlBTXowQWNDbHFhSU5LMXpkYy1WRkloTzA0ZnFSNmN2Vnk3VUVnYko0U2F4c3JRTVMzT1I3ZVRlTVhER19peF9TcVE?oc=5",
-     "nguon": "Pháp Luật Plus",
-     "web": "https://phapluatplus.baophapluat.vn",
      "ngay": "2026-12-15"
     }
    ],
@@ -437,6 +437,13 @@
      "ngay": "2026-12-16"
     },
     {
+     "tieu_de": "Cận cảnh nút giao Vành đai 4 - Đại lộ Thăng Long dần hình thành",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDVRV2FOZVd0UjFJbzViLUh5SVc1Wkx3VFlLUTNYc05lUTBTa3VWNlBaS2JYaTJDdnJwUFh3TVBFYkdZWkY4bWgxY0ljRlFDajZhbWprd2FGbVpfdTRiNUNwd3ZWRnBfbVB6eDN1UEZCQUhpS2NETVBYQVBoeXhiSDdZTjI2ekQ3YjlZakt4eHRkTXR3VHhJTDZB?oc=5",
+     "nguon": "Báo Hànộimới",
+     "web": "https://hanoimoi.vn",
+     "ngay": "2026-12-15"
+    },
+    {
      "tieu_de": "Dự án Vành đai 4 - Vùng Thủ đô đối mặt sức ép chậm tiến độ và bài toán đội vốn",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3VKR2RZQVM5djgwYmJVYkdpbGdwNERvN1k1Y1FPeFQ4dkZDSzBQX19qMG9DVnZTdmVoeDRIcHVfUE1RaEQycjNqcDJyTHhrUV9fY0dqR0djS3B1UHdVN3Q0NWlMVWxxTFRId0JlemxYT3hUQzdfYk1hQjRTOFd0Mkx2YzI1M0lwMUxlV19Xa0diSlJ3bjlnLVlMZjFzX3RaYUVGT1pzaVBTYi1BV2c?oc=5",
      "nguon": "Cổng thông tin đài tiếng nói Việt Nam",
@@ -463,13 +470,6 @@
      "nguon": "Báo Xây dựng",
      "web": "https://baoxaydung.vn",
      "ngay": "2026-12-08"
-    },
-    {
-     "tieu_de": "Tăng tốc thi công đường Vành đai 4 đoạn phía Bắc Hà Nội",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDcxNXFkdXB1U0d4VXotSVAzbDIxbnZNNUVXb0tERU5NYy1pQVA4WEhuT09XQS1fLVB2SkZYbmdjeU9aM3ZQenV1ZkstRTVSMFNlLUgtTDMyM0RSX0hjVGN0YnVuaVlHLW1tLWdSam5ob2xRS052Ti1NSWlGTVZiN05uWHFyOFA2R1Z6Q1psQnlHUQ?oc=5",
-     "nguon": "Báo Hànộimới",
-     "web": "https://hanoimoi.vn",
-     "ngay": "2026-12-07"
     }
    ],
    "trang_thai": "theo_doi",
@@ -945,6 +945,13 @@
    ],
    "tin": [
     {
+     "tieu_de": "Công trường mở rộng Quốc lộ 6 hơn 9.590 tỉ đồng qua Hà Nội, tiến độ thi công ra sao?",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQklUbVl0aENjd29mSVE0TnlETUNMYUhHNXI1MGlmTE0yMUw5MXZ2RzdnNk9wal8tSlN3RkR5TlB5RmNrMTNNNDIyNEVReEhsZU1wS1R2enBkVFlIRU1pcXNtNGJxRk83dmV3bnBnZGpQWEowamRnR3p1Y2RSaUktblJHeDVvSl9PbVNZcmtFVkNuUGx1WFRidjM2ZzFyeVRna09zRGlNRnRzbzFiYXA0T2lUT1Q0SEdXY1UwSlB3?oc=5",
+     "nguon": "CafeF",
+     "web": "https://cafef.vn",
+     "ngay": "2026-12-27"
+    },
+    {
      "tieu_de": "Phó Bí thư Thường trực Thành ủy Hà Nội kiểm tra tiến độ dự án cao tốc Đại lộ Thăng Long và nâng cấp Quốc lộ 6",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGF0T1hObmR5ejJEZk11ZVJKQXE5ZGo4bk1XaU1aTDdseTdIOWNhaHdNbjFSTWlaRUkyakFXN1lMdEFrT2N3Z0VpaFBFbUtEeVhJMzNWMmhsYlVxa1NUVWRYSVhiV29RM0ZuUVdYRDVzM1B6N3ZuelRxbkliRVViaEdWTXdDMVNHVlE2X040UF9wNzVJdUw3UTMyd3ZIY1JzcFhWc3l5RXI0X0xNOWtJNWcwR1pmU09hWUFScW1QWVNnR1VRNWIwaWlNMUxSMnRQWUNURWlVY2ZyeGZlU0hj?oc=5",
      "nguon": "Báo Tiền Phong",
@@ -956,6 +963,13 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjB3WUtBVV9qUTQzVnIyN0o4LVpzZFZfT01QTFdJeXIxTzZRdjB5a3pfSndtSlZ3blFuVHItRzhucU13Q2t2Q1liTU43UndNWEMxaVJjeW9tSHBZQ2lqVlhjazVFb0dINk5XVl9RUWhiMGswWFA5UFFPX0hfemlIUk40U2J1eGc4Ui1XbHJDWmtGVU5GVUdqTFVXUldtTnJkdDVldGw3ZTdBTExMdVNiU3drdm53alpSdGEtN1p0dFpJeWdWTEdKSXB2dDNqOUk?oc=5",
      "nguon": "dangcongsan.vn",
      "web": "https://dangcongsan.vn",
+     "ngay": "2026-12-25"
+    },
+    {
+     "tieu_de": "Đẩy nhanh tiến độ xây dựng tại đường cao tốc Đại lộ Thăng Long và quốc lộ 6 đoạn Ba La - Xuân Mai",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkpfZC1xZmo2Z0pNSXdrbXdvT0txNlkwM0JEX01UZ2d1SG5wZ3ZJaW13dXJ4YVZmVGtCSk83LXNVS3V0Qkx6bTVDR0RtbVI0dGNETWpiZG9lZXhreFgxeHBtVHFlc0FsRURxRmw1dWNHNk1yNGd0bFotVWtsZkI5S3FZQUtvVm5KY0x5Z0xlWWsxZElpdmh5dkhwZTM5bktuYkh6UC1MR3NJRjUyVi05NFN6QTBlelpnQVhFcUkwU0NiMmlOeTFBaTVmcGR6Zw?oc=5",
+     "nguon": "Thành ủy Hà Nội",
+     "web": "https://thanhuyhanoi.vn",
      "ngay": "2026-12-25"
     },
     {
@@ -985,20 +999,6 @@
      "nguon": "dangcongsan.vn",
      "web": "https://dangcongsan.vn",
      "ngay": "2026-12-21"
-    },
-    {
-     "tieu_de": "Hà Nội thúc tiến độ dự án đường nối sân bay Gia Bình, Vành đai 3, Quốc lộ 6",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOTZWb1drYlZKZ3U0NmZrUUxCTlZpd19uZkN4cFVIcGNETjVoUzk0SWFCdHpKY0xIX2dxMXNVRHFVb2lkSGNSUkthQVBiSmtrSDZrM3NMbXc1Z1F1VFB6YTFVS09Jem90OGNRVHloQ3g5UHF6Zzk4U2JjNTNERWNIQ1VBak5vUE1WanJwWS1oZkJmdlZaWW9qUzh1OGRrODFTQk1CUERYWmVUZXhBb016ejAwLWhWNTlyTko3MF9zb3VmNk8xS2RMNw?oc=5",
-     "nguon": "Báo Thanh tra",
-     "web": "https://thanhtra.com.vn",
-     "ngay": "2026-12-18"
-    },
-    {
-     "tieu_de": "[Video Podcast] Cầu Mai Lĩnh mới trên Quốc lộ 6: Gỡ \"nút thắt\" giao thông cửa ngõ phía Tây Hà Nội",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXYxXzhMU0xsSm84VlllaGZqSWR3UUtBbDZURmdPZzQzV1d1Sm84RUdSZEd0YzAyM3Q1R1R0bHppWm1ONExSVU5JcGZaaE5OZDJtSXlNRTFkVGdaQW9wOGgyWEM2azVzd2phNjNKeTltVXV3T2NvX0Y1bVU5MGtqcXFOUjhpWjF4c3dTc0dwdHdfS3dZeHI0eWg0RlFwcjNJb0ZRSl9TVmpHVUJKRU5mV1BlTUE0enc?oc=5",
-     "nguon": "VOV Giao Thông",
-     "web": "https://vovgiaothong.vn",
-     "ngay": "2026-12-17"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1265,13 +1265,6 @@
      "nguon": "Việt Nam Mới",
      "web": "https://vietnammoi.vn",
      "ngay": "2026-11-06"
-    },
-    {
-     "tieu_de": "Dự án xây dựng đường Vành đai 3,5 đoạn Phúc La - Văn Phú đến cao tốc Pháp Vân - Cầu Giẽ",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUhabllRMEFTN3hva0xsMjNiemVKQ2pOaVFQRWdlOVljM3JkMGsyTjNNZDI0X0F1M1J6bmtDQnAyLWVUa3d2YzE2eVo5RzRsbk13NlZuSWQ1U2g2SUhyWGdsOTVFT1BxSlBTZHhORGdGTmlJaExJZ2p5V3ZhdEtNYU10SWFsWVJUYmtkSVpiME53MXRrOW95alVEUUJRVkMzaTkxNF9TaHNFMGJPekstbWppTmRaaTUtREFxWjJtN0p2SmNXeTF5d0hIOA?oc=5",
-     "nguon": "hanoi.gov.vn",
-     "web": "https://hanoi.gov.vn",
-     "ngay": "2026-08-30"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1478,6 +1471,20 @@
    ],
    "tin": [
     {
+     "tieu_de": "Bộ Xây dựng đặt mục tiêu phê duyệt dự án đường sắt tốc độ cao Bắc - Nam trong năm 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbGI1MzJKU21MTXpjelhMalQ3QW5Vb2NpWmdfVmRaU05Sa1pMNVkzeEtjcDhRbXZvY2I2ZGNnX3dHamNDSHB3anFUZS12emZmdHIyN3BKa0tZTjZvLUZ0RFpoZlA0aUctclhOTi1xSHVhQlNOa2J6ODhlNEFJTENLUUY4aVdKU2NnMGwydGNyZGp0a0FnNnNUaWVoQTVmOEZxVzE5aWpXaHpiNlgyc0FoN3M0OHpVUnRObmE1VVFoc2VOdw?oc=5",
+     "nguon": "CafeLand",
+     "web": "https://cafeland.vn",
+     "ngay": "2026-12-27"
+    },
+    {
+     "tieu_de": "Đường sắt tốc độ cao Bắc - Nam dự kiến được phê duyệt trong năm 2027",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnRnOC1FcmpQQ1pqYW5nMzdWZ2tKWUpWam1zVGhWd3hXeDN3S3dacVIyaHhDbHJ4OEtWMm9aMXdkZ2M0U1prREZ4Vm5IT1hIZTV6V052SE5IaExTdkwyM3ZzUzRGMERWdzFzUTRhSGpIODQ5bEZ3T2Y5QkxQWUlNMDdYOXQ4WjRDdnI1eXJ0YXVfeWw1TXBTRTdfWEdFVzMyS1lpemdaX19JYUE?oc=5",
+     "nguon": "Pháp Luật Plus",
+     "web": "https://phapluatplus.baophapluat.vn",
+     "ngay": "2026-12-27"
+    },
+    {
      "tieu_de": "Bộ Xây dựng thông tin việc phê duyệt đường sắt tốc độ cao Bắc - Nam",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXJUc3kyY0hEb21nNGItWEgxVEFuY1ItX2tlc2NzemhMNm15YjNmRURPMW8wQUlsbkw0cXhxaFNnWFg1S0tZSTZONFZrMXIzMEpMNWlMZEVVOHEzZ1IyZ0lZVHBpNzI5NW1MWThXb1pzekVNOTlzX0NRYXFzbVhuOFhpRDRSVTR3VzNXTWRmdExRR05OaEVvTm5HRmpPeUF3VkZLTA?oc=5",
      "nguon": "Báo Tiền Phong",
@@ -1517,20 +1524,6 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR3hNNEpEY0FBWXpkY2VGMUJocDVlbHhtQkNPZkdxV2VDbTNveTZLcG5mbTdoTVBmaXpMN1BjdVNNalBCMXFqUldyQ2pNSDktUmpmQ2szQndkVEJqdzB6bjVaWXhMdTJESjFBNmd3cUV1OUFvWF80bTh1R2hUX1czYzJ5T3JabENmdl9wMnJmdm5sa3l0WWVNQTd2aDdZck1jMXBZQkZ2RlJrZUY1RVRjaUk2UnBiSnNxMjh4cWhBX2FlY2pxUVVZZ3p4RjZYRzRyZHhLaHNR?oc=5",
      "nguon": "Tạp chí Doanh nghiệp và Hội nhập",
      "web": "https://doanhnghiephoinhap.vn",
-     "ngay": "2026-12-25"
-    },
-    {
-     "tieu_de": "Đường sắt tốc độ cao Bắc - Nam ký xong 3 gói thầu tư vấn, Bộ Xây dựng chốt mốc tiến độ",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbURxMk5DaG11WTNZeTg1aXFocmtVX19DU0FnMUFDbFlheWFiWGJVbkVlc2lLUnl5dmtKVmNhd1BwdWRYaHFoekZpdjBTU09yVnN4Mmh4b2hRcS1BTFZQc0tld0JJdDAzNHZ2bHdRQ3JYVW5CbWNvQkppNmI3b2IwNTQtbFdyYW54MnZyRTBQRUM4dXcwdlFqU0hPRTBYTVF6NFNUcjl4bE1obS1Wb0xIem5KcWlVTjRCWm1R?oc=5",
-     "nguon": "Người Quan Sát",
-     "web": "https://nguoiquansat.vn",
-     "ngay": "2026-12-25"
-    },
-    {
-     "tieu_de": "Bộ Xây dựng thúc tiến độ chuẩn bị đầu tư đường sắt tốc độ cao Bắc - Nam",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOW9qQW9rUmhfaVZoRlJYNm1ZODk4LVNubWNYSmpESDVibGZ0Ni1LQmQ1Smt4S3gxeXlDQnhuUlVYeHNVWF9nRWl4UVE5VktBLXB5WWRNNl9OWVk3N0dVUzJvakFlLUNzSWgwN1k1enZPTkREcHhISGZ6MmMyRWtpVXdMRV80RkpSSmdjZ1pyWU54amRfZUhRV0F6YU9lQzI0SElXd1Z5WXo2dWc2ZGQxVzA2MDJkZnJ6RDJyRml2eG41OEU?oc=5",
-     "nguon": "dangcongsan.vn",
-     "web": "https://dangcongsan.vn",
      "ngay": "2026-12-25"
     }
    ],
@@ -1592,11 +1585,11 @@
      "ngay": "2026-12-23"
     },
     {
-     "tieu_de": "Hải Phòng đã giải phóng 94% mặt bằng dự án đường sắt Lào Cai - Hà Nội - Hải Phòng",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw5eGtKN1VuQnNvUWtkMlFzOEJOWmczTTVtMFpjR3huUldFOTBBYlY2SHJTZjVwc0l5RVNxYnlfaDE0NExjQlhwaGc1ZlFqUEZ1cG02a0xmY0VwR1FqNzdYaFhGLVhWbWxab3dhRjRZNV82MnF4VkpHODktTTYzTXdabWVCSmpiY2Q1bm5nVnFkelRHZDA0bWU1UmE4dXh5Z0xFcDY0MWtZVEVYcTlWdzJoSU5TQzF0VUgzdjJ3?oc=5",
-     "nguon": "Báo Xây dựng",
-     "web": "https://baoxaydung.vn",
-     "ngay": "2026-12-22"
+     "tieu_de": "Hà Nội dự kiến chi hơn 15.873 tỷ đồng giải phóng mặt bằng đường sắt Lào Cai - Hà Nội - Hải Phòng",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGdwU21wY1dFR3ExMy1SYTM0VjY5YThwT0NrcFhYU2hzMTFuVDRwVXhTNVUzUzVYU0tFcEFPTkhObFlQV2xUM2d1SmZYdEdjU1FyZUoxcVZqanVCMHVOdWtLQWg2S3IyYk9zMkh5VzFMQXhSc3dCMGpzbFN3VENhRUk3YjFtVFFaaFFSUU00LVpzNU1DeG9ab1l6T3lkWk8zYjE4MEVoeDJ6cmNtR3cyLWc0S29BYkZLMDdr?oc=5",
+     "nguon": "Báo Đại Đoàn Kết",
+     "web": "https://daidoanket.vn",
+     "ngay": "2026-12-23"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1616,6 +1609,13 @@
     "cầu Đuống"
    ],
    "tin": [
+    {
+     "tieu_de": "Cầu Đuống mới dự kiến thông xe kỹ thuật ngày 31/12",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGFwbWNBU1psaDRIWDMwaEJDZ2FWSXdySGlRNFprVTRDZ09kd3hnUUx3Vmo3VEtQS3ZSeE1xYXJFeDRxbmE5c1FnckI4VnhleTA2NHdoN29QTVJfTHQzMlp2Y2lLSXhMd2IxcHVMUDRxZjRCcmpSOGRuaURJS0FXdmNaYkRYYjN0OWJsUkxab2tYblZoRktwSlVWWXM?oc=5",
+     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
+     "web": "https://hanoionline.vn",
+     "ngay": "2026-12-27"
+    },
     {
      "tieu_de": "Ngắm kiến trúc độc đáo của cầu Đuống mới trước ngày thông xe",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUhWSkJVTVVmQ21rd290U3RmeVQxSjh6R1BFRGVieEdGNWpROHJXbUFRbWVnLUpvc2hGZURXcU1MamFkSWNmNmY0dkNlc1FlUU8yYWNjcDdCM2s3ejhUM0o2NkJLd296UVZZVW1HTXlzcENWZjFGMnk2YXBsOHhTbWltNkJNQjFrQ1k2QUhGWWtHRkk4MnRJLV9QTllqbFRlNGp5cEJWOGxfOXFUYUUtY3FB?oc=5",
@@ -1664,13 +1664,6 @@
      "nguon": "Báo Dân Việt",
      "web": "https://danviet.vn",
      "ngay": "2026-12-01"
-    },
-    {
-     "tieu_de": "Ngắm diện mạo cầu Đuống mới trước ngày về đích",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjdzdGxjTHdTREhOZXM0SXowY280ZGw0dVk4Z0FfOENQbHBRRDAxakt4WmgtR29Xbm1tZk8zQjVvMFNXTmdTZUVTRVhHNnAtTzRNN3BiSWVwdmJvWEpiYzduVjRwSm5qUE5adlZhajlYa2pZeXFOeXY4cGwzWnNQNS1zcEZzenFkT2lFNnN4MA?oc=5",
-     "nguon": "CafeF",
-     "web": "https://cafef.vn",
-     "ngay": "2026-11-30"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1689,6 +1682,20 @@
     "vành đai 1"
    ],
    "tin": [
+    {
+     "tieu_de": "Hai cầu vượt nghìn tỷ trên tuyến Vành đai 1 dần lộ diện trước ngày về đích",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGhEcHRPMVRIVV9QOHZIOXgyVzh5ZndDRE9sbG1GblpCemFEd0pZdVlsenpvVTg1Z3QtdGxNRDNuRmhmVUx5MWphSndTdFd1dExCdEtSaUdDQTRWc2c4enFlM0tPeTk2Y1l2QUNZdWEySE9MNHFPU0VSTEhfMUQzVE9pZXdndzVjaDF1NXEtSzU0X1FINlg3SHFUMlNVRS13ODN6RFoxNlExbFJ1eHc3dElNS2o?oc=5",
+     "nguon": "CafeF",
+     "web": "https://cafef.vn",
+     "ngay": "2026-12-28"
+    },
+    {
+     "tieu_de": "Cận cảnh hai cầu vượt trên đường Vành đai 1 Hà Nội trước ngày về đích",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1M0bmZUVERxRlRLUEsxZHJYZmFMbFFhOTVzTU5JNlNpZ2h2TE5NeXlhcXpjX3VPbk5mZU9hZXpMSXc0cXI4N1dDdGxZMWtjVXcteHRnc0VYZkMyMlAxcENiOVdPVzN5QnBYRVR4QUZiQWJiNFZIbHhWRGRiOWZ4QzUwZmR6cHN5RGFTSmNnSGhWdWdUSU1GM3Y3UjFScEpERnJ0c3pDMVJiQXVWbHc?oc=5",
+     "nguon": "CafeF",
+     "web": "https://cafef.vn",
+     "ngay": "2026-12-28"
+    },
     {
      "tieu_de": "Đường Vành đai 1 tăng tốc về đích đúng hẹn cuối năm 2026",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWlpREM2UXNFZDJhZVFNSVpzVEY5WVIzbUpFSDN4TTVrZWhvV1FzTWpJbi1HZUxsZ2lJWWw4Z3pzdTVkUElWVmx0Tkc1d2lDbXJwWXItNTFYdUw5VlpsTzAxNUx3a2Y3VTRiXzY5UkJZa200WDJRMTZZaUZLZEkwalVTdXROaGo1cF9RRVB1aFJMdENGM2Z6dlg0MEU?oc=5",
@@ -1730,20 +1737,6 @@
      "nguon": "Báo Dân trí",
      "web": "https://dantri.com.vn",
      "ngay": "2026-12-20"
-    },
-    {
-     "tieu_de": "Cam kết hoàn thành dự án đường Vành đai 1 đúng hạn",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXNyU1poZjR4Y2hMelJ5WEFiUi1iNXdsWFVMZ2RqRWdWNjZDMFVwQVJFWmxLSl9oeEcwMGdTRXVCcEJ0aWpEU040SlUwS3hueTdwbHJBWDM4OXVYUkpiUVl6cnVsZjFUT1JDWDZVdmFDakxCX09LSG1fZ3BRdnpWdGFTY1BGRlg0MHQ4Z0ZjZUg1X3E3dDU1dkstblU?oc=5",
-     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
-     "web": "https://hanoionline.vn",
-     "ngay": "2026-12-18"
-    },
-    {
-     "tieu_de": "Vành đai 1 đoạn Hoàng Cầu – Voi Phục xin gia hạn lần thứ 4: Chủ đầu tư nói gì?",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSHo2UDNxenZvOTN6bm9IUXlQSlNFcEh5bEJZZk9URWZpbm5mVkw4d1ZhS0QwU3ZSR29obWtqaXpuR2swYkVGb3hyUE45Z2Q5YkZCRHpEMlZIUlY1RncwMXdCbmxpUFc3MTNBazZOeHRTRl93d1JPazFxellzaElEdEt3c1VUS1BwRmh3ZWxpN2tRU21xUmxZZm5qVDFVQVJJOExHWlhJTmxINkp6NnlBV0ZfS3lKSzZsUy1odnZFNWpiLTR1bnRwZUswQQ?oc=5",
-     "nguon": "Gia đình & Xã hội",
-     "web": "https://giadinh.suckhoedoisong.vn",
-     "ngay": "2026-12-18"
     }
    ],
    "trang_thai": "theo_doi",
