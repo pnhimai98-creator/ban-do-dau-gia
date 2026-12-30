@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T04:56:09Z",
+ "cap_nhat": "2026-12-30T03:45:01Z",
  "muc": {
   "Cầu Trần Hưng Đạo": {
    "tu_khoa": [
@@ -555,6 +555,20 @@
      "ngay": "2026-12-29"
     },
     {
+     "tieu_de": "Hà Nội: Đường Vành đai 2,5 đoạn Nguyễn Trãi-Đầm Hồng còn vướng mắc, chậm tiến độ",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMi1LTGtfME5tSU9vVUdBckV2YWozTUdjUy1hQzNMOTNlaU5EZGo3SGxrX2N4X3JVdWdLNWtob1ItX193RFNfYmxrdnMxTDhOUy1XZGpxLVVEa3dFSGpFeUlUQUtrZnRXMWtMRTdfT2ZMdTdBQmpmYktIdXpVeVd3ejBNLVBQaUE3RXc3SFN3LVRfcTVVMHhRWTQ2akZ6cmZmNW5rSWlpa1k4NXFIWFpfWDFuOA?oc=5",
+     "nguon": "Báo Nhân Dân điện tử",
+     "web": "https://nhandan.vn",
+     "ngay": "2026-12-29"
+    },
+    {
+     "tieu_de": "Vành đai 2,5 đoạn Nguyễn Trãi - Đầm Hồng vẫn ngổn ngang",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlhybU4tRS1NUF9KT0JYSVlsN3hUQXRrVnp3d21rSENkeTV6UHRITXMtZ1lIbkRXN2xWWGVydFJsOGUwT3FGRWMtalJEYnZhX2NXRHh2U3cxZDhKODlOeFdGMjlrZEttYllvVHFpUW1rS09JZEdwbU13dlpaaVlPeUNNV1NCX3BZLVZsbWZFQXV3WmhHdlE?oc=5",
+     "nguon": "Laodong.vn",
+     "web": "https://laodong.vn",
+     "ngay": "2026-12-29"
+    },
+    {
      "tieu_de": "Hà Nội: Đường vành đai 2,5 qua Thanh Xuân sắp hoàn thành",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVlhnVnNwbkh4RThraHk2RGFNeFBhZmRxdGxBay0xZmdpY1pKQ1loMzNtaUVxNmlkZWoyUFpyam9ZWlpmM0pqWEpocWxNTWMtb2ZXOHZLc0NnXzlrcklZRGFFYnR6MWdQNjBPMHVXT0FvY3laTWN5LXVHcm0xQlFPOWE3cmVocjllc3FZSXQ0N0xGbGpMRFVtQlMzOA?oc=5",
      "nguon": "Báo Đại biểu Nhân dân",
@@ -587,20 +601,6 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWdtT3haYy1yQlJSRWVKQWU5OGVGMmJYbUd6RE9aeTBQcHdRMHBOcy1vOFZGRVljRkF5S1NNOF9ha3ZqQ2ZzQlVwdEtjQ3dSd1dTd05zVHlzd21JdWFnd2YxUF9SazJTc2JHNXM4R1NyODNucEpiQWtIOUFaczFtVktLcC1nd09wTkEyTkw0MnlCek8xaTdxTndUYmZndzFuc09CU3RMSE5FZjJYVzNCTHFHU093VW5JdVE?oc=5",
      "nguon": "Báo Dân trí",
      "web": "https://dantri.com.vn",
-     "ngay": "2026-12-25"
-    },
-    {
-     "tieu_de": "Tăng tốc hoàn thiện tuyến Vành đai 2,5 đoạn Vũ Phạm Hàm – Trần Duy Hưng",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjM0bUhET29pWThVN2gtc0g0ZUx5NjJxRF9QMHNJYlh3eEE1UHV2MVFFZUVWWHdfcWtJZkVQUENtMXFZWXJnaFVoSHZnaTR0UnNMWjE4Tm1tRkZzM0Ztd09xNmRJa29EVUdQalJGWWRNU0hpcmZSSDBpTmlBMURodXhiWUU1WkV5ZTdnekhMVWxhUVU1VFlsVVpLNV9GY2NPYmFkWDdGWnQzTDNOR2lCYldyRnM?oc=5",
-     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
-     "web": "https://hanoionline.vn",
-     "ngay": "2026-12-25"
-    },
-    {
-     "tieu_de": "Vành đai 2,5 đoạn Đầm Hồng - Nguyễn Trãi sẽ hoàn thành trước Tết Nguyên đán",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTNRNHB2amZibUNhVVBSMmlrMmdpU0I0aF9yWERvNjhtdnBDQkdMMVZEUkNHM2lLdENaaHluMkxuXy1lTkZ5cTFlei1RQ1J5Vmh3M2wxOExYb0d5UGVKdmpyaHlESXRYaTJQdF9Ld0tac2Rib3MyeEhQU2h0MHo5UVRuM0lubFRTNmZVTDhMZWVTOWpVeXNHSV9vY0RvY3k5SXBsaEVQcjlsNXZzb0RwUHNiVEtkd09VMEE?oc=5",
-     "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
-     "web": "https://hanoionline.vn",
      "ngay": "2026-12-25"
     }
    ],
@@ -1152,6 +1152,13 @@
    ],
    "tin": [
     {
+     "tieu_de": "Phường Chí Linh đầu tư hơn 8,6 tỷ đồng chiếu sáng quốc lộ 18",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3lhbzVHOG9Pa3kxeTI3R3ZBX1A5NlhDZkNSM3lmbmdKaklrQUhsY1R6MzNVaEJObVhGbjBSb2VhdHVmb21UTWt2bllhTkY2UzAwMTBkMHdSRW1YeDlIMGJqSGZPdF9PZUQ4RG9VZjRBYVhadWdvdDg4QVpwRElKYmdvUkY0SlIzRkM4?oc=5",
+     "nguon": "Vietnam.vn",
+     "web": "https://www.vietnam.vn",
+     "ngay": "2026-12-29"
+    },
+    {
      "tieu_de": "Đông Ngũ chi trả tiền bồi thường, hỗ trợ GPMB dự án tuyến đường tránh Quốc lộ 18",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblpoWEt5YkIta2dSZmZQYjl5MnFiRFF3eFVxcmZqcERMWWttNnpPVzZLQkdfX05SZGlZUk43TS1GN1prd3V0TGt4TzZVa0lDVUhtTzRVcGNHQTdBNmlmSTQzZnBjZnVvdXJrN1hYU0dqaDNXYXp0OFUwWkRiVjhoaC03MG5XdV9TYTd4MjYxSldEYm02S3l4U2wtYWFPcWdSYzNNdlVGUXEtMDhyYWlTeUNpVmxneTJpVVVnaw?oc=5",
      "nguon": "Báo Quảng Ninh",
@@ -1199,13 +1206,6 @@
      "nguon": "Cổng thông tin Quảng Ninh",
      "web": "https://www.quangninh.gov.vn",
      "ngay": "2026-11-06"
-    },
-    {
-     "tieu_de": "Quảng Ninh đầu tư 920 tỷ đồng cải tạo, mở rộng Quốc lộ 18",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1VPRmhlYVdaUU40ZDlhSmlYczJ3ZlNZYWZDalFXNjVjcW51cmFDTDhEV0Y3bnktbnRvZFZMNkVER3dKc05mb09paU9hQks4VEdJbFZmbHRZZHpsZlFZQmRlbC1EYTBZM0wzeENyeG9TY09tdXZJTE40Y1dUZERveTIxdmREU1l0R1dubFVvNVBqSmtGT2g1WXNn?oc=5",
-     "nguon": "Báo Đấu thầu",
-     "web": "https://baodauthau.vn",
-     "ngay": "2026-10-13"
     }
    ],
    "trang_thai": "theo_doi",
@@ -1276,6 +1276,13 @@
    ],
    "tin": [
     {
+     "tieu_de": "Phân luồng để thi công đường Cổ Linh nối cao tốc Hà Nội - Hải Phòng",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0Y5NDY2RF90dTJKaFVkZkpqU3pKc3BIZ2NDbTBBcDZPWUV4blZWN2dqRjFJYmt4R2VYdGROSFBwdnNaUEx3RmpOSDRCZUZ0SHdUcTNib1lRWWN0Mi11SlVtMVhhMDlxVmJxU3huUWJDTF9TeDdVVWxNTEtFWHhoSnQ0VkJnR04xZTRFaEw4eENYNTc3VlNlN1VpMWp0Um9S?oc=5",
+     "nguon": "Znews",
+     "web": "https://znews.vn",
+     "ngay": "2026-12-23"
+    },
+    {
      "tieu_de": "Điều chỉnh giao thông để thi công đường Cổ Linh kết nối cao tốc Hà Nội-Hải Phòng",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMElyaDVNbm5JdFlaZEhhZV9zWEhmLWJCREZnN0Nkd3lubUMtQlRwSDNFTUVkaTFUUHNyUWZRNE40ZVhGNDBBc2VSWkpHSndjX2EyTEhhd0JfXzJqNEhpa19ybjl0R1BnbUFjR3lkR3ZxeFdtcU9jbDNGUW9mSUxIRUtybGJ5YlRVMjdzcjhDd2E5THpwYlVYWnpKcW5wNDJzdDQ4OW1POTQ5RHFnUGhvbExOT0RHR1RhcHdqQV9DdTE?oc=5",
      "nguon": "Vietnam+ (VietnamPlus)",
@@ -1322,13 +1329,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFpOWTd1U0pVY1NDajNTTHZmVzc2bFZYUmdmUmVLb1NqOFFfaFJZMkxNS01MVENYbmwydVktUFJVaGE4ZEotX3NJZ245ZWhsendudVJQMlB1c3RvcVkxZmE4ZmZGb09yUjRJc09zZEl6bUdHc2Z0S2ZJSzZ5YnV5VTByZUJUN3hPMU81OXNtZHNFWkk5ZjJONVhtS2hqMm1HUjZrbDRmcw?oc=5",
      "nguon": "Docnhanh.vn",
      "web": "https://docnhanh.vn",
-     "ngay": "2026-12-16"
-    },
-    {
-     "tieu_de": "Chốt lịch mới tăng phí 3 tuyến cao tốc BOT: Pháp Vân - Cầu Giẽ, Hà Nội - Hải Phòng và Cam Lâm - Vĩnh Hảo",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEJROURsWWNwUFRGMlYyYWt2THVUb2ViOHYwcHBUenRjNEdMTFJ6MjlFSk83aWJDWDhFTlVjMkw4S0NGQWFENExoN1BRc3A3bkxCWmNBMHdOT3BtVEFydi1uLThMZVoyeWJIYnNJYzhGeEhTUFd1ZXZ4TmtFam05cm4tVi1xYU0zbUZuQWt1OGtRQnNnWWpndF8tWHlQa3pIdnRXVHQwQy1pckRtX2VZcFh5MGdCU0gwX0ttY2JVZFAtMnQ2UjFCS2dKWE0?oc=5",
-     "nguon": "Người Quan Sát",
-     "web": "https://nguoiquansat.vn",
      "ngay": "2026-12-16"
     }
    ],
@@ -1631,6 +1631,13 @@
      "ngay": "2026-12-29"
     },
     {
+     "tieu_de": "Cầu Đuống mới tăng tốc về đích, sẵn sàng thông xe kỹ thuật dịp cuối năm",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUElSdU1oNG93SVdxS2FmOTBxMGJaN1VwbHpLQUZSVm54OFowd3hLODJuZURpUEM4ZkF4am9LRUx4d2ZjSWlxbTVFd0RrdGx6RVJMc2VST1VXR3ltMi11MzY1d0ExMGFQejJXcGZseG1yLTZDUEU1SWhheTZrWUJmVVBSa0FKbEUzVmtHaWwzajlmSVRabG1DcUFmazJteHQzdWFmMFRPT004S09EdmhubnNSbw?oc=5",
+     "nguon": "Vietnam+ (VietnamPlus)",
+     "web": "https://www.vietnamplus.vn",
+     "ngay": "2026-12-29"
+    },
+    {
      "tieu_de": "Cầu Đuống mới dự kiến thông xe kỹ thuật ngày 31/12",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGFwbWNBU1psaDRIWDMwaEJDZ2FWSXdySGlRNFprVTRDZ09kd3hnUUx3Vmo3VEtQS3ZSeE1xYXJFeDRxbmE5c1FnckI4VnhleTA2NHdoN29QTVJfTHQzMlp2Y2lLSXhMd2IxcHVMUDRxZjRCcmpSOGRuaURJS0FXdmNaYkRYYjN0OWJsUkxab2tYblZoRktwSlVWWXM?oc=5",
      "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
@@ -1656,13 +1663,6 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHBrLU1MQy1YdXRLZ0Itdi1GUzU0Y2ViR1F5NnRMOWp6MVlYUkZaNUxBMS15RmxCU2MzSWVrSEhqc015amZTYmRoOWJfM1huNTBGUk9BV0gtQWprcUFpeS1IcGN3enRmc2lRLWJyTUJmLUx2MnQwMEZuRzllTzBIanB1TEdHcXZIdEg3US1xajN3QQ?oc=5",
      "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
      "web": "https://hanoionline.vn",
-     "ngay": "2026-12-09"
-    },
-    {
-     "tieu_de": "Cầu Đuống mới: Quyết tâm trong chặng nước rút",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObjhsNm5nRUhwN2RLSkRLWldzTzhOMi1jbzFPV3hVSjBUd1NpRGVJSjhXSlFraVdsUTFDWEFNelI0R2pLNEc1SHZCRFRRbXFtR2xvNEtpZlMwT21VT2pMcURsM3E0SzV4WGhwN28yMjlGT1VsdWtxeHR5LS1pbm9lSFRiMS1zMWF2M1BlNW83eGYwZnp1TGRv?oc=5",
-     "nguon": "Trung tâm Nội dung số và Truyền thông",
-     "web": "https://vietnammedia.vnanet.vn",
      "ngay": "2026-12-09"
     }
    ],
@@ -3781,6 +3781,13 @@
      "ngay": "2026-11-08"
     },
     {
+     "tieu_de": "Cao tốc Ninh Bình - Hải Phòng gần 29.000 tỷ đồng hiện ra sao?",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVkzRTRzdlp5dTRKMG01SmRYOFJCN1pUaFUteEtaMFdMSUpsbk1UaDB0NEMweFBSWS0tMFlKeGVvRzRUU2VYWGxNTk81NEttV2s2V3Fob183SzJIN3A3T18xUlhDM19wbTUtb2hWeU10UUZoX2lDSnJ1dEYtbHR4N0h4TDZJbnY3Um5GVE1QOFhpZ0J4WXZN?oc=5",
+     "nguon": "VTC News",
+     "web": "https://vtcnews.vn",
+     "ngay": "2026-11-05"
+    },
+    {
      "tieu_de": "Đồng chí Bí thư Tỉnh ủy Trần Huy Tuấn kiểm tra tiến độ triển khai tuyến đường bộ cao tốc Ninh Bình - Hải Phòng",
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbTJOakJGSHBFVkl1V242MWYtYWJnS3dISjR3bE9TYW5sWWJ0OUhlb0pwZWhmR1BrcVAtYzRDb3dGRWpVVk1MZEwwNTkyWVJoU0ZWLXBjRDVOb2FtOWtoalZQUExXSElibUg2RmgxNkYtbWlxdnY1VDRNZEtnRHVUekR1RV9Dam5RVEJGUFgzWWFHQ2txcTRUZ2k2b1JKOXd3WUNockR3Mzc1U3JtMUE2d1dXdFp6ZzZ1djFLOHY5T29hVVlpcFFITlJVZFFLamJzakRjU0VaNmJnaUh3bWt4b3hRT0lBWHRUUktKRlhLOHdSQVVVMmc?oc=5",
      "nguon": "dangcongsan.vn",
@@ -3814,13 +3821,6 @@
      "nguon": "VnEconomy",
      "web": "https://vneconomy.vn",
      "ngay": "2026-09-28"
-    },
-    {
-     "tieu_de": "Hải Phòng đầu tư 8.228 tỷ đồng cho cao tốc Ninh Bình - Hải Phòng",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3Zjd3daV2xiWWw1YXVNQmNyalA2MnFaSXhXOVBhaldnSnhzdkRmTWQyZGtrZDN0ZHFNVUctMzg2eUVNS0J4cUVkYzE0aHZWMVZmSG80OERxaE1vQ21ucVFUVFRLYzB1OVFrX1Ixc3JMSno1M3lQZVhTSENiS3JpdEI1N3hFYzdtSlhkaW5icE1aMHlUXzlQSGhIX2JnQQ?oc=5",
-     "nguon": "Báo Hải Phòng",
-     "web": "https://baohaiphong.vn",
-     "ngay": "2026-09-25"
     }
    ],
    "trang_thai": "dang_xay",
